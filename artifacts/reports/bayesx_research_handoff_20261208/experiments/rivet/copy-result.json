@@ -1,0 +1,39 @@
+{
+  "paper": "10.1016/j.ymssp.2025.112487",
+  "page": 12,
+  "figure": 12,
+  "pdf_sha256": "d898d5a920766d54fa4c24dbdeb48a2c271a6e12450654bfbc056e7bd9eb0e54",
+  "response": "magnitude of virtual-point X acceleration on A from Z force on B",
+  "rivet_installation_force": "unspecified in figure",
+  "grid_hz": {
+    "start": 100,
+    "stop": 900,
+    "step": 1,
+    "n": 801
+  },
+  "median_abs_db": 8.701263807958767,
+  "rmse_db": 15.443243087818107,
+  "signed_peak_magnitude_error_db": 1.2421766031943893,
+  "peak_frequency_hz": {
+    "original": 646,
+    "alternate": 361
+  },
+  "block_median_abs_db": {
+    "100": 5.71435540142086,
+    "300": 12.965586594825506,
+    "500": 4.919463842448051,
+    "700": 22.354537346628447
+  },
+  "stroke_span_median_and_p90_db": {
+    "original": [
+      0.633235886257212,
+      1.7899485023367876
+    ],
+    "alternate": [
+      0.6366376933304532,
+      2.628259907284217
+    ]
+  },
+  "axis_points_per_decade": 21.840016682942707,
+  "axis_points_per_hz": 0.31744007655552453
+}

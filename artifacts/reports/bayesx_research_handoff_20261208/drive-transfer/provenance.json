@@ -1,0 +1,18 @@
+{
+  "repository": "andrewvoss8-boop/Agentic-BayesX",
+  "commit": "3cf9db18b9abf7bdd2ba78095afb6585a84b7289",
+  "inputs": [
+    {
+      "file": "11101X.csv",
+      "source": "artifacts/reports/shocksat_burst_survey_foundation_20261116/out/pilot_digitized_slide16_drive_point_11101X.csv",
+      "git_blob_sha1": "98901be75704285f6ba6a5f3e5bc05da70c06308",
+      "sha256": "19a269556a27d6406f0c2d5691a6c06fd20efb182893e829d061b9cb0e144b48"
+    },
+    {
+      "file": "11110Y.csv",
+      "source": "artifacts/reports/shocksat_burst_survey_foundation_20261116/out/pilot_digitized_slide17_drive_point_11110Y.csv",
+      "git_blob_sha1": "875b2bf0a99901313d76218dc3d47adf76ad4a03",
+      "sha256": "cba7df64fa8013d0092fba0d12dd9f0a934691d123ac5b33a096930043a51b53"
+    }
+  ]
+}

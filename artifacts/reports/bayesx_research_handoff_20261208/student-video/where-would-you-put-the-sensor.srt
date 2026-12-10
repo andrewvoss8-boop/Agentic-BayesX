@@ -1,0 +1,95 @@
+1
+00:00:00,200 --> 00:00:04,210
+How hard will a spacecraft shake an instrument bolted to this bracket?
+
+2
+00:00:04,330 --> 00:00:09,710
+We can put sensors in a few places. The bracket we care about might be somewhere else.
+
+3
+00:00:09,830 --> 00:00:18,043
+A finite element model splits the structure into small pieces. Their mass, stiffness, and connections determine how the pieces move together.
+
+4
+00:00:18,163 --> 00:00:26,502
+Engineers tap the hardware and compare its motion with the model. Then they adjust uncertain properties, such as the stiffness of a joint.
+
+5
+00:00:26,622 --> 00:00:32,835
+Two points on a structure can vibrate at exactly the same frequency. Watch them reach their peaks together.
+
+6
+00:00:32,955 --> 00:00:41,210
+One moves much farther. Matching the rhythm leaves a very important question open. How large is the motion where the instrument sits?
+
+7
+00:00:41,350 --> 00:00:50,418
+Here is a real example from NASA. On this graph, black is the measured motion per unit force. Red is the model. Compare the heights of the peaks.
+
+8
+00:00:50,558 --> 00:00:58,043
+Across two hundred and sixty-two curves on this spacecraft test article, the typical amplitude difference was about a factor of three.
+
+9
+00:00:58,163 --> 00:01:06,127
+Here is a version you can test with a ruler, a clamp, and a phone. At this instant, the tip is eight millimetres above its resting position.
+
+10
+00:01:06,247 --> 00:01:13,293
+Imagine the middle is hidden. How high do you think the halfway dot is? Take a moment and guess.
+
+11
+00:01:13,413 --> 00:01:20,918
+One possible motion is rotation at a flexible support. A nearly straight ruler would put the halfway dot at four millimetres.
+
+12
+00:01:21,038 --> 00:01:29,168
+Another possibility is bending at a firm clamp. The shape of a beam bent slowly by a tip force puts that dot at two and a half millimetres.
+
+13
+00:01:29,288 --> 00:01:38,627
+Both shapes hit the tip measurement exactly. They are simple candidate shapes. Filming a freely vibrating ruler lets you find out how well either one works.
+
+14
+00:01:38,747 --> 00:01:45,252
+Suppose we start by giving the two models equal weight. The tip reading gives us no reason to favour either one.
+
+15
+00:01:45,372 --> 00:01:53,543
+Now imagine the halfway dot reads three millimetres. Suppose the typical reading error is half a millimetre, with a bell-shaped distribution.
+
+16
+00:01:53,663 --> 00:02:02,335
+Three is closer to the bending prediction. Bayesian updating gives bending about eighty-two per cent of the weight, and rotation about eighteen.
+
+17
+00:02:02,455 --> 00:02:09,335
+Keep a different dot hidden, three quarters of the way along. The two shapes predict about five and six millimetres there.
+
+18
+00:02:09,455 --> 00:02:17,127
+Write down a prediction before you uncover that dot. An observation helped only if it made the prediction better on fresh trials.
+
+19
+00:02:17,247 --> 00:02:25,127
+You get to choose the experiment. Where would you put one extra visible dot? Would it help if you loosened the clamp, or moved it to another desk?
+
+20
+00:02:25,247 --> 00:02:34,377
+Film several gentle releases. Keep the target hidden. Compare tip-only predictions with predictions using your extra dot, then reveal the measurements.
+
+21
+00:02:34,497 --> 00:02:41,418
+Click the same dots twice to see how much your readings vary. Is the improvement large enough for your camera to tell?
+
+22
+00:02:41,558 --> 00:02:51,127
+A computer agent can propose a different joint model. We can test its understanding by asking where the change will help, then revealing measurements it has never seen.
+
+23
+00:02:51,247 --> 00:03:01,002
+Your result is about displacement on your beam. The spacecraft team needs loads at an instrument bracket, which also requires forces, mass, and the way the parts connect.
+
+24
+00:03:01,122 --> 00:03:06,627
+You share one research question. Which measurement here earns our trust in a prediction over there?

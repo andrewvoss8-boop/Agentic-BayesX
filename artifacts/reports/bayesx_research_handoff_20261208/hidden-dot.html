@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The hidden dot</title>
+<style>
+:root {color-scheme:light dark; --paper:#faf8f1;--ink:#202625;--line:#a7aaa2;--straight:#a43d31;--bent:#11615c;--mark:#7355a3;}
+@media(prefers-color-scheme:dark){:root{--paper:#161c1c;--ink:#f7f2e8;--line:#818b85;--straight:#ff9b91;--bent:#8adacf;--mark:#ceb2ff;}}
+*{box-sizing:border-box}body{font:17px/1.55 "Atkinson Hyperlegible Next",system-ui,sans-serif;background:var(--paper);color:var(--ink);margin:0}
+main{max-width:760px;margin:5vh auto;padding:1.5rem}h1{font:normal clamp(2.3rem,6vw,4rem)/1.05 Georgia,serif;margin:0 0 1rem}
+p{max-width:64ch;margin:.6rem 0}svg{width:100%;display:block;margin:1.4rem 0 .5rem}
+svg text{fill:var(--ink);font-family:system-ui,sans-serif;font-size:16px}svg line,svg path{fill:none}.axis{stroke:var(--line);stroke-width:1.2}
+.a{stroke:var(--straight);stroke-width:3;stroke-dasharray:7 4}.b{stroke:var(--bent);stroke-width:3}.reference{fill:var(--ink)}.guess{fill:none;stroke:var(--mark);stroke-width:2.5}
+.controls{display:flex;align-items:flex-end;flex-wrap:wrap;gap:1rem;margin:1rem 0}.controls label{display:grid;gap:.3rem}
+input,select,button{font:inherit;padding:.45rem .7rem;color:var(--ink);border:1px solid var(--line);border-radius:4px;background:var(--paper)}input{width:7rem}
+button{cursor:pointer;background:var(--ink);color:var(--paper);border-color:var(--ink)}#result{min-height:4.2rem}
+@media(max-width:480px){main{margin:0;padding:1.1rem}svg text{font-size:20px}.controls{gap:.6rem}}
+</style>
+</head>
+<body><main>
+<h1>The hidden dot</h1>
+<p>A beam is clamped at the left. Its tip is 8 mm above its resting position. The middle is hidden. Where would you put a dot on the bent beam?</p>
+<svg viewBox="0 0 520 235" role="img" aria-labelledby="diagram-title diagram-desc">
+<title id="diagram-title">Two places on the beam you can see</title>
+<desc id="diagram-desc">The fixed end has zero displacement and the tip has eight millimeters of upward displacement. The interior is unknown.</desc>
+<line class="axis" x1="56" y1="180" x2="463" y2="180"/><line class="axis" x1="58" y1="36" x2="58" y2="185"/>
+<line class="axis" x1="58" y1="50" x2="458" y2="50" stroke-dasharray="2 7"/>
+<text x="48" y="55" text-anchor="end">8 mm</text><text x="48" y="186" text-anchor="end">0</text>
+<text x="58" y="220">Clamp</text><text x="458" y="220" text-anchor="end">Tip</text>
+<g id="curves" visibility="hidden">
+<path class="a" d="M58 180 L458 50"/><path class="b" d="M58 180 C191.333333 180 324.666667 115 458 50"/>
+<circle id="straight-dot" r="5" fill="var(--straight)"/><circle id="bent-dot" r="5" fill="var(--bent)"/>
+</g>
+<circle class="reference" cx="58" cy="180" r="4"/><circle class="reference" cx="458" cy="50" r="4"/>
+<line class="axis" id="target-line" x1="258" y1="35" x2="258" y2="184" stroke-dasharray="4 5"/>
+<text id="target-label" x="258" y="23" text-anchor="middle">Hidden dot</text>
+<circle class="guess" id="guess-dot" visibility="hidden" r="8"/>
+</svg>
+<form id="puzzle" class="controls">
+<label>Dot position <select id="position"><option value=".25">Quarter of the way</option><option value=".5" selected>Halfway</option><option value=".75">Three quarters</option></select></label>
+<label>Your guess (mm) <input id="guess" type="number" min="0" max="8" step="any" required></label>
+<button type="submit">Reveal both models</button>
+</form>
+<p id="result" aria-live="polite">Enter a guess between 0 and 8 mm. These are two example models. A camera would let you check the real beam.</p>
+</main>
+<script>
+const byId = id => document.getElementById(id);
+const position = byId('position');
+const guess = byId('guess');
+const format = n => Number(n.toFixed(2)).toString();
+function movePoint(id, x, displacement) {
+  byId(id).setAttribute('cx', x);
+  byId(id).setAttribute('cy', 180 - 130 * displacement / 8);
+}
+function reset() {
+  const x = 58 + 400 * Number(position.value);
+  byId('target-line').setAttribute('x1',x);
+  byId('target-line').setAttribute('x2',x);
+  byId('target-label').setAttribute('x',x);
+  byId('curves').setAttribute('visibility','hidden');
+  byId('guess-dot').setAttribute('visibility','hidden');
+  byId('diagram-desc').textContent='The fixed end has zero displacement and the tip has eight millimeters of upward displacement. The interior is unknown.';
+  guess.value='';
+  byId('result').textContent='Enter a guess between 0 and 8 mm. These are two example models. A camera would let you check the real beam.';
+}
+position.addEventListener('change', reset);
+byId('puzzle').addEventListener('submit', event => {
+  event.preventDefault();
+  const u = Number(position.value);
+  const x = 58 + 400*u;
+  const straight = 8*u;
+  const bent = 4*u*u*(3-u);
+  movePoint('straight-dot',x,straight);
+  movePoint('bent-dot',x,bent);
+  movePoint('guess-dot',x,Number(guess.value));
+  byId('curves').setAttribute('visibility','visible');
+  byId('guess-dot').setAttribute('visibility','visible');
+  const comparison = 'Your circle is at '+format(Number(guess.value))+' mm. The dashed straight line gives '+format(straight)+' mm. The solid curve for a uniform beam slowly bent by a tip force gives '+format(bent)+' mm. Both pass through the measured tip.';
+  byId('result').textContent=comparison+' Where would a second sensor tell these models apart most clearly?';
+  byId('diagram-desc').textContent=comparison;
+});
+</script></body></html>

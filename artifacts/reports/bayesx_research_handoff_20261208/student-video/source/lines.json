@@ -1,0 +1,23 @@
+[
+["question","How hard will a spacecraft shake an instrument bolted to this bracket?"],
+["question","We can put sensors in a few places. The bracket we care about might be somewhere else."],
+["mesh","A finite element model splits the structure into small pieces. Their mass, stiffness, and connections determine how the pieces move together."],
+["mesh","Engineers tap the hardware and compare its motion with the model. Then they adjust uncertain properties, such as the stiffness of a joint."],
+["rhythm","Two points on a structure can vibrate at exactly the same frequency. Watch them reach their peaks together."],
+["rhythm","One moves much farther. Matching the rhythm leaves a very important question open. How large is the motion where the instrument sits?"],
+["beam","Here is a version you can test with a ruler, a clamp, and a phone. At this instant, the tip is eight millimetres above its resting position."],
+["beam","Imagine the middle is hidden. How high do you think the halfway dot is? Take a moment and guess."],
+["shapes","One possible motion is rotation at a flexible support. A nearly straight ruler would put the halfway dot at four millimetres."],
+["shapes","Another possibility is bending at a firm clamp. The shape of a beam bent slowly by a tip force puts that dot at two and a half millimetres."],
+["shapes","Both shapes hit the tip measurement exactly. They are simple candidate shapes. Filming a freely vibrating ruler lets you find out how well either one works."],
+["weights","Suppose we start by giving the two models equal weight. The tip reading gives us no reason to favour either one."],
+["weights","Now imagine the halfway dot reads three millimetres. Suppose the typical reading error is half a millimetre, with a bell-shaped distribution."],
+["weights","Three is closer to the bending prediction. Bayesian updating gives bending about eighty-two per cent of the weight, and rotation about eighteen."],
+["target","Keep a different dot hidden, three quarters of the way along. The two shapes predict about five and six millimetres there."],
+["target","Write down a prediction before you uncover that dot. An observation helped only if it made the prediction better on fresh trials."],
+["plan","You get to choose the experiment. Where would you put one extra visible dot? Would it help if you loosened the clamp, or moved it to another desk?"],
+["plan","Film several gentle releases. Keep the target hidden. Compare tip-only predictions with predictions using your extra dot, then reveal the measurements."],
+["plan","Click the same dots twice to see how much your readings vary. Is the improvement large enough for your camera to tell?"],
+["finish","Your result is about displacement on your beam. The spacecraft team needs loads at an instrument bracket, which also requires forces, mass, and the way the parts connect."],
+["finish","You share one research question. Which measurement here earns our trust in a prediction over there?"]
+]

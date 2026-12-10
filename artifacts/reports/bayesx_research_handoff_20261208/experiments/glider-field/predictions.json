@@ -1,0 +1,489 @@
+{
+  "protocol_sha256": "0a9fc03b63c83b3daf6fb5c08bbab044f83fb6c7de69e8a59e91389e30489962",
+  "code_sha256": "875161e0caa135f14d3ed79060080717e727f28f56d6d2c9a540709d456f9b1f",
+  "source_uff_sha256": "8d120cea2277b17bbb5a6663399ee3982548c699e65e5935dd6c42b2ec52b706",
+  "calibration_sha256": "55185c272a53e234881c53d288000b29dd32784f24c79678691e2c6ab9653c5f",
+  "RM_Nm_per_microstrain": 0.2693476207560058,
+  "predictions": [
+    {
+      "node": 6,
+      "dir": "+X",
+      "sensors": 1,
+      "method": "single_force",
+      "predicted_peak": 0.005111293070755325,
+      "peak_hz": 9.5
+    },
+    {
+      "node": 6,
+      "dir": "+X",
+      "sensors": 1,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 6.034339880358395e-05,
+      "peak_hz": 9.5
+    },
+    {
+      "node": 6,
+      "dir": "+X",
+      "sensors": 2,
+      "method": "single_force",
+      "predicted_peak": 0.00043381968607254107,
+      "peak_hz": 8.1
+    },
+    {
+      "node": 6,
+      "dir": "+X",
+      "sensors": 2,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.00010685755385997428,
+      "peak_hz": 9.9
+    },
+    {
+      "node": 6,
+      "dir": "-Z",
+      "sensors": 1,
+      "method": "single_force",
+      "predicted_peak": 0.00174528019901437,
+      "peak_hz": 17.400000000000002
+    },
+    {
+      "node": 6,
+      "dir": "-Z",
+      "sensors": 1,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.0009478867171346495,
+      "peak_hz": 17.400000000000002
+    },
+    {
+      "node": 6,
+      "dir": "-Z",
+      "sensors": 2,
+      "method": "single_force",
+      "predicted_peak": 0.0012469328116165566,
+      "peak_hz": 17.400000000000002
+    },
+    {
+      "node": 6,
+      "dir": "-Z",
+      "sensors": 2,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.0009649126250263919,
+      "peak_hz": 17.3
+    },
+    {
+      "node": 12,
+      "dir": "+X",
+      "sensors": 1,
+      "method": "single_force",
+      "predicted_peak": 0.0024283753623981375,
+      "peak_hz": 9.4
+    },
+    {
+      "node": 12,
+      "dir": "+X",
+      "sensors": 1,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.0010928954233257954,
+      "peak_hz": 7.6000000000000005
+    },
+    {
+      "node": 12,
+      "dir": "+X",
+      "sensors": 2,
+      "method": "single_force",
+      "predicted_peak": 0.0016534064168012058,
+      "peak_hz": 7.6000000000000005
+    },
+    {
+      "node": 12,
+      "dir": "+X",
+      "sensors": 2,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.0011273986190263679,
+      "peak_hz": 7.6000000000000005
+    },
+    {
+      "node": 12,
+      "dir": "-Y",
+      "sensors": 1,
+      "method": "single_force",
+      "predicted_peak": 0.0033447623936713705,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 12,
+      "dir": "-Y",
+      "sensors": 1,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.0032973795907139183,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 12,
+      "dir": "-Y",
+      "sensors": 2,
+      "method": "single_force",
+      "predicted_peak": 0.0032146534008250776,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 12,
+      "dir": "-Y",
+      "sensors": 2,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.0033945467537350505,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 12,
+      "dir": "-Z",
+      "sensors": 1,
+      "method": "single_force",
+      "predicted_peak": 0.029631897525608682,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 12,
+      "dir": "-Z",
+      "sensors": 1,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.029655665483122394,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 12,
+      "dir": "-Z",
+      "sensors": 2,
+      "method": "single_force",
+      "predicted_peak": 0.028411188634532455,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 12,
+      "dir": "-Z",
+      "sensors": 2,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.028664283451961356,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 14,
+      "dir": "+X",
+      "sensors": 1,
+      "method": "single_force",
+      "predicted_peak": 0.0009616280746704209,
+      "peak_hz": 9.5
+    },
+    {
+      "node": 14,
+      "dir": "+X",
+      "sensors": 1,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 4.070355333699878e-05,
+      "peak_hz": 20.200000000000003
+    },
+    {
+      "node": 14,
+      "dir": "+X",
+      "sensors": 2,
+      "method": "single_force",
+      "predicted_peak": 0.0002980543127665827,
+      "peak_hz": 10.0
+    },
+    {
+      "node": 14,
+      "dir": "+X",
+      "sensors": 2,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.00014383612308290213,
+      "peak_hz": 9.9
+    },
+    {
+      "node": 14,
+      "dir": "-Z",
+      "sensors": 1,
+      "method": "single_force",
+      "predicted_peak": 0.001466113506051249,
+      "peak_hz": 17.2
+    },
+    {
+      "node": 14,
+      "dir": "-Z",
+      "sensors": 1,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.0008553938878514458,
+      "peak_hz": 7.4
+    },
+    {
+      "node": 14,
+      "dir": "-Z",
+      "sensors": 2,
+      "method": "single_force",
+      "predicted_peak": 0.0011985101036561946,
+      "peak_hz": 7.4
+    },
+    {
+      "node": 14,
+      "dir": "-Z",
+      "sensors": 2,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.0011428106088907587,
+      "peak_hz": 7.4
+    },
+    {
+      "node": 18,
+      "dir": "-Z",
+      "sensors": 1,
+      "method": "single_force",
+      "predicted_peak": 0.026075701222233145,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 18,
+      "dir": "-Z",
+      "sensors": 1,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.026591990262390546,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 18,
+      "dir": "-Z",
+      "sensors": 2,
+      "method": "single_force",
+      "predicted_peak": 0.024148951384169316,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 18,
+      "dir": "-Z",
+      "sensors": 2,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.024501846585304212,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 20,
+      "dir": "+X",
+      "sensors": 1,
+      "method": "single_force",
+      "predicted_peak": 0.007691003611416992,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 20,
+      "dir": "+X",
+      "sensors": 1,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.0032222591558312185,
+      "peak_hz": 7.6000000000000005
+    },
+    {
+      "node": 20,
+      "dir": "+X",
+      "sensors": 2,
+      "method": "single_force",
+      "predicted_peak": 0.005181789916641889,
+      "peak_hz": 7.6000000000000005
+    },
+    {
+      "node": 20,
+      "dir": "+X",
+      "sensors": 2,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.003168558640468593,
+      "peak_hz": 7.6000000000000005
+    },
+    {
+      "node": 28,
+      "dir": "-Y",
+      "sensors": 1,
+      "method": "single_force",
+      "predicted_peak": 154390.55764840345,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 28,
+      "dir": "-Y",
+      "sensors": 1,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 8.050954494770686e-08,
+      "peak_hz": 40.6
+    },
+    {
+      "node": 28,
+      "dir": "-Y",
+      "sensors": 2,
+      "method": "single_force",
+      "predicted_peak": 117225.03504616517,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 28,
+      "dir": "-Y",
+      "sensors": 2,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.02033623411724294,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 29,
+      "dir": "+X",
+      "sensors": 1,
+      "method": "single_force",
+      "predicted_peak": 0.0005780464488595664,
+      "peak_hz": 7.9
+    },
+    {
+      "node": 29,
+      "dir": "+X",
+      "sensors": 1,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.0004755414006844038,
+      "peak_hz": 7.9
+    },
+    {
+      "node": 29,
+      "dir": "+X",
+      "sensors": 2,
+      "method": "single_force",
+      "predicted_peak": 0.0002681631926378852,
+      "peak_hz": 7.800000000000001
+    },
+    {
+      "node": 29,
+      "dir": "+X",
+      "sensors": 2,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.00017019174707560308,
+      "peak_hz": 7.1000000000000005
+    },
+    {
+      "node": 29,
+      "dir": "-Y",
+      "sensors": 1,
+      "method": "single_force",
+      "predicted_peak": 2809363.8879005313,
+      "peak_hz": 9.600000000000001
+    },
+    {
+      "node": 29,
+      "dir": "-Y",
+      "sensors": 1,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 3.2175686844547285e-08,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 29,
+      "dir": "-Y",
+      "sensors": 2,
+      "method": "single_force",
+      "predicted_peak": 1168867.4719130748,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 29,
+      "dir": "-Y",
+      "sensors": 2,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.24581626897043177,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 31,
+      "dir": "+X",
+      "sensors": 1,
+      "method": "single_force",
+      "predicted_peak": 0.0007849440626488938,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 31,
+      "dir": "+X",
+      "sensors": 1,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.0006659787735013546,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 31,
+      "dir": "+X",
+      "sensors": 2,
+      "method": "single_force",
+      "predicted_peak": 0.0007498227052890886,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 31,
+      "dir": "+X",
+      "sensors": 2,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.0007156673136821683,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 31,
+      "dir": "-Y",
+      "sensors": 1,
+      "method": "single_force",
+      "predicted_peak": 152490.49284704792,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 31,
+      "dir": "-Y",
+      "sensors": 1,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 5.298847264562583e-08,
+      "peak_hz": 41.0
+    },
+    {
+      "node": 31,
+      "dir": "-Y",
+      "sensors": 2,
+      "method": "single_force",
+      "predicted_peak": 143008.29662911876,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 31,
+      "dir": "-Y",
+      "sensors": 2,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.025833045193468445,
+      "peak_hz": 9.3
+    },
+    {
+      "node": 31,
+      "dir": "-Z",
+      "sensors": 1,
+      "method": "single_force",
+      "predicted_peak": 0.004593960564514297,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 31,
+      "dir": "-Z",
+      "sensors": 1,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.004294989129500893,
+      "peak_hz": 7.5
+    },
+    {
+      "node": 31,
+      "dir": "-Z",
+      "sensors": 2,
+      "method": "single_force",
+      "predicted_peak": 0.00375739476305852,
+      "peak_hz": 7.6000000000000005
+    },
+    {
+      "node": 31,
+      "dir": "-Z",
+      "sensors": 2,
+      "method": "stochastic_modal_forces",
+      "predicted_peak": 0.00349254709028864,
+      "peak_hz": 7.6000000000000005
+    }
+  ]
+}

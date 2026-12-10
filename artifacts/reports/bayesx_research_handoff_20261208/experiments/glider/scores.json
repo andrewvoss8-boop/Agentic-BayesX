@@ -1,0 +1,409 @@
+{
+  "sealed_prediction_sha256": "d9240484e8f398af7193ae84f0f5764a60c7047f51b7bd2f71e418785e4ba7b4",
+  "summary": {
+    "base_nominal": {
+      "site_median_abs_error_db": 72.32239994781622,
+      "site_median_bias_db": 72.32239994781622,
+      "direction_median_abs_error_db": 74.02676685230752
+    },
+    "base_deterministic": {
+      "site_median_abs_error_db": 45.133067535467035,
+      "site_median_bias_db": 45.133067535467035,
+      "direction_median_abs_error_db": 46.9825914691387
+    },
+    "base_bayesian": {
+      "site_median_abs_error_db": 45.138328290851994,
+      "site_median_bias_db": 45.138328290851994,
+      "direction_median_abs_error_db": 46.9825914691387
+    },
+    "base_interval": {
+      "directions_covered": 0,
+      "total_directions": 15,
+      "mean_site_coverage": 0.0,
+      "median_width_db": 19.770543177251852
+    },
+    "extra_nominal": {
+      "site_median_abs_error_db": 72.32239994781622,
+      "site_median_bias_db": 72.32239994781622,
+      "direction_median_abs_error_db": 74.02676685230752
+    },
+    "extra_deterministic": {
+      "site_median_abs_error_db": 45.14927539735517,
+      "site_median_bias_db": 45.14927539735517,
+      "direction_median_abs_error_db": 46.98695614778242
+    },
+    "extra_bayesian": {
+      "site_median_abs_error_db": 45.14927539735517,
+      "site_median_bias_db": 45.14927539735517,
+      "direction_median_abs_error_db": 46.98695614778242
+    },
+    "extra_interval": {
+      "directions_covered": 0,
+      "total_directions": 15,
+      "mean_site_coverage": 0.0,
+      "median_width_db": 19.73824623890229
+    }
+  },
+  "rows": [
+    {
+      "site": 6,
+      "direction": "+X",
+      "arm": "base",
+      "nominal": -3.792569028004211,
+      "deterministic": -31.40076001971135,
+      "bayesian": -31.398805637362376,
+      "lower90": -41.14955105533279,
+      "upper90": -21.376490603485905,
+      "observed": -62.74497057556212,
+      "covered90": false
+    },
+    {
+      "site": 6,
+      "direction": "-Z",
+      "arm": "base",
+      "nominal": 9.360396944411283,
+      "deterministic": -18.272354219535632,
+      "bayesian": -18.2655802842919,
+      "lower90": -28.017508500378685,
+      "upper90": -8.24444585098546,
+      "observed": -68.4060254988338,
+      "covered90": false
+    },
+    {
+      "site": 6,
+      "direction": "+X",
+      "arm": "extra",
+      "nominal": -3.792569028004211,
+      "deterministic": -31.399528712098057,
+      "bayesian": -31.399528712098057,
+      "lower90": -41.26934382407359,
+      "upper90": -21.531098114983227,
+      "observed": -62.74497057556212,
+      "covered90": false
+    },
+    {
+      "site": 6,
+      "direction": "-Z",
+      "arm": "extra",
+      "nominal": 9.360396944411283,
+      "deterministic": -18.26516556857965,
+      "bayesian": -18.26516556857965,
+      "lower90": -28.13642164730093,
+      "upper90": -8.398176295288172,
+      "observed": -68.4060254988338,
+      "covered90": false
+    },
+    {
+      "site": 12,
+      "direction": "+X",
+      "arm": "base",
+      "nominal": 12.401579237348951,
+      "deterministic": -16.907985759410963,
+      "bayesian": -16.90854332102313,
+      "lower90": -26.668529423655947,
+      "upper90": -6.897986246404095,
+      "observed": -59.547537702161435,
+      "covered90": false
+    },
+    {
+      "site": 12,
+      "direction": "-Y",
+      "arm": "base",
+      "nominal": 10.448161594971946,
+      "deterministic": -16.596013788196878,
+      "bayesian": -16.596013788196878,
+      "lower90": -26.368657932538873,
+      "upper90": -6.598065271312295,
+      "observed": -63.578605257335575,
+      "covered90": false
+    },
+    {
+      "site": 12,
+      "direction": "-Z",
+      "arm": "base",
+      "nominal": 36.9146351220303,
+      "deterministic": 9.815886510175837,
+      "bayesian": 9.806186161330313,
+      "lower90": 0.03898391816463913,
+      "upper90": 19.809557787945174,
+      "observed": -45.39029971043816,
+      "covered90": false
+    },
+    {
+      "site": 12,
+      "direction": "+X",
+      "arm": "extra",
+      "nominal": 12.401579237348951,
+      "deterministic": -16.910986859366748,
+      "bayesian": -16.90854332102313,
+      "lower90": -26.7784407473836,
+      "upper90": -7.040196784616905,
+      "observed": -59.547537702161435,
+      "covered90": false
+    },
+    {
+      "site": 12,
+      "direction": "-Y",
+      "arm": "extra",
+      "nominal": 10.448161594971946,
+      "deterministic": -16.59164910955315,
+      "bayesian": -16.59164910955315,
+      "lower90": -26.47121171856694,
+      "upper90": -6.732915677801268,
+      "observed": -63.578605257335575,
+      "covered90": false
+    },
+    {
+      "site": 12,
+      "direction": "-Z",
+      "arm": "extra",
+      "nominal": 36.9146351220303,
+      "deterministic": 9.816920670582022,
+      "bayesian": 9.806186161330313,
+      "lower90": -0.06865084148612928,
+      "upper90": 19.66967856224384,
+      "observed": -45.39029971043816,
+      "covered90": false
+    },
+    {
+      "site": 14,
+      "direction": "+X",
+      "arm": "base",
+      "nominal": -3.78590327575905,
+      "deterministic": -31.35753367027377,
+      "bayesian": -31.35082848672311,
+      "lower90": -41.103372773291646,
+      "upper90": -21.33034635674974,
+      "observed": -75.73796610845164,
+      "covered90": false
+    },
+    {
+      "site": 14,
+      "direction": "-Z",
+      "arm": "base",
+      "nominal": 9.7591973190059,
+      "deterministic": -16.10691654247553,
+      "bayesian": -16.10691654247553,
+      "lower90": -25.858602385443024,
+      "upper90": -6.085617335121421,
+      "observed": -65.47066742559016,
+      "covered90": false
+    },
+    {
+      "site": 14,
+      "direction": "+X",
+      "arm": "extra",
+      "nominal": -3.78590327575905,
+      "deterministic": -31.340421815166145,
+      "bayesian": -31.340421815166145,
+      "lower90": -41.2082390754861,
+      "upper90": -21.46998853280256,
+      "observed": -75.73796610845164,
+      "covered90": false
+    },
+    {
+      "site": 14,
+      "direction": "-Z",
+      "arm": "extra",
+      "nominal": 9.7591973190059,
+      "deterministic": -16.10562300670906,
+      "bayesian": -16.10562300670906,
+      "lower90": -25.97688378424844,
+      "upper90": -6.23863754534615,
+      "observed": -65.47066742559016,
+      "covered90": false
+    },
+    {
+      "site": 18,
+      "direction": "-Z",
+      "arm": "base",
+      "nominal": 33.82483433760018,
+      "deterministic": 6.686801812787429,
+      "bayesian": 6.685522395601687,
+      "lower90": -3.0130863814356488,
+      "upper90": 16.776805394225324,
+      "observed": -46.21954292010991,
+      "covered90": false
+    },
+    {
+      "site": 18,
+      "direction": "-Z",
+      "arm": "extra",
+      "nominal": 33.82483433760018,
+      "deterministic": 6.703070418241634,
+      "bayesian": 6.694024495649899,
+      "lower90": -3.184569924920687,
+      "upper90": 16.55375466152275,
+      "observed": -46.21954292010991,
+      "covered90": false
+    },
+    {
+      "site": 20,
+      "direction": "+X",
+      "arm": "base",
+      "nominal": 12.376740405654797,
+      "deterministic": -17.206016912397565,
+      "bayesian": -17.206016912397565,
+      "lower90": -27.015438011948504,
+      "upper90": -7.259023123781033,
+      "observed": -58.2912015391091,
+      "covered90": false
+    },
+    {
+      "site": 20,
+      "direction": "+X",
+      "arm": "extra",
+      "nominal": 12.376740405654797,
+      "deterministic": -17.20683494514709,
+      "bayesian": -17.206640633180434,
+      "lower90": -27.075423081708472,
+      "upper90": -7.33717928859093,
+      "observed": -58.2912015391091,
+      "covered90": false
+    },
+    {
+      "site": 28,
+      "direction": "-Y",
+      "arm": "base",
+      "nominal": 3.3565612671125793,
+      "deterministic": -24.303231429587708,
+      "bayesian": -24.29606251059313,
+      "lower90": -34.16533205158637,
+      "upper90": -14.427079162617918,
+      "observed": -67.69727483987553,
+      "covered90": false
+    },
+    {
+      "site": 28,
+      "direction": "-Y",
+      "arm": "extra",
+      "nominal": 3.3565612671125793,
+      "deterministic": -24.280018401248498,
+      "bayesian": -24.280018401248498,
+      "lower90": -34.14861212286402,
+      "upper90": -14.410360426940251,
+      "observed": -67.69727483987553,
+      "covered90": false
+    },
+    {
+      "site": 29,
+      "direction": "+X",
+      "arm": "base",
+      "nominal": 15.480076252090768,
+      "deterministic": -12.59924176947409,
+      "bayesian": -12.598195219266849,
+      "lower90": -22.467332229286093,
+      "upper90": -2.729051486334354,
+      "observed": -69.75797491822925,
+      "covered90": false
+    },
+    {
+      "site": 29,
+      "direction": "-Y",
+      "arm": "base",
+      "nominal": 17.067603326008623,
+      "deterministic": -10.428775135421255,
+      "bayesian": -10.428775135421255,
+      "lower90": -20.298392480743715,
+      "upper90": -0.5601106846843525,
+      "observed": -59.72450703743235,
+      "covered90": false
+    },
+    {
+      "site": 29,
+      "direction": "+X",
+      "arm": "extra",
+      "nominal": 15.480076252090768,
+      "deterministic": -12.598197355053113,
+      "bayesian": -12.598195219266849,
+      "lower90": -22.467204060292516,
+      "upper90": -2.7289604522379958,
+      "observed": -69.75797491822925,
+      "covered90": false
+    },
+    {
+      "site": 29,
+      "direction": "-Y",
+      "arm": "extra",
+      "nominal": 17.067603326008623,
+      "deterministic": -10.43858580678295,
+      "bayesian": -10.43858580678295,
+      "lower90": -20.309583041896982,
+      "upper90": -0.5713298503703944,
+      "observed": -59.72450703743235,
+      "covered90": false
+    },
+    {
+      "site": 31,
+      "direction": "+X",
+      "arm": "base",
+      "nominal": -1.464733246831724,
+      "deterministic": -29.283409390344186,
+      "bayesian": -29.28428726367747,
+      "lower90": -39.1514499577593,
+      "upper90": -19.412662221163153,
+      "observed": -70.20663516175222,
+      "covered90": false
+    },
+    {
+      "site": 31,
+      "direction": "-Y",
+      "arm": "base",
+      "nominal": 0.23773490466366534,
+      "deterministic": -27.402965921845656,
+      "bayesian": -27.39931824721159,
+      "lower90": -37.26852205196539,
+      "upper90": -17.529731668761833,
+      "observed": -64.6538264010111,
+      "covered90": false
+    },
+    {
+      "site": 31,
+      "direction": "-Z",
+      "arm": "base",
+      "nominal": 16.854614369488477,
+      "deterministic": -10.26523117750621,
+      "bayesian": -10.285996740092273,
+      "lower90": -20.14716846500868,
+      "upper90": -0.40831361539135563,
+      "observed": -60.88875555519338,
+      "covered90": false
+    },
+    {
+      "site": 31,
+      "direction": "+X",
+      "arm": "extra",
+      "nominal": -1.464733246831724,
+      "deterministic": -29.283391819707184,
+      "bayesian": -29.28428726367747,
+      "lower90": -39.153417210416215,
+      "upper90": -19.415173357460937,
+      "observed": -70.20663516175222,
+      "covered90": false
+    },
+    {
+      "site": 31,
+      "direction": "-Y",
+      "arm": "extra",
+      "nominal": 0.23773490466366534,
+      "deterministic": -27.39468791485545,
+      "bayesian": -27.39468791485545,
+      "lower90": -37.26392575839419,
+      "upper90": -17.525681410311158,
+      "observed": -64.6538264010111,
+      "covered90": false
+    },
+    {
+      "site": 31,
+      "direction": "-Z",
+      "arm": "extra",
+      "nominal": 16.854614369488477,
+      "deterministic": -10.261079612496605,
+      "bayesian": -10.261658041840317,
+      "lower90": -20.141860432592306,
+      "upper90": -0.4035674018786733,
+      "observed": -60.88875555519338,
+      "covered90": false
+    }
+  ]
+}

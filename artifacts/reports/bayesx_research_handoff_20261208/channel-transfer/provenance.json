@@ -1,0 +1,36 @@
+{
+  "repository": "andrewvoss8-boop/Agentic-BayesX",
+  "commit": "3cf9db18b9abf7bdd2ba78095afb6585a84b7289",
+  "inputs": [
+    {
+      "file": "channel_map.csv",
+      "source": "artifacts/reports/shocksat_multiref_amplitude_20260622/data/channel_map.csv",
+      "git_blob_sha1": "b4096a395f2441c3c93c7daad8bbf0074f24c4ed",
+      "sha256": "44f66d98ac3a182355547a3395b7b90138e8cc7f65a576ca707d70c800b0e3bc"
+    },
+    {
+      "file": "xpos_990x_N65536.npz",
+      "source": "artifacts/reports/shocksat_multiref_amplitude_20260622/data/multiref/xpos_990x_N65536.npz",
+      "git_blob_sha1": "5eb0983878ef572601ccd03a00b457add47f54f0",
+      "sha256": "abc025e24dce2227af63598f2ea1a7865e5451409e4df34628be0d2f09ddf871"
+    },
+    {
+      "file": "ypos_990y_N65536.npz",
+      "source": "artifacts/reports/shocksat_multiref_amplitude_20260622/data/multiref/ypos_990y_N65536.npz",
+      "git_blob_sha1": "5cba2375b18baa5ca8996658c97072fa93cfae55",
+      "sha256": "189d72ab82e38acfb4775522c2ca9e1f1f7df2ffd0dd15f74ed984b8e391c829"
+    },
+    {
+      "file": "z_900z_N65536.npz",
+      "source": "artifacts/reports/shocksat_multiref_amplitude_20260622/data/multiref/z_900z_N65536.npz",
+      "git_blob_sha1": "faa8ad1841ca30569017d5ca72644f1225cfef0a",
+      "sha256": "f83c497478e8a47da0e721b4caef84b94be4353ec567b7dc41d4aed9f9877dc9"
+    },
+    {
+      "file": "zpos_990z_N65536.npz",
+      "source": "artifacts/reports/shocksat_multiref_amplitude_20260622/data/multiref/zpos_990z_N65536.npz",
+      "git_blob_sha1": "f082e220933af45e956527bdcc59f31cd67adc69",
+      "sha256": "607b4555979b43fbac614d1299ca5b5f37acc9fd88731b1c643f51b39d06289f"
+    }
+  ]
+}

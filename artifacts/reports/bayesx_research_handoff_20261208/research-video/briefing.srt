@@ -1,0 +1,115 @@
+1
+00:00:00,400 --> 00:00:05,371
+Andrew, imagine your team has tested a vehicle and now wants to install a different payload.
+
+2
+00:00:05,612 --> 00:00:13,804
+You measured motion at a few places. What force will go through this bracket on the next installation, and how much margin should the loads engineer carry?
+
+3
+00:00:14,046 --> 00:00:19,785
+That is the decision your Relativity proposal asks a Bayesian finite element model to improve.
+
+4
+00:00:20,685 --> 00:00:26,999
+Two models can vibrate at the same frequency and agree at the instrumented point, yet bend differently at the bracket.
+
+5
+00:00:27,241 --> 00:00:36,670
+A modal test gives more weight to models that explain what we saw. If both models explain the sensor equally well, the test cannot choose between their load predictions.
+
+6
+00:00:36,912 --> 00:00:46,107
+Our summer spacecraft update learned about four combinations of nine stiffness parameters. A load elsewhere may depend on combinations the test barely constrained.
+
+7
+00:00:46,348 --> 00:00:58,572
+That parameter update follows Beck and Katafygiotis. Girolami's statistical finite element method enters a different part of our work, using measured motion to estimate a response at an unmeasured point.
+
+8
+00:00:59,472 --> 00:01:05,808
+On ShockSat, we hid forty-two upper stations and used four other sensors to estimate the error in NASA's model.
+
+9
+00:01:06,050 --> 00:01:14,818
+A simple correction nearly halved the typical error in the typical level across a frequency band. The detailed curve improved by only a little over one decibel.
+
+10
+00:01:15,060 --> 00:01:22,164
+Moving one sensor across the flange helped at exactly half the stations. The best location depends on which response you need.
+
+11
+00:01:23,064 --> 00:01:32,856
+The glider gave us a physical clue. In a perfectly symmetric model, a sideways blow on the centreline produces almost no vertical motion at another centreline point.
+
+12
+00:01:33,097 --> 00:01:40,287
+The measured glider did move vertically. Our fit tried to close that enormous percentage error by raising the gain of the whole aircraft.
+
+13
+00:01:40,528 --> 00:01:47,952
+Removing those three sensor readings from the fit improved the two-sensor elevator prediction. We kept all three blows in the test.
+
+14
+00:01:48,852 --> 00:01:59,626
+At a second sensor, we froze the predictions before reading its measurements. The revised interval covered all twelve other inputs. All three sideways centreline blows exceeded its upper limit.
+
+15
+00:01:59,867 --> 00:02:09,425
+Those three measured peaks ranged from one to five metres per second squared, per newton. The upper predictions were around two times ten to the minus eight in the same units.
+
+16
+00:02:09,666 --> 00:02:20,226
+An ordinary margin around a near-zero response cannot cover a missing path. The measurements alone do not tell us whether the cause lies in the structure, the suspension, or the test setup.
+
+17
+00:02:21,126 --> 00:02:30,086
+On the original elevator test, a conventional update and the Bayesian update both bounded all fifteen measured peaks when given the same assumed scatter.
+
+18
+00:02:30,328 --> 00:02:37,645
+Their typical headroom was just over fifteen decibels in both cases. That amounts to roughly six times the measured acceleration.
+
+19
+00:02:37,887 --> 00:02:46,762
+These data give us no reason to reduce a design margin. And acceleration per newton at the elevator is still a step away from force in a payload bracket.
+
+20
+00:02:47,003 --> 00:02:56,091
+The separate wing strain experiment also exposed a mismatch in measurement scales. A known dynamic force and a calibrated load channel belong in the next test.
+
+21
+00:02:56,991 --> 00:03:07,573
+A tilted sensor can register some horizontal motion as vertical. An angled hammer can introduce a vertical force. Those two explanations predict different curves across frequency.
+
+22
+00:03:07,814 --> 00:03:16,561
+We let both the hammer and the sensor tilt by up to five degrees in any direction. At the aft fuselage all three measured responses peaked at ten hertz.
+
+23
+00:03:16,803 --> 00:03:27,683
+At that frequency the strongest blow produced four point nine, against an upper bound of zero point one one, in acceleration per newton. The other two blows also exceeded their bounds.
+
+24
+00:03:27,924 --> 00:03:39,252
+This rules out modest orientation error alone in the nominal model. A repeat at one drive closely reproduced the peak. Identifying which physical path carries that motion is the next question.
+
+25
+00:03:39,494 --> 00:03:48,881
+The authors measured a wing bending and tail roll mode near ten hertz. Comparing its measured shape and phase across the aircraft could tell us whether it carries the missing motion.
+
+26
+00:03:49,781 --> 00:03:59,317
+Use a removable joint with a directly calibrated load measurement. Measure force, sensor axes and repeatability, then dismantle and reinstall the assembly.
+
+27
+00:03:59,558 --> 00:04:10,460
+On the Orion beam, a range learned from retightening one build missed all four rebuilt resonance frequencies at the matched test condition. A new installation belongs in the validation set.
+
+28
+00:04:10,701 --> 00:04:21,859
+Give an analyst and the Bayesian workflow the same tests and time. Seal their upper load estimates before uncovering the rebuilt load. Compare underprediction, excess margin and analyst hours.
+
+29
+00:04:22,100 --> 00:04:34,132
+An agent can propose a joint or sensor correction and predict where it should help. The student's hidden-dot beam asks the smaller question we can test now. Which extra measurement improves a prediction somewhere else?
