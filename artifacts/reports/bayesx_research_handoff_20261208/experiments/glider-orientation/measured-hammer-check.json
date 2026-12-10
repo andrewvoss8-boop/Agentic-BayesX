@@ -1,0 +1,49 @@
+{
+  "scope": "Post-score same-structure hammer-only check, site 31. Other two hits and receiver assumed aligned; an actual cross-axis structural term is set to zero under this hypothesis.",
+  "fit_node2_x_and_negative_z_components": [
+    -0.00047568027024700834,
+    0.08715444464958427
+  ],
+  "fit_angle_deg": 5.000000000000323,
+  "rows": [
+    {
+      "node": 2,
+      "freq_hz": 40.25,
+      "observed": 0.2817913763526593,
+      "bound_at_peak": 0.027133730783749584,
+      "max_bound": 0.053215423285470236,
+      "measured_x_at_peak": 0.021586725134796057,
+      "measured_negative_z_at_peak": 0.31057535106717166,
+      "necessary_tilt_deg": 64.84170633634439,
+      "fitted_relative_complex_rms": 0.8947597503237489,
+      "fitted_frac": 0.2637515045910742,
+      "observed_energy_above_bound": 0.9957071110382338
+    },
+    {
+      "node": 4,
+      "freq_hz": 10.0,
+      "observed": 1.110298578475555,
+      "bound_at_peak": 0.08296935329055179,
+      "max_bound": 0.1865198870700927,
+      "measured_x_at_peak": 0.20548674003841805,
+      "measured_negative_z_at_peak": 0.9295243654379999,
+      "necessary_tilt_deg": null,
+      "fitted_relative_complex_rms": 0.8911623721529726,
+      "fitted_frac": 0.37144191233118173,
+      "observed_energy_above_bound": 0.9963829866244361
+    },
+    {
+      "node": 29,
+      "freq_hz": 39.5,
+      "observed": 1.1223619499144744,
+      "bound_at_peak": 0.030624173481968144,
+      "max_bound": 0.3432048211539423,
+      "measured_x_at_peak": 0.13714158880782099,
+      "measured_negative_z_at_peak": 0.3235044963354845,
+      "necessary_tilt_deg": null,
+      "fitted_relative_complex_rms": 0.9682661933087985,
+      "fitted_frac": 0.09548684635155319,
+      "observed_energy_above_bound": 0.9923215630418257
+    }
+  ]
+}

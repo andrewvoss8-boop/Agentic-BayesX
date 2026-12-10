@@ -1,0 +1,40 @@
+{
+  "pinned_git_commit": "3cf9db18b9abf7bdd2ba78095afb6585a84b7289",
+  "study_url": "https://github.com/andrewvoss8-boop/Agentic-BayesX/tree/3cf9db18b9abf7bdd2ba78095afb6585a84b7289/artifacts/reports/shocksat_burst_survey_foundation_20261116",
+  "archive_url": "https://mediaex-server.larc.nasa.gov/shocksat/FEM_and_CAD.zip",
+  "archive_total_size_bytes": 2025227962,
+  "scope": "tier4_frf_verification_plots",
+  "n_files": 268,
+  "compressed_bytes": 71017347,
+  "uncompressed_bytes": 200227031,
+  "byte_ranges": [
+    {
+      "start": 72721796,
+      "end_exclusive": 93478125,
+      "bytes": 20756329
+    },
+    {
+      "start": 93478213,
+      "end_exclusive": 143768955,
+      "bytes": 50290742
+    }
+  ],
+  "input_verification": "Each uncompressed file was independently checked against the pinned fetch plan for byte count and CRC-32. SHA-256 per member is in raw-input-manifest.json.",
+  "registration_lock_8_files_match": {
+    "code/tier4_study.py": true,
+    "code/digitize_frf.py": true,
+    "code/fem_frf.py": true,
+    "code/nasa_pch.py": true,
+    "code/freeze_predictions.py": true,
+    "prereg_gated_analysis.md": true,
+    "out/frozen_project_fem_predictions.npz": true,
+    "prereg_frozen_inputs.json": true
+  },
+  "frozen_array_sha256": "a6f3bdec1c4c25b00ef84ce9086a946d4645321d782d982b04e88f13001ed484",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "Pillow": "13.0.0",
+  "command": "python3 -I code/tier4_study.py --plots /private/tmp/bayesx-tier4-dec06-raw/FEM/Correlation/FRF_Verification",
+  "checker_command": "python3 -I check.py",
+  "data_retention": "Raw files were read from temporary storage. This packet retains metadata, per-curve scores and diagnostics."
+}

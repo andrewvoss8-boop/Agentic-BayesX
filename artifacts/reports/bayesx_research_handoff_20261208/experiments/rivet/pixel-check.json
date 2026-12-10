@@ -1,0 +1,19 @@
+{
+  "original": {
+    "readable_columns": 127,
+    "attempted_columns": 130,
+    "median_abs_pixel_vs_vector_db": 0.03703626373624047,
+    "p90_abs_pixel_vs_vector_db": 0.12898321611721394
+  },
+  "alternate": {
+    "readable_columns": 130,
+    "attempted_columns": 130,
+    "median_abs_pixel_vs_vector_db": 0.037563260073284255,
+    "p90_abs_pixel_vs_vector_db": 0.17256729670327187
+  },
+  "common_column_score": {
+    "n": 127,
+    "pixel_median_abs_transfer_error_db": 11.446886446886445,
+    "vector_median_abs_transfer_error_db": 11.45535
+  }
+}

@@ -1,0 +1,44 @@
+frozen predictions reproduce: True
+{
+ "n_plots": 264,
+ "n_unseen": 262,
+ "n_errors": 0,
+ "n_confirmatory_after_qa": 262,
+ "n_excluded_qa": 0,
+ "n_excluded_seen": 2,
+ "exclusion_fraction": 0.0,
+ "M1_median_db": 10.010755036480198,
+ "M1_ci95_db": [
+  9.449382704096191,
+  10.438039813381163
+ ],
+ "M1_corr_median": 0.3255925817324459,
+ "M2_median_db": null,
+ "M2_n": 0,
+ "M2_possible": 262,
+ "M2_ci95_db": null,
+ "verdict_primary": "NOT_SUPPORTED",
+ "M1_sensitivity": {
+  "clipped_imputed_db": 10.010755036480198,
+  "no_qa_exclusion_db": 10.010755036480198
+ },
+ "verdict": "NOT_SUPPORTED",
+ "verdict_reason": "primary rule",
+ "exploratory": false,
+ "unit_factor": {
+  "c_decades": null,
+  "info": {
+   "per_deck": [
+    {
+     "slide16_drive_point_11101X": -2.266211764732571,
+     "slide17_drive_point_11110Y": -2.349106056389398
+    },
+    {
+     "slide16_drive_point_11101X": -2.317716172778537,
+     "slide17_drive_point_11110Y": -2.2690269247337174
+    }
+   ],
+   "consistent": false
+  }
+ }
+}

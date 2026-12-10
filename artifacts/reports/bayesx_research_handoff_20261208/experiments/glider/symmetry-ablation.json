@@ -1,0 +1,261 @@
+{
+  "scope": "Post-score conventional training parameters only. The three removed pairs are centreline lateral drives onto centreline vertical response. No target rescored.",
+  "rows": [
+    {
+      "arm": "base",
+      "hold": 6,
+      "omit_symmetry_cells": false,
+      "freq": 0.9,
+      "damping": 0.06,
+      "gain_db": 18
+    },
+    {
+      "arm": "base",
+      "hold": 6,
+      "omit_symmetry_cells": true,
+      "freq": 0.9800000000000001,
+      "damping": 0.06,
+      "gain_db": 8
+    },
+    {
+      "arm": "base",
+      "hold": 12,
+      "omit_symmetry_cells": false,
+      "freq": 0.9,
+      "damping": 0.06,
+      "gain_db": 18
+    },
+    {
+      "arm": "base",
+      "hold": 12,
+      "omit_symmetry_cells": true,
+      "freq": 0.9800000000000001,
+      "damping": 0.06,
+      "gain_db": 7
+    },
+    {
+      "arm": "base",
+      "hold": 14,
+      "omit_symmetry_cells": false,
+      "freq": 0.9,
+      "damping": 0.06,
+      "gain_db": 18
+    },
+    {
+      "arm": "base",
+      "hold": 14,
+      "omit_symmetry_cells": true,
+      "freq": 0.9800000000000001,
+      "damping": 0.06,
+      "gain_db": 8
+    },
+    {
+      "arm": "base",
+      "hold": 18,
+      "omit_symmetry_cells": false,
+      "freq": 0.9,
+      "damping": 0.06,
+      "gain_db": 18
+    },
+    {
+      "arm": "base",
+      "hold": 18,
+      "omit_symmetry_cells": true,
+      "freq": 0.9700000000000001,
+      "damping": 0.06,
+      "gain_db": 8
+    },
+    {
+      "arm": "base",
+      "hold": 20,
+      "omit_symmetry_cells": false,
+      "freq": 0.9,
+      "damping": 0.06,
+      "gain_db": 18
+    },
+    {
+      "arm": "base",
+      "hold": 20,
+      "omit_symmetry_cells": true,
+      "freq": 1.02,
+      "damping": 0.06,
+      "gain_db": 7
+    },
+    {
+      "arm": "base",
+      "hold": 28,
+      "omit_symmetry_cells": false,
+      "freq": 0.9400000000000001,
+      "damping": 0.06,
+      "gain_db": 18
+    },
+    {
+      "arm": "base",
+      "hold": 28,
+      "omit_symmetry_cells": true,
+      "freq": 0.9800000000000001,
+      "damping": 0.06,
+      "gain_db": 8
+    },
+    {
+      "arm": "base",
+      "hold": 29,
+      "omit_symmetry_cells": false,
+      "freq": 0.9,
+      "damping": 0.06,
+      "gain_db": 18
+    },
+    {
+      "arm": "base",
+      "hold": 29,
+      "omit_symmetry_cells": true,
+      "freq": 0.9800000000000001,
+      "damping": 0.06,
+      "gain_db": 9
+    },
+    {
+      "arm": "base",
+      "hold": 31,
+      "omit_symmetry_cells": false,
+      "freq": 0.9,
+      "damping": 0.06,
+      "gain_db": 18
+    },
+    {
+      "arm": "base",
+      "hold": 31,
+      "omit_symmetry_cells": true,
+      "freq": 0.9800000000000001,
+      "damping": 0.06,
+      "gain_db": 8
+    },
+    {
+      "arm": "extra",
+      "hold": 6,
+      "omit_symmetry_cells": false,
+      "freq": 0.9,
+      "damping": 0.06,
+      "gain_db": 18
+    },
+    {
+      "arm": "extra",
+      "hold": 6,
+      "omit_symmetry_cells": true,
+      "freq": 0.9700000000000001,
+      "damping": 0.0467986285142582,
+      "gain_db": 9
+    },
+    {
+      "arm": "extra",
+      "hold": 12,
+      "omit_symmetry_cells": false,
+      "freq": 0.9,
+      "damping": 0.06,
+      "gain_db": 18
+    },
+    {
+      "arm": "extra",
+      "hold": 12,
+      "omit_symmetry_cells": true,
+      "freq": 0.9700000000000001,
+      "damping": 0.036501860513592346,
+      "gain_db": 7
+    },
+    {
+      "arm": "extra",
+      "hold": 14,
+      "omit_symmetry_cells": false,
+      "freq": 0.9,
+      "damping": 0.06,
+      "gain_db": 18
+    },
+    {
+      "arm": "extra",
+      "hold": 14,
+      "omit_symmetry_cells": true,
+      "freq": 0.9800000000000001,
+      "damping": 0.0467986285142582,
+      "gain_db": 9
+    },
+    {
+      "arm": "extra",
+      "hold": 18,
+      "omit_symmetry_cells": false,
+      "freq": 0.9,
+      "damping": 0.06,
+      "gain_db": 18
+    },
+    {
+      "arm": "extra",
+      "hold": 18,
+      "omit_symmetry_cells": true,
+      "freq": 0.9800000000000001,
+      "damping": 0.0467986285142582,
+      "gain_db": 9
+    },
+    {
+      "arm": "extra",
+      "hold": 20,
+      "omit_symmetry_cells": false,
+      "freq": 0.9,
+      "damping": 0.06,
+      "gain_db": 18
+    },
+    {
+      "arm": "extra",
+      "hold": 20,
+      "omit_symmetry_cells": true,
+      "freq": 1.04,
+      "damping": 0.036501860513592346,
+      "gain_db": 6
+    },
+    {
+      "arm": "extra",
+      "hold": 28,
+      "omit_symmetry_cells": false,
+      "freq": 0.9600000000000001,
+      "damping": 0.06,
+      "gain_db": 18
+    },
+    {
+      "arm": "extra",
+      "hold": 28,
+      "omit_symmetry_cells": true,
+      "freq": 0.9900000000000001,
+      "damping": 0.06,
+      "gain_db": 9
+    },
+    {
+      "arm": "extra",
+      "hold": 29,
+      "omit_symmetry_cells": false,
+      "freq": 0.9,
+      "damping": 0.06,
+      "gain_db": 18
+    },
+    {
+      "arm": "extra",
+      "hold": 29,
+      "omit_symmetry_cells": true,
+      "freq": 0.9800000000000001,
+      "damping": 0.0467986285142582,
+      "gain_db": 9
+    },
+    {
+      "arm": "extra",
+      "hold": 31,
+      "omit_symmetry_cells": false,
+      "freq": 0.9,
+      "damping": 0.06,
+      "gain_db": 18
+    },
+    {
+      "arm": "extra",
+      "hold": 31,
+      "omit_symmetry_cells": true,
+      "freq": 0.9800000000000001,
+      "damping": 0.0467986285142582,
+      "gain_db": 9
+    }
+  ]
+}

@@ -1,0 +1,615 @@
+{
+  "protocol_sha256": "9915323a5af5ebcff41957f67b08dcb925a890b0080b7ef104e80f012b256849",
+  "data_sha256": "8d120cea2277b17bbb5a6663399ee3982548c699e65e5935dd6c42b2ec52b706",
+  "f06_sha256": "d391cc8a3df44ef74c252645521b36fcd8f4ed10e403f9ef2f76e867acb2bb0b",
+  "model_script_sha256": "a5e2b9e6f5a4f9f90a89b6e29110e6666f674b5c16c8cc30a8f128b7dc7a1328",
+  "run_script_sha256": "fb422bd778fc303cdc77e1ae75a28883ed0ee6cf94afba1fac300a9211923000",
+  "reader_sha256": "640998b96267d48acec80c80220ad7f0fbe756f55518f5ffa8cfb95e1a879a7b",
+  "bending_operator": {
+    "element": 2002,
+    "length_m": 0.1698225176471012,
+    "t": 0.8509283819628646,
+    "EI1_Nm2": 5103.267,
+    "rigid_roundoff_before_zero_Nm_per_modal_coordinate": 0.017315662721632943
+  },
+  "drive_geometry_map": {
+    "(6, '+X')": [
+      207,
+      0.041399043444789105
+    ],
+    "(6, '-Z')": [
+      207,
+      0.041399043444789105
+    ],
+    "(12, '+X')": [
+      220,
+      0.024955088824437522
+    ],
+    "(12, '-Y')": [
+      220,
+      0.024955088824437522
+    ],
+    "(12, '-Z')": [
+      220,
+      0.024955088824437522
+    ],
+    "(14, '+X')": [
+      307,
+      0.041399043444789105
+    ],
+    "(14, '-Z')": [
+      307,
+      0.041399043444789105
+    ],
+    "(18, '-Z')": [
+      318,
+      0.039520830999433335
+    ],
+    "(20, '+X')": [
+      320,
+      0.024955088824437522
+    ],
+    "(28, '-Y')": [
+      4000,
+      0.043923418787935806
+    ],
+    "(29, '+X')": [
+      4003,
+      0.03466498088325542
+    ],
+    "(29, '-Y')": [
+      4003,
+      0.03466498088325542
+    ],
+    "(31, '+X')": [
+      80301,
+      0.017460066021633913
+    ],
+    "(31, '-Y')": [
+      80301,
+      0.017460066021633913
+    ],
+    "(31, '-Z')": [
+      80301,
+      0.017460066021633913
+    ]
+  },
+  "motion_geometry_map": {
+    "(2, '+Z')": [
+      4,
+      0.08162803831185288
+    ],
+    "(6, '+Z')": [
+      207,
+      0.04155130608996943
+    ],
+    "(8, '+Z')": [
+      214,
+      0.024265399263839374
+    ],
+    "(10, '+Z')": [
+      218,
+      0.039646942792684235
+    ],
+    "(12, '+Z')": [
+      220,
+      0.025303097203632666
+    ],
+    "(14, '+Z')": [
+      307,
+      0.04471096824636976
+    ],
+    "(16, '+Z')": [
+      314,
+      0.025082892497887872
+    ],
+    "(18, '+Z')": [
+      318,
+      0.0418579242305027
+    ],
+    "(20, '+Z')": [
+      320,
+      0.026047713124301604
+    ],
+    "(23, '+Z')": [
+      9004,
+      0.04627440646013395
+    ],
+    "(26, '+Z')": [
+      9503,
+      0.04627440646013395
+    ],
+    "(31, '+Z')": [
+      4000,
+      0.043923418787935806
+    ]
+  },
+  "fits": [
+    {
+      "site": 6,
+      "arm": "base",
+      "motion_nodes": [
+        2
+      ],
+      "fitted_frequency_factor": 0.92,
+      "fitted_damping_ratio": 0.06,
+      "fitted_gain_db": -18.0,
+      "posterior_mean_gain_db": -17.864147438883123
+    },
+    {
+      "site": 6,
+      "arm": "extra",
+      "motion_nodes": [
+        2,
+        26
+      ],
+      "fitted_frequency_factor": 0.9700000000000001,
+      "fitted_damping_ratio": 0.06,
+      "fitted_gain_db": -18.0,
+      "posterior_mean_gain_db": -17.999999873737856
+    },
+    {
+      "site": 12,
+      "arm": "base",
+      "motion_nodes": [
+        2
+      ],
+      "fitted_frequency_factor": 0.93,
+      "fitted_damping_ratio": 0.06,
+      "fitted_gain_db": -18.0,
+      "posterior_mean_gain_db": -17.87459095377415
+    },
+    {
+      "site": 12,
+      "arm": "extra",
+      "motion_nodes": [
+        2,
+        23
+      ],
+      "fitted_frequency_factor": 0.9700000000000001,
+      "fitted_damping_ratio": 0.06,
+      "fitted_gain_db": -18.0,
+      "posterior_mean_gain_db": -17.99999987888598
+    },
+    {
+      "site": 14,
+      "arm": "base",
+      "motion_nodes": [
+        2
+      ],
+      "fitted_frequency_factor": 0.92,
+      "fitted_damping_ratio": 0.06,
+      "fitted_gain_db": -18.0,
+      "posterior_mean_gain_db": -17.86441295413782
+    },
+    {
+      "site": 14,
+      "arm": "extra",
+      "motion_nodes": [
+        2,
+        26
+      ],
+      "fitted_frequency_factor": 0.9500000000000001,
+      "fitted_damping_ratio": 0.06,
+      "fitted_gain_db": -18.0,
+      "posterior_mean_gain_db": -17.999999865380822
+    },
+    {
+      "site": 18,
+      "arm": "base",
+      "motion_nodes": [
+        2
+      ],
+      "fitted_frequency_factor": 0.9,
+      "fitted_damping_ratio": 0.06,
+      "fitted_gain_db": -18.0,
+      "posterior_mean_gain_db": -17.792266056143614
+    },
+    {
+      "site": 18,
+      "arm": "extra",
+      "motion_nodes": [
+        2,
+        26
+      ],
+      "fitted_frequency_factor": 0.93,
+      "fitted_damping_ratio": 0.06,
+      "fitted_gain_db": -18.0,
+      "posterior_mean_gain_db": -17.99999985413124
+    },
+    {
+      "site": 20,
+      "arm": "base",
+      "motion_nodes": [
+        2
+      ],
+      "fitted_frequency_factor": 0.9400000000000001,
+      "fitted_damping_ratio": 0.06,
+      "fitted_gain_db": -18.0,
+      "posterior_mean_gain_db": -17.93135984325121
+    },
+    {
+      "site": 20,
+      "arm": "extra",
+      "motion_nodes": [
+        2,
+        23
+      ],
+      "fitted_frequency_factor": 0.9700000000000001,
+      "fitted_damping_ratio": 0.06,
+      "fitted_gain_db": -18.0,
+      "posterior_mean_gain_db": -17.999999905331713
+    },
+    {
+      "site": 28,
+      "arm": "base",
+      "motion_nodes": [
+        2
+      ],
+      "fitted_frequency_factor": 0.9400000000000001,
+      "fitted_damping_ratio": 0.06,
+      "fitted_gain_db": -18.0,
+      "posterior_mean_gain_db": -17.99999983403312
+    },
+    {
+      "site": 28,
+      "arm": "extra",
+      "motion_nodes": [
+        2,
+        23
+      ],
+      "fitted_frequency_factor": 0.9800000000000001,
+      "fitted_damping_ratio": 0.06,
+      "fitted_gain_db": -18.0,
+      "posterior_mean_gain_db": -17.999999999880377
+    },
+    {
+      "site": 29,
+      "arm": "base",
+      "motion_nodes": [
+        2
+      ],
+      "fitted_frequency_factor": 0.9400000000000001,
+      "fitted_damping_ratio": 0.06,
+      "fitted_gain_db": -18.0,
+      "posterior_mean_gain_db": -17.999865053094727
+    },
+    {
+      "site": 29,
+      "arm": "extra",
+      "motion_nodes": [
+        2,
+        23
+      ],
+      "fitted_frequency_factor": 0.9700000000000001,
+      "fitted_damping_ratio": 0.06,
+      "fitted_gain_db": -18.0,
+      "posterior_mean_gain_db": -17.999999996661618
+    },
+    {
+      "site": 31,
+      "arm": "base",
+      "motion_nodes": [
+        2
+      ],
+      "fitted_frequency_factor": 0.93,
+      "fitted_damping_ratio": 0.06,
+      "fitted_gain_db": -18.0,
+      "posterior_mean_gain_db": -17.998011979045817
+    },
+    {
+      "site": 31,
+      "arm": "extra",
+      "motion_nodes": [
+        2,
+        26
+      ],
+      "fitted_frequency_factor": 0.9600000000000001,
+      "fitted_damping_ratio": 0.06,
+      "fitted_gain_db": -18.0,
+      "posterior_mean_gain_db": -17.999999987998372
+    }
+  ],
+  "predictions_db": [
+    {
+      "site": 6,
+      "direction": "+X",
+      "arm": "base",
+      "nominal": -3.792569028004211,
+      "deterministic": -31.40076001971135,
+      "bayesian": -31.398805637362376,
+      "lower90": -41.14955105533279,
+      "upper90": -21.376490603485905
+    },
+    {
+      "site": 6,
+      "direction": "-Z",
+      "arm": "base",
+      "nominal": 9.360396944411283,
+      "deterministic": -18.272354219535632,
+      "bayesian": -18.2655802842919,
+      "lower90": -28.017508500378685,
+      "upper90": -8.24444585098546
+    },
+    {
+      "site": 6,
+      "direction": "+X",
+      "arm": "extra",
+      "nominal": -3.792569028004211,
+      "deterministic": -31.399528712098057,
+      "bayesian": -31.399528712098057,
+      "lower90": -41.26934382407359,
+      "upper90": -21.531098114983227
+    },
+    {
+      "site": 6,
+      "direction": "-Z",
+      "arm": "extra",
+      "nominal": 9.360396944411283,
+      "deterministic": -18.26516556857965,
+      "bayesian": -18.26516556857965,
+      "lower90": -28.13642164730093,
+      "upper90": -8.398176295288172
+    },
+    {
+      "site": 12,
+      "direction": "+X",
+      "arm": "base",
+      "nominal": 12.401579237348951,
+      "deterministic": -16.907985759410963,
+      "bayesian": -16.90854332102313,
+      "lower90": -26.668529423655947,
+      "upper90": -6.897986246404095
+    },
+    {
+      "site": 12,
+      "direction": "-Y",
+      "arm": "base",
+      "nominal": 10.448161594971946,
+      "deterministic": -16.596013788196878,
+      "bayesian": -16.596013788196878,
+      "lower90": -26.368657932538873,
+      "upper90": -6.598065271312295
+    },
+    {
+      "site": 12,
+      "direction": "-Z",
+      "arm": "base",
+      "nominal": 36.9146351220303,
+      "deterministic": 9.815886510175837,
+      "bayesian": 9.806186161330313,
+      "lower90": 0.03898391816463913,
+      "upper90": 19.809557787945174
+    },
+    {
+      "site": 12,
+      "direction": "+X",
+      "arm": "extra",
+      "nominal": 12.401579237348951,
+      "deterministic": -16.910986859366748,
+      "bayesian": -16.90854332102313,
+      "lower90": -26.7784407473836,
+      "upper90": -7.040196784616905
+    },
+    {
+      "site": 12,
+      "direction": "-Y",
+      "arm": "extra",
+      "nominal": 10.448161594971946,
+      "deterministic": -16.59164910955315,
+      "bayesian": -16.59164910955315,
+      "lower90": -26.47121171856694,
+      "upper90": -6.732915677801268
+    },
+    {
+      "site": 12,
+      "direction": "-Z",
+      "arm": "extra",
+      "nominal": 36.9146351220303,
+      "deterministic": 9.816920670582022,
+      "bayesian": 9.806186161330313,
+      "lower90": -0.06865084148612928,
+      "upper90": 19.66967856224384
+    },
+    {
+      "site": 14,
+      "direction": "+X",
+      "arm": "base",
+      "nominal": -3.78590327575905,
+      "deterministic": -31.35753367027377,
+      "bayesian": -31.35082848672311,
+      "lower90": -41.103372773291646,
+      "upper90": -21.33034635674974
+    },
+    {
+      "site": 14,
+      "direction": "-Z",
+      "arm": "base",
+      "nominal": 9.7591973190059,
+      "deterministic": -16.10691654247553,
+      "bayesian": -16.10691654247553,
+      "lower90": -25.858602385443024,
+      "upper90": -6.085617335121421
+    },
+    {
+      "site": 14,
+      "direction": "+X",
+      "arm": "extra",
+      "nominal": -3.78590327575905,
+      "deterministic": -31.340421815166145,
+      "bayesian": -31.340421815166145,
+      "lower90": -41.2082390754861,
+      "upper90": -21.46998853280256
+    },
+    {
+      "site": 14,
+      "direction": "-Z",
+      "arm": "extra",
+      "nominal": 9.7591973190059,
+      "deterministic": -16.10562300670906,
+      "bayesian": -16.10562300670906,
+      "lower90": -25.97688378424844,
+      "upper90": -6.23863754534615
+    },
+    {
+      "site": 18,
+      "direction": "-Z",
+      "arm": "base",
+      "nominal": 33.82483433760018,
+      "deterministic": 6.686801812787429,
+      "bayesian": 6.685522395601687,
+      "lower90": -3.0130863814356488,
+      "upper90": 16.776805394225324
+    },
+    {
+      "site": 18,
+      "direction": "-Z",
+      "arm": "extra",
+      "nominal": 33.82483433760018,
+      "deterministic": 6.703070418241634,
+      "bayesian": 6.694024495649899,
+      "lower90": -3.184569924920687,
+      "upper90": 16.55375466152275
+    },
+    {
+      "site": 20,
+      "direction": "+X",
+      "arm": "base",
+      "nominal": 12.376740405654797,
+      "deterministic": -17.206016912397565,
+      "bayesian": -17.206016912397565,
+      "lower90": -27.015438011948504,
+      "upper90": -7.259023123781033
+    },
+    {
+      "site": 20,
+      "direction": "+X",
+      "arm": "extra",
+      "nominal": 12.376740405654797,
+      "deterministic": -17.20683494514709,
+      "bayesian": -17.206640633180434,
+      "lower90": -27.075423081708472,
+      "upper90": -7.33717928859093
+    },
+    {
+      "site": 28,
+      "direction": "-Y",
+      "arm": "base",
+      "nominal": 3.3565612671125793,
+      "deterministic": -24.303231429587708,
+      "bayesian": -24.29606251059313,
+      "lower90": -34.16533205158637,
+      "upper90": -14.427079162617918
+    },
+    {
+      "site": 28,
+      "direction": "-Y",
+      "arm": "extra",
+      "nominal": 3.3565612671125793,
+      "deterministic": -24.280018401248498,
+      "bayesian": -24.280018401248498,
+      "lower90": -34.14861212286402,
+      "upper90": -14.410360426940251
+    },
+    {
+      "site": 29,
+      "direction": "+X",
+      "arm": "base",
+      "nominal": 15.480076252090768,
+      "deterministic": -12.59924176947409,
+      "bayesian": -12.598195219266849,
+      "lower90": -22.467332229286093,
+      "upper90": -2.729051486334354
+    },
+    {
+      "site": 29,
+      "direction": "-Y",
+      "arm": "base",
+      "nominal": 17.067603326008623,
+      "deterministic": -10.428775135421255,
+      "bayesian": -10.428775135421255,
+      "lower90": -20.298392480743715,
+      "upper90": -0.5601106846843525
+    },
+    {
+      "site": 29,
+      "direction": "+X",
+      "arm": "extra",
+      "nominal": 15.480076252090768,
+      "deterministic": -12.598197355053113,
+      "bayesian": -12.598195219266849,
+      "lower90": -22.467204060292516,
+      "upper90": -2.7289604522379958
+    },
+    {
+      "site": 29,
+      "direction": "-Y",
+      "arm": "extra",
+      "nominal": 17.067603326008623,
+      "deterministic": -10.43858580678295,
+      "bayesian": -10.43858580678295,
+      "lower90": -20.309583041896982,
+      "upper90": -0.5713298503703944
+    },
+    {
+      "site": 31,
+      "direction": "+X",
+      "arm": "base",
+      "nominal": -1.464733246831724,
+      "deterministic": -29.283409390344186,
+      "bayesian": -29.28428726367747,
+      "lower90": -39.1514499577593,
+      "upper90": -19.412662221163153
+    },
+    {
+      "site": 31,
+      "direction": "-Y",
+      "arm": "base",
+      "nominal": 0.23773490466366534,
+      "deterministic": -27.402965921845656,
+      "bayesian": -27.39931824721159,
+      "lower90": -37.26852205196539,
+      "upper90": -17.529731668761833
+    },
+    {
+      "site": 31,
+      "direction": "-Z",
+      "arm": "base",
+      "nominal": 16.854614369488477,
+      "deterministic": -10.26523117750621,
+      "bayesian": -10.285996740092273,
+      "lower90": -20.14716846500868,
+      "upper90": -0.40831361539135563
+    },
+    {
+      "site": 31,
+      "direction": "+X",
+      "arm": "extra",
+      "nominal": -1.464733246831724,
+      "deterministic": -29.283391819707184,
+      "bayesian": -29.28428726367747,
+      "lower90": -39.153417210416215,
+      "upper90": -19.415173357460937
+    },
+    {
+      "site": 31,
+      "direction": "-Y",
+      "arm": "extra",
+      "nominal": 0.23773490466366534,
+      "deterministic": -27.39468791485545,
+      "bayesian": -27.39468791485545,
+      "lower90": -37.26392575839419,
+      "upper90": -17.525681410311158
+    },
+    {
+      "site": 31,
+      "direction": "-Z",
+      "arm": "extra",
+      "nominal": 16.854614369488477,
+      "deterministic": -10.261079612496605,
+      "bayesian": -10.261658041840317,
+      "lower90": -20.141860432592306,
+      "upper90": -0.4035674018786733
+    }
+  ]
+}

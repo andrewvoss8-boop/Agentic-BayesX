@@ -1,0 +1,1 @@
+Post-hoc only {'11101X': -2.266211764732571, '11110Y': -2.2690269247337174} eligible 262 passed 0 fraction 0.0 reportable exploratory median (dB) None

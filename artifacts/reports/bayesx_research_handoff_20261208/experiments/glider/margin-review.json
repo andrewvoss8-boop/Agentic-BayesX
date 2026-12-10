@@ -1,0 +1,88 @@
+{
+  "base": [
+    {
+      "method": "nominal_plus_6db",
+      "allowance_added_to_column_db": 6.0,
+      "exceedances": 4,
+      "measured_directions": 15,
+      "worst_shortfall_db": 8.942745116935917,
+      "median_signed_headroom_equal_site_db": 1.9828766643893663,
+      "missed": [
+        "28-Y",
+        "31+X",
+        "31-Y",
+        "31-Z"
+      ]
+    },
+    {
+      "method": "updated_plus_6db",
+      "allowance_added_to_column_db": 6.0,
+      "exceedances": 0,
+      "measured_directions": 15,
+      "worst_shortfall_db": 0.0,
+      "median_signed_headroom_equal_site_db": 11.285945209688498,
+      "missed": []
+    },
+    {
+      "method": "updated_plus_matched_gaussian_margin",
+      "allowance_added_to_column_db": 9.86912176170883,
+      "exceedances": 0,
+      "measured_directions": 15,
+      "worst_shortfall_db": 0.0,
+      "median_signed_headroom_equal_site_db": 15.155066971397327,
+      "missed": []
+    },
+    {
+      "method": "bayesian_upper_endpoint",
+      "allowance_added_to_column_db": 0.0,
+      "exceedances": 0,
+      "measured_directions": 15,
+      "worst_shortfall_db": 0.0,
+      "median_signed_headroom_equal_site_db": 15.187059829116135,
+      "missed": []
+    }
+  ],
+  "extra": [
+    {
+      "method": "nominal_plus_6db",
+      "allowance_added_to_column_db": 6.0,
+      "exceedances": 4,
+      "measured_directions": 15,
+      "worst_shortfall_db": 8.942745116935917,
+      "median_signed_headroom_equal_site_db": 1.9828766643893663,
+      "missed": [
+        "28-Y",
+        "31+X",
+        "31-Y",
+        "31-Z"
+      ]
+    },
+    {
+      "method": "updated_plus_6db",
+      "allowance_added_to_column_db": 6.0,
+      "exceedances": 0,
+      "measured_directions": 15,
+      "worst_shortfall_db": 0.0,
+      "median_signed_headroom_equal_site_db": 11.285945209688498,
+      "missed": []
+    },
+    {
+      "method": "updated_plus_matched_gaussian_margin",
+      "allowance_added_to_column_db": 9.86912176170883,
+      "exceedances": 0,
+      "measured_directions": 15,
+      "worst_shortfall_db": 0.0,
+      "median_signed_headroom_equal_site_db": 15.155066971397327,
+      "missed": []
+    },
+    {
+      "method": "bayesian_upper_endpoint",
+      "allowance_added_to_column_db": 0.0,
+      "exceedances": 0,
+      "measured_directions": 15,
+      "worst_shortfall_db": 0.0,
+      "median_signed_headroom_equal_site_db": 15.170272051247148,
+      "missed": []
+    }
+  ]
+}

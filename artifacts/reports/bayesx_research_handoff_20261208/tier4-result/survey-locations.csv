@@ -1,0 +1,263 @@
+drive,node,axis,group,group_name,location,x_in,y_in,z_in,distance_in,error_db
+11101X,10101,X,10,Steel panel below steel bulkhead,"X+, Center of panel, 6 inches below steel bulkhead",8.937482,-0.499999,6.37499,3.5999950000000003,6.8508298786336885
+11101X,10102,Y,10,Steel panel below steel bulkhead,"Y+, Center of panel, 6 inches below steel bulkhead",0.499999,8.937482,6.37499,13.161197931825011,10.297146024341368
+11101X,10103,X,10,Steel panel below steel bulkhead,"X-, Center of panel, 6 inches below steel bulkhead",-8.93748,0.0,6.37499,18.24072996076281,6.69135244336856
+11101X,10104,Y,10,Steel panel below steel bulkhead,"Y-, Center of panel, 6 inches below steel bulkhead",-0.499999,-8.93748,6.37499,13.161196649649568,8.17086662142817
+11101X,1101,Z,1,Top disk,Center of the disk (as close to lifting bolt as possible),0.1736479,0.9848063,57.74989,55.68885449685831,8.79570911520003
+11101X,1102,Y,1,Top disk,"X+, 8 inches from disk center",7.999984,0.0,57.74989,54.98516146890023,16.676155725142866
+11101X,1102,Z,1,Top disk,"X+, 8 inches from disk center",7.999984,0.0,57.74989,54.98516146890023,7.806194525278995
+11101X,1103,X,1,Top disk,"Y+, 8 inches from disk center",0.0,7.999984,57.74989,56.34152443590463,5.907774821310749
+11101X,1103,Z,1,Top disk,"Y+, 8 inches from disk center",0.0,7.999984,57.74989,56.34152443590463,12.122088358043083
+11101X,1104,Y,1,Top disk,"X-, 8 inches from disk center",-7.99998,0.0,57.74989,57.52709534004364,13.703396241172266
+11101X,1104,Z,1,Top disk,"X-, 8 inches from disk center",-7.99998,0.0,57.74989,57.52709534004364,9.066158409725162
+11101X,1105,X,1,Top disk,"Y-, 8 inches from disk center",0.0,-7.99998,57.74989,56.199353908756905,9.903197813135339
+11101X,1105,Z,1,Top disk,"Y-, 8 inches from disk center",0.0,-7.99998,57.74989,56.199353908756905,10.661454000800148
+11101X,11102,X,11,ShockSat bottom,"X+, 5.5 inches to the right of center accel, 2.5 inches above ShockSat bottom",8.937482,4.499995,2.774995,4.999994,7.420901611901954
+11101X,11103,Y,11,ShockSat bottom,"Y+, 5.5 inches to the left of center accel, 2.5 inches above ShockSat bottom",5.49999,8.937482,2.774995,10.044023042358326,8.012872452122675
+11101X,11104,Y,11,ShockSat bottom,"Y+, Center of panel, 2.5 inches above ShockSat bottom",-0.25,8.937482,2.774995,13.17102399685328,8.145076783846456
+11101X,11105,Y,11,ShockSat bottom,"Y+, 5.5 inches to the right of center accel, 2.5 inches above ShockSat bottom",-5.5,8.937482,2.774995,17.248389319750554,7.589169115216225
+11101X,11106,X,11,ShockSat bottom,"X-, 5.5 inches to the left of center accel, 2.5 inches above ShockSat bottom",-8.93748,4.999995,2.774995,18.701983865394602,10.425825341628357
+11101X,11107,X,11,ShockSat bottom,"X-, Center of panel, 2.5 inches above ShockSat bottom",-8.93748,-0.499999,2.774995,17.874962,9.150025525039894
+11101X,11108,X,11,ShockSat bottom,"X-, 5.5 inches to the right of center accel, 2.5 inches above ShockSat bottom",-8.93748,-6.0,2.774995,18.701985923998688,10.990037103976238
+11101X,11109,Y,11,ShockSat bottom,"Y-, 5.5 inches to the left of center accel, 2.5 inches above ShockSat bottom",-5.5,-8.93748,2.774995,16.722199978641715,7.55048829201582
+11101X,11110,Y,11,ShockSat bottom,"Y-, Center of panel, 2.5 inches above ShockSat bottom",0.0,-8.93748,2.774995,12.29104023773761,5.922445175945569
+11101X,11111,Y,11,ShockSat bottom,"Y-, 5.5 inches to the right of center accel, 2.5 inches above ShockSat bottom",5.49999,-8.93748,2.774995,9.110841721565851,11.513498286155809
+11101X,11112,X,11,ShockSat bottom,"X+, 5.5 inches to the left of center accel, 2.5 inches above ShockSat bottom",8.937482,-6.0,2.774995,5.500001,5.857224237472018
+11101X,2101,X,2,Support bar and panel intersection,"X+, Support bar and panel intersection",9.37498,0.0,46.74991,43.97993352379276,10.553413688259159
+11101X,2101,Y,2,Support bar and panel intersection,"X+, Support bar and panel intersection",9.37498,0.0,46.74991,43.97993352379276,11.106024337809519
+11101X,2101,Z,2,Support bar and panel intersection,"X+, Support bar and panel intersection",9.37498,0.0,46.74991,43.97993352379276,7.787195407644864
+11101X,2102,X,2,Support bar and panel intersection,"Y+, Support bar and panel intersection",0.0,8.937482,46.87491,45.97550581704252,7.639495675091803
+11101X,2102,Y,2,Support bar and panel intersection,"Y+, Support bar and panel intersection",0.0,8.937482,46.87491,45.97550581704252,15.905774739762665
+11101X,2102,Z,2,Support bar and panel intersection,"Y+, Support bar and panel intersection",0.0,8.937482,46.87491,45.97550581704252,9.459994612888481
+11101X,2103,X,2,Support bar and panel intersection,"X-, Support bar and panel intersection",-9.37498,0.0,46.74991,47.638108828527926,10.228873631413604
+11101X,2103,Y,2,Support bar and panel intersection,"X-, Support bar and panel intersection",-9.37498,0.0,46.74991,47.638108828527926,12.646243313652331
+11101X,2103,Z,2,Support bar and panel intersection,"X-, Support bar and panel intersection",-9.37498,0.0,46.74991,47.638108828527926,7.168252442528322
+11101X,2104,X,2,Support bar and panel intersection,"Y-, Support bar and panel intersection",0.0,-8.93748,46.87491,45.78069651209896,5.811677037655418
+11101X,2104,Y,2,Support bar and panel intersection,"Y-, Support bar and panel intersection",0.0,-8.93748,46.87491,45.78069651209896,14.095176789236406
+11101X,2104,Z,2,Support bar and panel intersection,"Y-, Support bar and panel intersection",0.0,-8.93748,46.87491,45.78069651209896,9.686436633472496
+11101X,3101,X,3,Cross,"X+Y+ corner, Placed on X+ panel, Level with cross",8.93748,7.499985,42.37542,40.400413415965005,8.099616032821562
+11101X,3101,Y,3,Cross,"X+Y+ corner, Placed on X+ panel, Level with cross",8.93748,7.499985,42.37542,40.400413415965005,11.257974865766283
+11101X,3101,Z,3,Cross,"X+Y+ corner, Placed on X+ panel, Level with cross",8.93748,7.499985,42.37542,40.400413415965005,9.786775303656835
+11101X,3102,X,3,Cross,"X-Y+ corner, Placed on X- panel, Level with cross",-8.93748,8.249985,42.37542,44.32008739479566,7.651153379358373
+11101X,3102,Y,3,Cross,"X-Y+ corner, Placed on X- panel, Level with cross",-8.93748,8.249985,42.37542,44.32008739479566,11.823409924221721
+11101X,3102,Z,3,Cross,"X-Y+ corner, Placed on X- panel, Level with cross",-8.93748,8.249985,42.37542,44.32008739479566,6.98523612787239
+11101X,3103,X,3,Cross,"X-Y- corner, Placed on X- panel, Level with cross",-8.93748,-8.01852,42.37542,44.093492543792784,5.701845897454892
+11101X,3103,Y,3,Cross,"X-Y- corner, Placed on X- panel, Level with cross",-8.93748,-8.01852,42.37542,44.093492543792784,10.631083621557497
+11101X,3103,Z,3,Cross,"X-Y- corner, Placed on X- panel, Level with cross",-8.93748,-8.01852,42.37542,44.093492543792784,6.459793958572453
+11101X,3104,X,3,Cross,"X+Y- corner, Placed on X+ panel, Level with cross",8.93748,-8.28706,42.37542,40.3587906062403,5.004511709145742
+11101X,3104,Y,3,Cross,"X+Y- corner, Placed on X+ panel, Level with cross",8.93748,-8.28706,42.37542,40.3587906062403,11.518069561473308
+11101X,3104,Z,3,Cross,"X+Y- corner, Placed on X+ panel, Level with cross",8.93748,-8.28706,42.37542,40.3587906062403,10.147372135086021
+11101X,3201,Z,3,Cross,Center of cross,0.0,0.0,42.37542,40.599535018038694,13.123370883245501
+11101X,3202,Z,3,Cross,"X+, 3.5 inches from cross center",3.369993,0.0,42.37542,39.99300680051135,8.929903290553252
+11101X,3203,Z,3,Cross,"Y+, 3.5 inches from cross center",0.0,3.369993,42.37542,40.780498804710724,13.641191502950214
+11101X,3204,Z,3,Cross,"X-, 3.5 inches from cross center",-3.36999,0.0,42.37542,41.47188838492178,10.438039813381163
+11101X,3205,Z,3,Cross,"Y-, 3.5 inches from cross center",0.0,-3.36999,42.37542,40.697777494858734,12.314291251109697
+11101X,4101,X,4,Aluminum panel above aluminum bulkhead,"X+, Center of panel, 5.25 inches above aluminum bulkhead",8.937481,0.0,35.60231,32.83112256852067,8.296971590220696
+11101X,4102,Y,4,Aluminum panel above aluminum bulkhead,"Y+, Center of panel, 5.25 inches above aluminum bulkhead",0.0,8.937482,35.60231,35.30690077357273,12.378844680169546
+11101X,4103,X,4,Aluminum panel above aluminum bulkhead,"X-, Center of panel, 5.25 inches above aluminum bulkhead",-8.93748,0.0,35.60231,37.3817719699143,8.555125824673182
+11101X,4104,Y,4,Aluminum panel above aluminum bulkhead,"Y-, Center of panel, 5.25 inches above aluminum bulkhead",0.0,-8.93748,35.60231,35.05284981616916,14.943455642941283
+11101X,5101,X,5,Aluminum bulkhead,"X+Y+ corner, Placed on X+ panel, Level with aluminum bulkhead",8.93748,7.499985,30.37494,28.73598280907206,7.19992441306626
+11101X,5101,Y,5,Aluminum bulkhead,"X+Y+ corner, Placed on X+ panel, Level with aluminum bulkhead",8.93748,7.499985,30.37494,28.73598280907206,15.518638791715192
+11101X,5101,Z,5,Aluminum bulkhead,"X+Y+ corner, Placed on X+ panel, Level with aluminum bulkhead",8.93748,7.499985,30.37494,28.73598280907206,11.129800140102688
+11101X,5102,X,5,Aluminum bulkhead,"X-Y+ corner, Placed on X- panel, Level with aluminum bulkhead",-8.93748,7.749985,30.69494,34.16284284576922,8.04875252241083
+11101X,5102,Y,5,Aluminum bulkhead,"X-Y+ corner, Placed on X- panel, Level with aluminum bulkhead",-8.93748,7.749985,30.69494,34.16284284576922,17.449526835756778
+11101X,5102,Z,5,Aluminum bulkhead,"X-Y+ corner, Placed on X- panel, Level with aluminum bulkhead",-8.93748,7.749985,30.69494,34.16284284576922,11.264180887563736
+11101X,5103,X,5,Aluminum bulkhead,"X-Y- corner, Placed on X- panel, Level with aluminum bulkhead",-8.93748,-8.01852,30.37494,33.7312820469651,5.957470926522211
+11101X,5103,Y,5,Aluminum bulkhead,"X-Y- corner, Placed on X- panel, Level with aluminum bulkhead",-8.93748,-8.01852,30.37494,33.7312820469651,15.503182003652103
+11101X,5103,Z,5,Aluminum bulkhead,"X-Y- corner, Placed on X- panel, Level with aluminum bulkhead",-8.93748,-8.01852,30.37494,33.7312820469651,7.003492684738904
+11101X,5104,X,5,Aluminum bulkhead,"X+Y- corner, Placed on X+ panel, Level with aluminum bulkhead",8.93748,-8.28706,30.37494,28.677435084413492,6.284547122224822
+11101X,5104,Y,5,Aluminum bulkhead,"X+Y- corner, Placed on X+ panel, Level with aluminum bulkhead",8.93748,-8.28706,30.37494,28.677435084413492,13.515825045338294
+11101X,5104,Z,5,Aluminum bulkhead,"X+Y- corner, Placed on X+ panel, Level with aluminum bulkhead",8.93748,-8.28706,30.37494,28.677435084413492,10.693111232694067
+11101X,5201,X,5,Aluminum bulkhead,Center of aluminum bulkhead,0.0,0.0,30.37494,29.015264043316062,9.091184053323122
+11101X,5201,Y,5,Aluminum bulkhead,Center of aluminum bulkhead,0.0,0.0,30.37494,29.015264043316062,22.5970128368424
+11101X,5201,Z,5,Aluminum bulkhead,Center of aluminum bulkhead,0.0,0.0,30.37494,29.015264043316062,16.033585271294378
+11101X,5202,Z,5,Aluminum bulkhead,"X+Y+, 4.5 inches from bulkhead center",3.249995,3.249995,30.37494,28.428276897804235,10.255875968948768
+11101X,5203,Z,5,Aluminum bulkhead,"X-Y+, 4.5 inches from bulkhead center",-3.25,3.249995,30.37494,30.40319286692411,11.511165982216077
+11101X,5204,Z,5,Aluminum bulkhead,"X-Y-, 4.5 inches from bulkhead center ",-3.25,-3.24999,30.37494,30.29610753881478,9.449382704096191
+11101X,5205,Z,5,Aluminum bulkhead,"X+Y-, 4.5 inches from bulkhead center",3.249995,-3.24999,30.37494,28.313723225289092,11.557257441466433
+11101X,6101,X,6,Aluminum panel below aluminum bulkhead,"X+, Center of panel, 7.5 inches below aluminum bulkhead",8.937482,0.0,22.70829,19.93956490390465,8.82558512597861
+11101X,6102,Y,6,Aluminum panel below aluminum bulkhead,"Y+, Center of panel, 7.5 inches below aluminum bulkhead",0.0,8.937482,22.70829,23.796656943417705,11.73174817782919
+11101X,6103,X,6,Aluminum panel below aluminum bulkhead,"X-, Center of panel, 7.5 inches below aluminum bulkhead",-8.93748,0.0,22.70829,26.778732514039383,8.134656425736239
+11101X,6104,Y,6,Aluminum panel below aluminum bulkhead,"Y-, Center of panel, 7.5 inches below aluminum bulkhead",0.0,-8.93748,22.70829,23.41806823123355,14.614359615034068
+11101X,7101,Z,7,Aluminum side of middle flange,"X+, Aluminum side of middle flange, Right above curve",8.937482,0.0,19.19441,16.427026144199868,11.373552971126415
+11101X,7102,X,7,Aluminum side of middle flange,"X+Y+ corner, Placed on X+ panel, Aluminum side of middle flange, Right above curve",8.937482,7.499985,19.19441,18.26463612948479,7.156196506580374
+11101X,7102,Y,7,Aluminum side of middle flange,"X+Y+ corner, Placed on X+ panel, Aluminum side of middle flange, Right above curve",8.937482,7.499985,19.19441,18.26463612948479,12.74140046752084
+11101X,7102,Z,7,Aluminum side of middle flange,"X+Y+ corner, Placed on X+ panel, Aluminum side of middle flange, Right above curve",8.937482,7.499985,19.19441,18.26463612948479,9.82136834541261
+11101X,7103,Z,7,Aluminum side of middle flange,"Y+, Aluminum side of middle flange, Right above curve",0.0,8.937482,19.19441,20.941390141724355,10.6158948420127
+11101X,7104,X,7,Aluminum side of middle flange,"X-Y+ corner, Placed on X- panel, Aluminum side of middle flange, Right above curve",-8.93748,8.249985,19.19441,25.800652616628227,9.87964610753749
+11101X,7104,Y,7,Aluminum side of middle flange,"X-Y+ corner, Placed on X- panel, Aluminum side of middle flange, Right above curve",-8.93748,8.249985,19.19441,25.800652616628227,10.049432062182992
+11101X,7104,Z,7,Aluminum side of middle flange,"X-Y+ corner, Placed on X- panel, Aluminum side of middle flange, Right above curve",-8.93748,8.249985,19.19441,25.800652616628227,7.448825175922575
+11101X,7105,Z,7,Aluminum side of middle flange,"X-, Aluminum side of middle flange, Right above curve",-8.93748,0.0,19.19441,24.276767792349748,9.9915305611902
+11101X,7106,X,7,Aluminum side of middle flange,"X-Y- corner, Placed on X- panel, Aluminum side of middle flange, Right above curve",-8.93748,-8.01852,19.12496,25.36461669393232,6.592292839018558
+11101X,7106,Y,7,Aluminum side of middle flange,"X-Y- corner, Placed on X- panel, Aluminum side of middle flange, Right above curve",-8.93748,-8.01852,19.12496,25.36461669393232,11.656754868722242
+11101X,7106,Z,7,Aluminum side of middle flange,"X-Y- corner, Placed on X- panel, Aluminum side of middle flange, Right above curve",-8.93748,-8.01852,19.12496,25.36461669393232,6.629237751185867
+11101X,7107,Z,7,Aluminum side of middle flange,"Y-, Aluminum side of middle flange, Right above curve",0.0,-8.93748,19.19441,20.510164774274973,10.737713654807658
+11101X,7108,X,7,Aluminum side of middle flange,"X+Y- corner, Placed on X+ panel, Aluminum side of middle flange, Right above curve",8.937482,-8.28706,19.19441,18.172383111742555,5.71931444770008
+11101X,7108,Y,7,Aluminum side of middle flange,"X+Y- corner, Placed on X+ panel, Aluminum side of middle flange, Right above curve",8.937482,-8.28706,19.19441,18.172383111742555,10.479152332684416
+11101X,7108,Z,7,Aluminum side of middle flange,"X+Y- corner, Placed on X+ panel, Aluminum side of middle flange, Right above curve",8.937482,-8.28706,19.19441,18.172383111742555,11.331021201744527
+11101X,8101,Z,8,Steel side of middle flange,"X+, Steel side of middle flange, Right above curve",8.937482,-0.499999,17.18746,14.412465000000001,12.745711645123352
+11101X,8102,X,8,Steel side of middle flange,"X+Y+ corner, Placed on X+ panel, Steel side of middle flange, Right above curve",8.937482,7.499995,17.06246,16.37472320762281,7.443806985645886
+11101X,8102,Y,8,Steel side of middle flange,"X+Y+ corner, Placed on X+ panel, Steel side of middle flange, Right above curve",8.937482,7.499995,17.06246,16.37472320762281,12.541696141937056
+11101X,8102,Z,8,Steel side of middle flange,"X+Y+ corner, Placed on X+ panel, Steel side of middle flange, Right above curve",8.937482,7.499995,17.06246,16.37472320762281,11.278371106583485
+11101X,8103,Z,8,Steel side of middle flange,"Y+, Steel side of middle flange, Right above curve",0.0,8.937482,17.18747,19.407835215482173,11.824755110994829
+11101X,8104,X,8,Steel side of middle flange,"X-Y+ corner, Placed on X- panel, Steel side of middle flange, Right above curve",-8.93748,8.312488,17.18746,24.594579504493222,6.785502259006702
+11101X,8104,Y,8,Steel side of middle flange,"X-Y+ corner, Placed on X- panel, Steel side of middle flange, Right above curve",-8.93748,8.312488,17.18746,24.594579504493222,11.775470840867762
+11101X,8104,Z,8,Steel side of middle flange,"X-Y+ corner, Placed on X- panel, Steel side of middle flange, Right above curve",-8.93748,8.312488,17.18746,24.594579504493222,7.596189920071005
+11101X,8105,Z,8,Steel side of middle flange,"X-, Steel side of middle flange, Right above curve",-8.93748,-0.499999,17.18746,22.96156383780663,9.047981383151505
+11101X,8106,X,8,Steel side of middle flange,"X-Y- corner, Placed on X- panel, Steel side of middle flange, Right above curve",-8.93748,-7.5,17.06246,23.930021659573775,7.657420058922706
+11101X,8106,Y,8,Steel side of middle flange,"X-Y- corner, Placed on X- panel, Steel side of middle flange, Right above curve",-8.93748,-7.5,17.06246,23.930021659573775,11.026397342040944
+11101X,8106,Z,8,Steel side of middle flange,"X-Y- corner, Placed on X- panel, Steel side of middle flange, Right above curve",-8.93748,-7.5,17.06246,23.930021659573775,6.6005430073623135
+11101X,8107,Z,8,Steel side of middle flange,"Y-, Steel side of middle flange, Right above curve",0.7499985,-8.93748,17.18747,18.599607719351454,13.372086684193576
+11101X,8108,X,8,Steel side of middle flange,"X+Y- corner, Placed on X+ panel, Steel side of middle flange, Right above curve",8.937482,-8.31249,17.18746,16.393723280612797,5.352980493808946
+11101X,8108,Y,8,Steel side of middle flange,"X+Y- corner, Placed on X+ panel, Steel side of middle flange, Right above curve",8.937482,-8.31249,17.18746,16.393723280612797,9.873667246504656
+11101X,8108,Z,8,Steel side of middle flange,"X+Y- corner, Placed on X+ panel, Steel side of middle flange, Right above curve",8.937482,-8.31249,17.18746,16.393723280612797,6.360977764234565
+11101X,9101,X,9,Steel bulkhead,"X+Y+ corner, Placed on X+ panel, Level with steel bulkhead",8.937482,7.499995,12.37498,12.496384117026054,9.062315058453883
+11101X,9101,Y,9,Steel bulkhead,"X+Y+ corner, Placed on X+ panel, Level with steel bulkhead",8.937482,7.499995,12.37498,12.496384117026054,16.920190914863404
+11101X,9101,Z,9,Steel bulkhead,"X+Y+ corner, Placed on X+ panel, Level with steel bulkhead",8.937482,7.499995,12.37498,12.496384117026054,11.173448095275727
+11101X,9102,X,9,Steel bulkhead,"X-Y+ corner, Placed on X- panel, Level with steel bulkhead",-8.93748,8.031243,12.81248,22.20467206894155,6.607339379058972
+11101X,9102,Y,9,Steel bulkhead,"X-Y+ corner, Placed on X- panel, Level with steel bulkhead",-8.93748,8.031243,12.81248,22.20467206894155,11.223275587105562
+11101X,9102,Z,9,Steel bulkhead,"X-Y+ corner, Placed on X- panel, Level with steel bulkhead",-8.93748,8.031243,12.81248,22.20467206894155,7.489182702054582
+11101X,9103,X,9,Steel bulkhead,"X-Y- corner, Placed on X- panel, Level with steel bulkhead",-8.93746,-8.0,12.37498,21.631534353891542,6.411325975195114
+11101X,9103,Y,9,Steel bulkhead,"X-Y- corner, Placed on X- panel, Level with steel bulkhead",-8.93746,-8.0,12.37498,21.631534353891542,17.069413246913413
+11101X,9103,Z,9,Steel bulkhead,"X-Y- corner, Placed on X- panel, Level with steel bulkhead",-8.93746,-8.0,12.37498,21.631534353891542,6.446343377902927
+11101X,9104,X,9,Steel bulkhead,"X+Y- corner, Placed on X+ panel, Level with steel bulkhead",8.937482,-8.30602,12.37498,12.373102919343474,7.108323840724611
+11101X,9104,Y,9,Steel bulkhead,"X+Y- corner, Placed on X+ panel, Level with steel bulkhead",8.937482,-8.30602,12.37498,12.373102919343474,17.464952854679495
+11101X,9104,Z,9,Steel bulkhead,"X+Y- corner, Placed on X+ panel, Level with steel bulkhead",8.937482,-8.30602,12.37498,12.373102919343474,6.480264539364711
+11101X,9201,X,9,Steel bulkhead,Center of steel bulkhead,-0.999998,0.0,12.37498,13.826178783403098,8.694337999369717
+11101X,9201,Y,9,Steel bulkhead,Center of steel bulkhead,-0.999998,0.0,12.37498,13.826178783403098,19.087977987429348
+11101X,9201,Z,9,Steel bulkhead,Center of steel bulkhead,-0.999998,0.0,12.37498,13.826178783403098,7.89211979538092
+11101X,9202,Z,9,Steel bulkhead,"X+Y+, 4.5 inches from bulkhead center",1.999996,3.249995,12.37498,12.423802920219597,13.09310606969098
+11101X,9203,Z,9,Steel bulkhead,"X-Y+, 4.5 inches from bulkhead center",-4.25,3.249995,12.37498,16.73713979449849,10.008542197778802
+11101X,9204,Z,9,Steel bulkhead,"X-Y-, 4.5 inches from bulkhead center ",-4.25,-3.24999,12.37498,16.541821060591545,7.970168765617464
+11101X,9205,Z,9,Steel bulkhead,"X+Y-, 4.5 inches from bulkhead center",1.999996,-3.24999,12.37498,12.159394495635956,10.519992540596045
+11110Y,10101,X,10,Steel panel below steel bulkhead,"X+, Center of panel, 6 inches below steel bulkhead",8.937482,-0.499999,6.37499,12.807405440826413,10.176966932410666
+11110Y,10102,Y,10,Steel panel below steel bulkhead,"Y+, Center of panel, 6 inches below steel bulkhead",0.499999,8.937482,6.37499,18.24072996076281,6.479068548170876
+11110Y,10103,X,10,Steel panel below steel bulkhead,"X-, Center of panel, 6 inches below steel bulkhead",-8.93748,0.0,6.37499,13.142186328797239,7.162785692279911
+11110Y,10104,Y,10,Steel panel below steel bulkhead,"Y-, Center of panel, 6 inches below steel bulkhead",-0.499999,-8.93748,6.37499,3.634551279047525,5.172771350006284
+11110Y,1101,Z,1,Top disk,Center of the disk (as close to lifting bolt as possible),0.1736479,0.9848063,57.74989,55.863413781055016,7.464025834931249
+11110Y,1102,Y,1,Top disk,"X+, 8 inches from disk center",7.999984,0.0,57.74989,56.26826257324533,9.646260464777624
+11110Y,1102,Z,1,Top disk,"X+, 8 inches from disk center",7.999984,0.0,57.74989,56.26826257324533,11.699454800414603
+11110Y,1103,X,1,Top disk,"Y+, 8 inches from disk center",0.0,7.999984,57.74989,57.52492300744367,21.287042804760027
+11110Y,1103,Z,1,Top disk,"Y+, 8 inches from disk center",0.0,7.999984,57.74989,57.52492300744367,9.724496016661965
+11110Y,1104,Y,1,Top disk,"X-, 8 inches from disk center",-7.99998,0.0,57.74989,56.26826200454236,11.316370838151343
+11110Y,1104,Z,1,Top disk,"X-, 8 inches from disk center",-7.99998,0.0,57.74989,56.26826200454236,13.852684555256275
+11110Y,1105,X,1,Top disk,"Y-, 8 inches from disk center",0.0,-7.99998,57.74989,54.982888124497656,27.170203191707614
+11110Y,1105,Z,1,Top disk,"Y-, 8 inches from disk center",0.0,-7.99998,57.74989,54.982888124497656,6.445050346846504
+11110Y,11101,X,11,ShockSat bottom,"X+, Center of panel, 2.5 inches above ShockSat bottom",8.937482,-0.499999,2.774995,12.29104023773761,11.855039512203614
+11110Y,11102,X,11,ShockSat bottom,"X+, 5.5 inches to the right of center accel, 2.5 inches above ShockSat bottom",8.937482,4.499995,2.774995,16.138287358823085,8.728573540184568
+11110Y,11103,Y,11,ShockSat bottom,"Y+, 5.5 inches to the left of center accel, 2.5 inches above ShockSat bottom",5.49999,8.937482,2.774995,18.701982689050485,9.401912523052152
+11110Y,11104,Y,11,ShockSat bottom,"Y+, Center of panel, 2.5 inches above ShockSat bottom",-0.25,8.937482,2.774995,17.876710169979376,6.535042369190569
+11110Y,11105,Y,11,ShockSat bottom,"Y+, 5.5 inches to the right of center accel, 2.5 inches above ShockSat bottom",-5.5,8.937482,2.774995,18.701985629912244,10.159485865854432
+11110Y,11106,X,11,ShockSat bottom,"X-, 5.5 inches to the left of center accel, 2.5 inches above ShockSat bottom",-8.93748,4.999995,2.774995,16.55692477865455,5.1780903481436065
+11110Y,11107,X,11,ShockSat bottom,"X-, Center of panel, 2.5 inches above ShockSat bottom",-8.93748,-0.499999,2.774995,12.291038783429212,7.036740577330161
+11110Y,11108,X,11,ShockSat bottom,"X-, 5.5 inches to the right of center accel, 2.5 inches above ShockSat bottom",-8.93748,-6.0,2.774995,9.407833836797927,7.208683776689069
+11110Y,11109,Y,11,ShockSat bottom,"Y-, 5.5 inches to the left of center accel, 2.5 inches above ShockSat bottom",-5.5,-8.93748,2.774995,5.5,6.35134695447487
+11110Y,11111,Y,11,ShockSat bottom,"Y-, 5.5 inches to the right of center accel, 2.5 inches above ShockSat bottom",5.49999,-8.93748,2.774995,5.49999,5.811518722948202
+11110Y,11112,X,11,ShockSat bottom,"X+, 5.5 inches to the left of center accel, 2.5 inches above ShockSat bottom",8.937482,-6.0,2.774995,9.407835736805994,10.012967875181594
+11110Y,2101,X,2,Support bar and panel intersection,"X+, Support bar and panel intersection",9.37498,0.0,46.74991,45.84279603174337,15.807078495411247
+11110Y,2101,Y,2,Support bar and panel intersection,"X+, Support bar and panel intersection",9.37498,0.0,46.74991,45.84279603174337,8.167839268977888
+11110Y,2101,Z,2,Support bar and panel intersection,"X+, Support bar and panel intersection",9.37498,0.0,46.74991,45.84279603174337,10.484625446615533
+11110Y,2102,X,2,Support bar and panel intersection,"Y+, Support bar and panel intersection",0.0,8.937482,46.87491,47.58483760094878,23.61976471671447
+11110Y,2102,Y,2,Support bar and panel intersection,"Y+, Support bar and panel intersection",0.0,8.937482,46.87491,47.58483760094878,7.937689831548548
+11110Y,2102,Z,2,Support bar and panel intersection,"Y+, Support bar and panel intersection",0.0,8.937482,46.87491,47.58483760094878,8.534241084358506
+11110Y,2103,X,2,Support bar and panel intersection,"X-, Support bar and panel intersection",-9.37498,0.0,46.74991,45.84279603174337,20.282612163179166
+11110Y,2103,Y,2,Support bar and panel intersection,"X-, Support bar and panel intersection",-9.37498,0.0,46.74991,45.84279603174337,8.647209434981166
+11110Y,2103,Z,2,Support bar and panel intersection,"X-, Support bar and panel intersection",-9.37498,0.0,46.74991,45.84279603174337,10.17585589170016
+11110Y,2104,X,2,Support bar and panel intersection,"Y-, Support bar and panel intersection",0.0,-8.93748,46.87491,44.099915,22.992723860780814
+11110Y,2104,Y,2,Support bar and panel intersection,"Y-, Support bar and panel intersection",0.0,-8.93748,46.87491,44.099915,6.982629223806089
+11110Y,2104,Z,2,Support bar and panel intersection,"Y-, Support bar and panel intersection",0.0,-8.93748,46.87491,44.099915,8.823787064024707
+11110Y,3101,X,3,Cross,"X+Y+ corner, Placed on X+ panel, Level with cross",8.93748,7.499985,42.37542,43.79797329280488,16.435588560279992
+11110Y,3101,Y,3,Cross,"X+Y+ corner, Placed on X+ panel, Level with cross",8.93748,7.499985,42.37542,43.79797329280488,13.024248914537031
+11110Y,3101,Z,3,Cross,"X+Y+ corner, Placed on X+ panel, Level with cross",8.93748,7.499985,42.37542,43.79797329280488,11.061917856803234
+11110Y,3102,X,3,Cross,"X-Y+ corner, Placed on X- panel, Level with cross",-8.93748,8.249985,42.37542,44.08493123570967,17.49674663693986
+11110Y,3102,Y,3,Cross,"X-Y+ corner, Placed on X- panel, Level with cross",-8.93748,8.249985,42.37542,44.08493123570967,8.043981652412398
+11110Y,3102,Z,3,Cross,"X-Y+ corner, Placed on X- panel, Level with cross",-8.93748,8.249985,42.37542,44.08493123570967,8.957603640382548
+11110Y,3103,X,3,Cross,"X-Y- corner, Placed on X- panel, Level with cross",-8.93748,-8.01852,42.37542,40.606855288394655,18.036027298203457
+11110Y,3103,Y,3,Cross,"X-Y- corner, Placed on X- panel, Level with cross",-8.93748,-8.01852,42.37542,40.606855288394655,7.656141325017916
+11110Y,3103,Z,3,Cross,"X-Y- corner, Placed on X- panel, Level with cross",-8.93748,-8.01852,42.37542,40.606855288394655,10.025593461868144
+11110Y,3104,X,3,Cross,"X+Y- corner, Placed on X+ panel, Level with cross",8.93748,-8.28706,42.37542,40.60166566912527,17.047280490062654
+11110Y,3104,Y,3,Cross,"X+Y- corner, Placed on X+ panel, Level with cross",8.93748,-8.28706,42.37542,40.60166566912527,8.206805888851147
+11110Y,3104,Z,3,Cross,"X+Y- corner, Placed on X+ panel, Level with cross",8.93748,-8.28706,42.37542,40.60166566912527,7.312663613061517
+11110Y,3201,Z,3,Cross,Center of cross,0.0,0.0,42.37542,40.59645562030046,13.401764033370409
+11110Y,3202,Z,3,Cross,"X+, 3.5 inches from cross center",3.369993,0.0,42.37542,40.736090408274016,10.984030794929879
+11110Y,3203,Z,3,Cross,"Y+, 3.5 inches from cross center",0.0,3.369993,42.37542,41.468874494328325,6.719804091384194
+11110Y,3204,Z,3,Cross,"X-, 3.5 inches from cross center",-3.36999,0.0,42.37542,40.73609016009176,11.356087787144233
+11110Y,3205,Z,3,Cross,"Y-, 3.5 inches from cross center",0.0,-3.36999,42.37542,39.98988128365381,8.94682477192519
+11110Y,4101,X,4,Aluminum panel above aluminum bulkhead,"X+, Center of panel, 5.25 inches above aluminum bulkhead",8.937481,0.0,35.60231,35.17655079005027,16.17527949575427
+11110Y,4102,Y,4,Aluminum panel above aluminum bulkhead,"Y+, Center of panel, 5.25 inches above aluminum bulkhead",0.0,8.937482,35.60231,37.37842795799028,7.585171768974195
+11110Y,4103,X,4,Aluminum panel above aluminum bulkhead,"X-, Center of panel, 5.25 inches above aluminum bulkhead",-8.93748,0.0,35.60231,35.176550535975316,16.49300270008112
+11110Y,4104,Y,4,Aluminum panel above aluminum bulkhead,"Y-, Center of panel, 5.25 inches above aluminum bulkhead",0.0,-8.93748,35.60231,32.827315000000006,8.212087117043811
+11110Y,5101,X,5,Aluminum bulkhead,"X+Y+ corner, Placed on X+ panel, Level with aluminum bulkhead",8.93748,7.499985,30.37494,33.344051469184876,24.32550291317203
+11110Y,5101,Y,5,Aluminum bulkhead,"X+Y+ corner, Placed on X+ panel, Level with aluminum bulkhead",8.93748,7.499985,30.37494,33.344051469184876,10.947109004531697
+11110Y,5101,Z,5,Aluminum bulkhead,"X+Y+ corner, Placed on X+ panel, Level with aluminum bulkhead",8.93748,7.499985,30.37494,33.344051469184876,11.702102449908146
+11110Y,5102,X,5,Aluminum bulkhead,"X-Y+ corner, Placed on X- panel, Level with aluminum bulkhead",-8.93748,7.749985,30.69494,33.73237859504796,19.819701312751754
+11110Y,5102,Y,5,Aluminum bulkhead,"X-Y+ corner, Placed on X- panel, Level with aluminum bulkhead",-8.93748,7.749985,30.69494,33.73237859504796,11.470085009019977
+11110Y,5102,Z,5,Aluminum bulkhead,"X-Y+ corner, Placed on X- panel, Level with aluminum bulkhead",-8.93748,7.749985,30.69494,33.73237859504796,9.947175825163866
+11110Y,5103,X,5,Aluminum bulkhead,"X-Y- corner, Placed on X- panel, Level with aluminum bulkhead",-8.93748,-8.01852,30.37494,29.025506028922646,22.814861372748485
+11110Y,5103,Y,5,Aluminum bulkhead,"X-Y- corner, Placed on X- panel, Level with aluminum bulkhead",-8.93748,-8.01852,30.37494,29.025506028922646,8.653859927781886
+11110Y,5103,Z,5,Aluminum bulkhead,"X-Y- corner, Placed on X- panel, Level with aluminum bulkhead",-8.93748,-8.01852,30.37494,29.025506028922646,9.940776885610394
+11110Y,5104,X,5,Aluminum bulkhead,"X+Y- corner, Placed on X+ panel, Level with aluminum bulkhead",8.93748,-8.28706,30.37494,29.0182452765467,25.186995452737285
+11110Y,5104,Y,5,Aluminum bulkhead,"X+Y- corner, Placed on X+ panel, Level with aluminum bulkhead",8.93748,-8.28706,30.37494,29.0182452765467,9.23681216597864
+11110Y,5104,Z,5,Aluminum bulkhead,"X+Y- corner, Placed on X+ panel, Level with aluminum bulkhead",8.93748,-8.28706,30.37494,29.0182452765467,8.38313389055105
+11110Y,5201,X,5,Aluminum bulkhead,Center of aluminum bulkhead,0.0,0.0,30.37494,29.010955047247666,26.466283536038546
+11110Y,5201,Y,5,Aluminum bulkhead,Center of aluminum bulkhead,0.0,0.0,30.37494,29.010955047247666,10.683808078934035
+11110Y,5201,Z,5,Aluminum bulkhead,Center of aluminum bulkhead,0.0,0.0,30.37494,29.010955047247666,14.40265265828981
+11110Y,5202,Z,5,Aluminum bulkhead,"X+Y+, 4.5 inches from bulkhead center",3.249995,3.249995,30.37494,30.34557592761546,8.387950868043042
+11110Y,5203,Z,5,Aluminum bulkhead,"X-Y+, 4.5 inches from bulkhead center",-3.25,3.249995,30.37494,30.3455764631132,8.642454459156085
+11110Y,5204,Z,5,Aluminum bulkhead,"X-Y-, 4.5 inches from bulkhead center ",-3.25,-3.24999,30.37494,28.366653071928045,8.217574121970594
+11110Y,5205,Z,5,Aluminum bulkhead,"X+Y-, 4.5 inches from bulkhead center",3.249995,-3.24999,30.37494,28.366652499072742,7.268451653252938
+11110Y,6101,X,6,Aluminum panel below aluminum bulkhead,"X+, Center of panel, 7.5 inches below aluminum bulkhead",8.937482,0.0,22.70829,23.602825737774474,13.613213482146897
+11110Y,6102,Y,6,Aluminum panel below aluminum bulkhead,"Y+, Center of panel, 7.5 inches below aluminum bulkhead",0.0,8.937482,22.70829,26.774064242443078,6.547659803336124
+11110Y,6103,X,6,Aluminum panel below aluminum bulkhead,"X-, Center of panel, 7.5 inches below aluminum bulkhead",-8.93748,0.0,22.70829,23.602824980451494,15.345593666189423
+11110Y,6104,Y,6,Aluminum panel below aluminum bulkhead,"Y-, Center of panel, 7.5 inches below aluminum bulkhead",0.0,-8.93748,22.70829,19.933295,7.326161505583093
+11110Y,7101,Z,7,Aluminum side of middle flange,"X+, Aluminum side of middle flange, Right above curve",8.937482,0.0,19.19441,20.72086683015334,12.574766040890928
+11110Y,7102,X,7,Aluminum side of middle flange,"X+Y+ corner, Placed on X+ panel, Aluminum side of middle flange, Right above curve",8.937482,7.499985,19.19441,24.89309199494458,16.32831273385486
+11110Y,7102,Y,7,Aluminum side of middle flange,"X+Y+ corner, Placed on X+ panel, Aluminum side of middle flange, Right above curve",8.937482,7.499985,19.19441,24.89309199494458,8.949513496133253
+11110Y,7102,Z,7,Aluminum side of middle flange,"X+Y+ corner, Placed on X+ panel, Aluminum side of middle flange, Right above curve",8.937482,7.499985,19.19441,24.89309199494458,13.672841848450133
+11110Y,7103,Z,7,Aluminum side of middle flange,"Y+, Aluminum side of middle flange, Right above curve",0.0,8.937482,19.19441,24.27161831118125,9.085928160612792
+11110Y,7104,X,7,Aluminum side of middle flange,"X-Y+ corner, Placed on X- panel, Aluminum side of middle flange, Right above curve",-8.93748,8.249985,19.19441,25.394579949643784,23.17772544073381
+11110Y,7104,Y,7,Aluminum side of middle flange,"X-Y+ corner, Placed on X- panel, Aluminum side of middle flange, Right above curve",-8.93748,8.249985,19.19441,25.394579949643784,7.809112883588956
+11110Y,7104,Z,7,Aluminum side of middle flange,"X-Y+ corner, Placed on X- panel, Aluminum side of middle flange, Right above curve",-8.93748,8.249985,19.19441,25.394579949643784,9.02160278900323
+11110Y,7105,Z,7,Aluminum side of middle flange,"X-, Aluminum side of middle flange, Right above curve",-8.93748,0.0,19.19441,20.7208659674982,13.267088100687012
+11110Y,7106,X,7,Aluminum side of middle flange,"X-Y- corner, Placed on X- panel, Aluminum side of middle flange, Right above curve",-8.93748,-8.01852,19.12496,18.655947891576698,11.439598084834415
+11110Y,7106,Y,7,Aluminum side of middle flange,"X-Y- corner, Placed on X- panel, Aluminum side of middle flange, Right above curve",-8.93748,-8.01852,19.12496,18.655947891576698,6.307679196012035
+11110Y,7106,Z,7,Aluminum side of middle flange,"X-Y- corner, Placed on X- panel, Aluminum side of middle flange, Right above curve",-8.93748,-8.01852,19.12496,18.655947891576698,10.019213232947903
+11110Y,7107,Z,7,Aluminum side of middle flange,"Y-, Aluminum side of middle flange, Right above curve",0.0,-8.93748,19.19441,16.419415,10.908044201840394
+11110Y,7108,X,7,Aluminum side of middle flange,"X+Y- corner, Placed on X+ panel, Aluminum side of middle flange, Right above curve",8.937482,-8.28706,19.19441,18.705582578977566,21.090264300073738
+11110Y,7108,Y,7,Aluminum side of middle flange,"X+Y- corner, Placed on X+ panel, Aluminum side of middle flange, Right above curve",8.937482,-8.28706,19.19441,18.705582578977566,7.6558245011032255
+11110Y,7108,Z,7,Aluminum side of middle flange,"X+Y- corner, Placed on X+ panel, Aluminum side of middle flange, Right above curve",8.937482,-8.28706,19.19441,18.705582578977566,8.031342317354586
+11110Y,8101,Z,8,Steel side of middle flange,"X+, Steel side of middle flange, Right above curve",8.937482,-0.499999,17.18746,18.94172160871102,16.747815276111353
+11110Y,8102,X,8,Steel side of middle flange,"X+Y+ corner, Placed on X+ panel, Steel side of middle flange, Right above curve",8.937482,7.499995,17.06246,23.541470323711177,12.401687268568544
+11110Y,8102,Y,8,Steel side of middle flange,"X+Y+ corner, Placed on X+ panel, Steel side of middle flange, Right above curve",8.937482,7.499995,17.06246,23.541470323711177,6.679346500430336
+11110Y,8102,Z,8,Steel side of middle flange,"X+Y+ corner, Placed on X+ panel, Steel side of middle flange, Right above curve",8.937482,7.499995,17.06246,23.541470323711177,13.901065080815126
+11110Y,8103,Z,8,Steel side of middle flange,"Y+, Steel side of middle flange, Right above curve",0.0,8.937482,17.18747,22.961570114586436,8.557066696829322
+11110Y,8104,X,8,Steel side of middle flange,"X-Y+ corner, Placed on X- panel, Steel side of middle flange, Right above curve",-8.93748,8.312488,17.18746,24.19006184629649,20.25878223683816
+11110Y,8104,Y,8,Steel side of middle flange,"X-Y+ corner, Placed on X- panel, Steel side of middle flange, Right above curve",-8.93748,8.312488,17.18746,24.19006184629649,6.27444959069961
+11110Y,8104,Z,8,Steel side of middle flange,"X-Y+ corner, Placed on X- panel, Steel side of middle flange, Right above curve",-8.93748,8.312488,17.18746,24.19006184629649,10.472741776683929
+11110Y,8105,Z,8,Steel side of middle flange,"X-, Steel side of middle flange, Right above curve",-8.93748,-0.499999,17.18746,18.941720665028985,15.410979763881807
+11110Y,8106,X,8,Steel side of middle flange,"X-Y- corner, Placed on X- panel, Steel side of middle flange, Right above curve",-8.93748,-7.5,17.06246,16.91379772928082,10.489675462270146
+11110Y,8106,Y,8,Steel side of middle flange,"X-Y- corner, Placed on X- panel, Steel side of middle flange, Right above curve",-8.93748,-7.5,17.06246,16.91379772928082,4.902948404567201
+11110Y,8106,Z,8,Steel side of middle flange,"X-Y- corner, Placed on X- panel, Steel side of middle flange, Right above curve",-8.93748,-7.5,17.06246,16.91379772928082,10.413898210894184
+11110Y,8107,Z,8,Steel side of middle flange,"Y-, Steel side of middle flange, Right above curve",0.7499985,-8.93748,17.18747,14.431976073137983,10.200507102242781
+11110Y,8108,X,8,Steel side of middle flange,"X+Y- corner, Placed on X+ panel, Steel side of middle flange, Right above curve",8.937482,-8.31249,17.18746,16.970219337906304,16.4555875669135
+11110Y,8108,Y,8,Steel side of middle flange,"X+Y- corner, Placed on X+ panel, Steel side of middle flange, Right above curve",8.937482,-8.31249,17.18746,16.970219337906304,7.028514303638264
+11110Y,8108,Z,8,Steel side of middle flange,"X+Y- corner, Placed on X+ panel, Steel side of middle flange, Right above curve",8.937482,-8.31249,17.18746,16.970219337906304,11.876382462158801
+11110Y,9101,X,9,Steel bulkhead,"X+Y+ corner, Placed on X+ panel, Level with steel bulkhead",8.937482,7.499995,12.37498,21.029238713661844,27.83924413986176
+11110Y,9101,Y,9,Steel bulkhead,"X+Y+ corner, Placed on X+ panel, Level with steel bulkhead",8.937482,7.499995,12.37498,21.029238713661844,6.564119364243589
+11110Y,9101,Z,9,Steel bulkhead,"X+Y+ corner, Placed on X+ panel, Level with steel bulkhead",8.937482,7.499995,12.37498,21.029238713661844,12.778654406187872
+11110Y,9102,X,9,Steel bulkhead,"X-Y+ corner, Placed on X- panel, Level with steel bulkhead",-8.93748,8.031243,12.81248,21.64641342408377,18.300410633132678
+11110Y,9102,Y,9,Steel bulkhead,"X-Y+ corner, Placed on X- panel, Level with steel bulkhead",-8.93748,8.031243,12.81248,21.64641342408377,5.261421053855496
+11110Y,9102,Z,9,Steel bulkhead,"X-Y+ corner, Placed on X- panel, Level with steel bulkhead",-8.93748,8.031243,12.81248,21.64641342408377,11.349521346491905
+11110Y,9103,X,9,Steel bulkhead,"X-Y- corner, Placed on X- panel, Level with steel bulkhead",-8.93746,-8.0,12.37498,13.149782203604172,22.26190919752778
+11110Y,9103,Y,9,Steel bulkhead,"X-Y- corner, Placed on X- panel, Level with steel bulkhead",-8.93746,-8.0,12.37498,13.149782203604172,4.824996586363859
+11110Y,9103,Z,9,Steel bulkhead,"X-Y- corner, Placed on X- panel, Level with steel bulkhead",-8.93746,-8.0,12.37498,13.149782203604172,10.52474513696111
+11110Y,9104,X,9,Steel bulkhead,"X+Y- corner, Placed on X+ panel, Level with steel bulkhead",8.937482,-8.30602,12.37498,13.131528404269968,22.187326517419606
+11110Y,9104,Y,9,Steel bulkhead,"X+Y- corner, Placed on X+ panel, Level with steel bulkhead",8.937482,-8.30602,12.37498,13.131528404269968,5.452662853601421
+11110Y,9104,Z,9,Steel bulkhead,"X+Y- corner, Placed on X+ panel, Level with steel bulkhead",8.937482,-8.30602,12.37498,13.131528404269968,11.734197823965184
+11110Y,9201,X,9,Steel bulkhead,Center of steel bulkhead,-0.999998,0.0,12.37498,13.154400661019453,25.961976935207517
+11110Y,9201,Y,9,Steel bulkhead,Center of steel bulkhead,-0.999998,0.0,12.37498,13.154400661019453,5.63878635258594
+11110Y,9201,Z,9,Steel bulkhead,Center of steel bulkhead,-0.999998,0.0,12.37498,13.154400661019453,7.095135515832467
+11110Y,9202,Z,9,Steel bulkhead,"X+Y+, 4.5 inches from bulkhead center",1.999996,3.249995,12.37498,15.64270574024411,8.43272214536011
+11110Y,9203,Z,9,Steel bulkhead,"X-Y+, 4.5 inches from bulkhead center",-4.25,3.249995,12.37498,16.08591803024776,8.519961470196888
+11110Y,9204,Z,9,Steel bulkhead,"X-Y-, 4.5 inches from bulkhead center ",-4.25,-3.24999,12.37498,11.9402577233628,9.194869634347167
+11110Y,9205,Z,9,Steel bulkhead,"X+Y-, 4.5 inches from bulkhead center",1.999996,-3.24999,12.37498,11.336103320821534,10.739651088210039

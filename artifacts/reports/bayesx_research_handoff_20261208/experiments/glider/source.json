@@ -1,0 +1,46 @@
+{
+  "url": "https://data.4tu.nl/file/2c7ef9a5-d749-4b82-a63e-bde7d15d213e/228e486e-87d2-47b0-946c-0bf45f03fd7f",
+  "bytes": 283421505,
+  "members": [
+    [
+      "Diana 2 GVT/Diana 2 FEM/Diana2.bdf",
+      29823,
+      5154,
+      96,
+      1411159037,
+      8
+    ],
+    [
+      "Diana 2 GVT/Diana 2 FEM/diana2.f06",
+      1142801,
+      153339,
+      5314,
+      682375681,
+      8
+    ],
+    [
+      "Diana 2 GVT/Diana2_sensor_locations.xlsx",
+      8100,
+      7238,
+      187831688,
+      1753496729,
+      8
+    ],
+    [
+      "Diana 2 GVT/GVT universal files/FRFs/Clean_FRF_ROS.unv",
+      93318183,
+      25890351,
+      257522873,
+      4254431161,
+      8
+    ],
+    [
+      "Diana 2 GVT/GVT universal files/Diana2_REF_acc.unv",
+      71914,
+      12798,
+      187839058,
+      2426268170,
+      8
+    ]
+  ]
+}

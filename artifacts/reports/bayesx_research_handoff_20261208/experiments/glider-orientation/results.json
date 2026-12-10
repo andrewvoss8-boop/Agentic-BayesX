@@ -1,0 +1,705 @@
+{
+  "sealed_manifest_sha256": "d1ea5f6db3842603c9819e53d16f14d241eee5a0f335ba29e7632c45b08d2199",
+  "summary": {
+    "2_1": {
+      "median_complex_relative_rms": 1.0068444860794032,
+      "median_frac": 0.048117630037945634,
+      "peaks_within_bound_at_peak": 0,
+      "peaks_within_bound_any_frequency": 0
+    },
+    "2_3": {
+      "median_complex_relative_rms": 1.0244758047343019,
+      "median_frac": 0.05870362012368246,
+      "peaks_within_bound_at_peak": 0,
+      "peaks_within_bound_any_frequency": 0
+    },
+    "2_5": {
+      "median_complex_relative_rms": 1.0538194042653528,
+      "median_frac": 0.10658105851443452,
+      "peaks_within_bound_at_peak": 0,
+      "peaks_within_bound_any_frequency": 0
+    },
+    "4_1": {
+      "median_complex_relative_rms": 1.0115642850060622,
+      "median_frac": 0.08932147747282543,
+      "peaks_within_bound_at_peak": 0,
+      "peaks_within_bound_any_frequency": 0
+    },
+    "4_3": {
+      "median_complex_relative_rms": 1.041648248489573,
+      "median_frac": 0.08827583139863746,
+      "peaks_within_bound_at_peak": 0,
+      "peaks_within_bound_any_frequency": 0
+    },
+    "4_5": {
+      "median_complex_relative_rms": 1.0761815923946767,
+      "median_frac": 0.08606350681913764,
+      "peaks_within_bound_at_peak": 0,
+      "peaks_within_bound_any_frequency": 0
+    },
+    "29_1": {
+      "median_complex_relative_rms": 1.0034556950553744,
+      "median_frac": 0.155698549361855,
+      "peaks_within_bound_at_peak": 0,
+      "peaks_within_bound_any_frequency": 0
+    },
+    "29_3": {
+      "median_complex_relative_rms": 1.0511477100744582,
+      "median_frac": 0.1558410149128037,
+      "peaks_within_bound_at_peak": 0,
+      "peaks_within_bound_any_frequency": 0
+    },
+    "29_5": {
+      "median_complex_relative_rms": 1.0879020677176532,
+      "median_frac": 0.1563882602451974,
+      "peaks_within_bound_at_peak": 0,
+      "peaks_within_bound_any_frequency": 2
+    }
+  },
+  "per_curve": [
+    {
+      "node": 2,
+      "drive": 28,
+      "peak_hz": 40.5,
+      "measured_peak": 0.31518873088847327,
+      "nominal_peak": 8.939324385359254e-10,
+      "necessary_deg_each_at_peak": 59.940548566231165,
+      "worstcase_firstorder_peak_per_degree": {
+        "sensor_only": 0.01815189614202298,
+        "hammer_only": 0.012398648571825358,
+        "both": 0.027853289693978666
+      },
+      "caps": {
+        "1": {
+          "peak_bound": {
+            "sensor_only": 0.01815097475697328,
+            "hammer_only": 0.012398019874835086,
+            "both": 0.028025130456511227
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.002101626980703891,
+            "hammer_only": 0.002589893457432882,
+            "both": 0.004725074831130302
+          },
+          "measured_energy_on_lines_above_bound": 0.9991610802438461,
+          "unavoidable_relative_rms_if_cap": 0.9630670563310137,
+          "predicted_peak": 0.00738605376654219,
+          "complex_relative_rms": 1.0035643403163603,
+          "frac": 0.03747914740288588,
+          "signed_complex_correlation_real": -0.14867960161617427
+        },
+        "3": {
+          "peak_bound": {
+            "sensor_only": 0.05443080977457197,
+            "hammer_only": 0.03717895301303441,
+            "both": 0.0850797196917788
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.006302319277017348,
+            "hammer_only": 0.0077665238297141125,
+            "both": 0.01437059203231281
+          },
+          "measured_energy_on_lines_above_bound": 0.9923453507049945,
+          "unavoidable_relative_rms_if_cap": 0.899926879539452,
+          "predicted_peak": 0.024264818497749086,
+          "complex_relative_rms": 1.0144130680321515,
+          "frac": 0.03545680944127403,
+          "signed_complex_correlation_real": -0.16773508710054172
+        },
+        "5": {
+          "peak_bound": {
+            "sensor_only": 0.0906443292350847,
+            "hammer_only": 0.06191458932490107,
+            "both": 0.1434105753661873
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.010495333168794467,
+            "hammer_only": 0.012933691889754965,
+            "both": 0.024265856432502477
+          },
+          "measured_energy_on_lines_above_bound": 0.9741117752911305,
+          "unavoidable_relative_rms_if_cap": 0.8468824519674004,
+          "predicted_peak": 0.04509130737121392,
+          "complex_relative_rms": 1.0309338853594716,
+          "frac": 0.0326683197330354,
+          "signed_complex_correlation_real": -0.17411739213719513
+        }
+      }
+    },
+    {
+      "node": 2,
+      "drive": 29,
+      "peak_hz": 20.0,
+      "measured_peak": 0.383250853171163,
+      "nominal_peak": 5.460125548612804e-10,
+      "necessary_deg_each_at_peak": 19.073686807196914,
+      "worstcase_firstorder_peak_per_degree": {
+        "sensor_only": 0.02510733946116506,
+        "hammer_only": 0.03438491727907235,
+        "both": 0.043498462361877835
+      },
+      "caps": {
+        "1": {
+          "peak_bound": {
+            "sensor_only": 0.025106064837682907,
+            "hammer_only": 0.03438317175937326,
+            "both": 0.04398078042069745
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.005677122577908321,
+            "hammer_only": 0.013083266337677322,
+            "both": 0.018851592496977813
+          },
+          "measured_energy_on_lines_above_bound": 0.9999029800551759,
+          "unavoidable_relative_rms_if_cap": 0.8842601863305221,
+          "predicted_peak": 0.030837413659259984,
+          "complex_relative_rms": 1.0462285082457627,
+          "frac": 0.20290221879350373,
+          "signed_complex_correlation_real": -0.4415065748405591
+        },
+        "3": {
+          "peak_bound": {
+            "sensor_only": 0.07528760654853127,
+            "hammer_only": 0.103107624357497,
+            "both": 0.13479296426937987
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.017024450818895212,
+            "hammer_only": 0.039233858852859925,
+            "both": 0.05707847619616027
+          },
+          "measured_energy_on_lines_above_bound": 0.9802858905298432,
+          "unavoidable_relative_rms_if_cap": 0.6737814277398878,
+          "predicted_peak": 0.09428747917237434,
+          "complex_relative_rms": 1.161693148675758,
+          "frac": 0.20871993898894373,
+          "signed_complex_correlation_real": -0.44702307335827307
+        },
+        "5": {
+          "peak_bound": {
+            "sensor_only": 0.12537742190802295,
+            "hammer_only": 0.17170645619804947,
+            "both": 0.22930003431000762
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.028351037389106225,
+            "hammer_only": 0.06533665095467431,
+            "both": 0.09596222932002832
+          },
+          "measured_energy_on_lines_above_bound": 0.8988369080873726,
+          "unavoidable_relative_rms_if_cap": 0.5000223594799875,
+          "predicted_peak": 0.1490737613939363,
+          "complex_relative_rms": 1.3149670914439457,
+          "frac": 0.2678130242639711,
+          "signed_complex_correlation_real": -0.49665007242847564
+        }
+      }
+    },
+    {
+      "node": 2,
+      "drive": 31,
+      "peak_hz": 40.25,
+      "measured_peak": 0.28179137635265933,
+      "nominal_peak": 8.015061882084854e-10,
+      "necessary_deg_each_at_peak": 41.21198142081365,
+      "worstcase_firstorder_peak_per_degree": {
+        "sensor_only": 0.014861814092450699,
+        "hammer_only": 0.010635011082860213,
+        "both": 0.02243355985736391
+      },
+      "caps": {
+        "1": {
+          "peak_bound": {
+            "sensor_only": 0.01486105974757512,
+            "hammer_only": 0.010634471957650776,
+            "both": 0.022569089069834455
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.0013014976365811467,
+            "hammer_only": 0.004915013555642148,
+            "both": 0.006249568104133167
+          },
+          "measured_energy_on_lines_above_bound": 0.9992207968825718,
+          "unavoidable_relative_rms_if_cap": 0.9545650749508047,
+          "predicted_peak": 0.009334690294071982,
+          "complex_relative_rms": 1.0068444860794032,
+          "frac": 0.048117630037945634,
+          "signed_complex_correlation_real": -0.21338657153345963
+        },
+        "3": {
+          "peak_bound": {
+            "sensor_only": 0.044565072987717204,
+            "hammer_only": 0.0318904578049509,
+            "both": 0.06849894541576625
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.003902906190710513,
+            "hammer_only": 0.014739051435365599,
+            "both": 0.01893923241110238
+          },
+          "measured_energy_on_lines_above_bound": 0.9980215821413035,
+          "unavoidable_relative_rms_if_cap": 0.8711070113910026,
+          "predicted_peak": 0.02554780328701743,
+          "complex_relative_rms": 1.0244758047343019,
+          "frac": 0.05870362012368246,
+          "signed_complex_correlation_real": -0.23449566554835066
+        },
+        "5": {
+          "peak_bound": {
+            "sensor_only": 0.07421479055135599,
+            "hammer_only": 0.05310759004274064,
+            "both": 0.11543386684691231
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.006499559655479866,
+            "hammer_only": 0.024545132051928636,
+            "both": 0.03186911499574883
+          },
+          "measured_energy_on_lines_above_bound": 0.9741164171854694,
+          "unavoidable_relative_rms_if_cap": 0.7980915687837432,
+          "predicted_peak": 0.03181346587530213,
+          "complex_relative_rms": 1.0538194042653528,
+          "frac": 0.10658105851443452,
+          "signed_complex_correlation_real": -0.31092420924550207
+        }
+      }
+    },
+    {
+      "node": 4,
+      "drive": 28,
+      "peak_hz": 10.0,
+      "measured_peak": 1.5657050579969813,
+      "nominal_peak": 4.7757106409758454e-09,
+      "necessary_deg_each_at_peak": null,
+      "worstcase_firstorder_peak_per_degree": {
+        "sensor_only": 0.10733164264926723,
+        "hammer_only": 0.039724163354839415,
+        "both": 0.1276901782534402
+      },
+      "caps": {
+        "1": {
+          "peak_bound": {
+            "sensor_only": 0.10732619671812867,
+            "hammer_only": 0.03972214739616174,
+            "both": 0.12785828352952616
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.0010224626333224936,
+            "hammer_only": 0.011681619762583747,
+            "both": 0.012730262773299581
+          },
+          "measured_energy_on_lines_above_bound": 0.9999912313675436,
+          "unavoidable_relative_rms_if_cap": 0.9237974429657128,
+          "predicted_peak": 0.08578054642501944,
+          "complex_relative_rms": 1.0115642850060622,
+          "frac": 0.10445052802827481,
+          "signed_complex_correlation_real": -0.1357597845948041
+        },
+        "3": {
+          "peak_bound": {
+            "sensor_only": 0.3218478233854627,
+            "hammer_only": 0.11911804529298044,
+            "both": 0.3844655326917319
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.0030661418112010613,
+            "hammer_only": 0.03503062665794011,
+            "both": 0.03833220202572656
+          },
+          "measured_energy_on_lines_above_bound": 0.9702371239597027,
+          "unavoidable_relative_rms_if_cap": 0.8046471188820596,
+          "predicted_peak": 0.2497957018345882,
+          "complex_relative_rms": 1.041648248489573,
+          "frac": 0.10319091158456621,
+          "signed_complex_correlation_real": -0.12192776140492939
+        },
+        "5": {
+          "peak_bound": {
+            "sensor_only": 0.5359773280607169,
+            "hammer_only": 0.1983688162012995,
+            "both": 0.6419949052118518
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.00510608536781453,
+            "hammer_only": 0.05833695413099704,
+            "both": 0.0640959599533261
+          },
+          "measured_energy_on_lines_above_bound": 0.8818078514483124,
+          "unavoidable_relative_rms_if_cap": 0.7251795408557614,
+          "predicted_peak": 0.4029945800922165,
+          "complex_relative_rms": 1.0761815923946767,
+          "frac": 0.10257865216653478,
+          "signed_complex_correlation_real": -0.10391501512503133
+        }
+      }
+    },
+    {
+      "node": 4,
+      "drive": 29,
+      "peak_hz": 10.0,
+      "measured_peak": 4.901212466967835,
+      "nominal_peak": 2.8206270730464743e-09,
+      "necessary_deg_each_at_peak": null,
+      "worstcase_firstorder_peak_per_degree": {
+        "sensor_only": 0.21069615763175237,
+        "hammer_only": 0.10826913582879087,
+        "both": 0.22430409046876443
+      },
+      "caps": {
+        "1": {
+          "peak_bound": {
+            "sensor_only": 0.21068546267958424,
+            "hammer_only": 0.10826363962262865,
+            "both": 0.22432506302326405
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.009504786548995526,
+            "hammer_only": 0.012326932882563684,
+            "both": 0.021859054575153067
+          },
+          "measured_energy_on_lines_above_bound": 0.998704667102697,
+          "unavoidable_relative_rms_if_cap": 0.9516445247964518,
+          "predicted_peak": 0.21219509421862068,
+          "complex_relative_rms": 1.004924640574682,
+          "frac": 0.02585158976863492,
+          "signed_complex_correlation_real": -0.01998484465365459
+        },
+        "3": {
+          "peak_bound": {
+            "sensor_only": 0.6317996965818744,
+            "hammer_only": 0.32465901532516683,
+            "both": 0.6728958329807905
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.028502779354670955,
+            "hammer_only": 0.03696578000478629,
+            "both": 0.06571437656621769
+          },
+          "measured_energy_on_lines_above_bound": 0.975756907265647,
+          "unavoidable_relative_rms_if_cap": 0.8823132685362518,
+          "predicted_peak": 0.6356162327599335,
+          "complex_relative_rms": 1.0344070062008328,
+          "frac": 0.025200935390418525,
+          "signed_complex_correlation_real": -0.0213283050326693
+        },
+        "5": {
+          "peak_bound": {
+            "sensor_only": 1.0521441798774016,
+            "hammer_only": 0.5406588440280128,
+            "both": 1.1209045079495854
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.047466045914325364,
+            "hammer_only": 0.06155959001832102,
+            "both": 0.10970735284309001
+          },
+          "measured_energy_on_lines_above_bound": 0.9217250620056409,
+          "unavoidable_relative_rms_if_cap": 0.8360988010982744,
+          "predicted_peak": 0.7566917327522227,
+          "complex_relative_rms": 1.0560928539166496,
+          "frac": 0.014162646212849801,
+          "signed_complex_correlation_real": -0.03597485867654722
+        }
+      }
+    },
+    {
+      "node": 4,
+      "drive": 31,
+      "peak_hz": 10.0,
+      "measured_peak": 1.110298578475555,
+      "nominal_peak": 3.8782291612198475e-09,
+      "necessary_deg_each_at_peak": null,
+      "worstcase_firstorder_peak_per_degree": {
+        "sensor_only": 0.07998664549502231,
+        "hammer_only": 0.02975902553062742,
+        "both": 0.10254731486114181
+      },
+      "caps": {
+        "1": {
+          "peak_bound": {
+            "sensor_only": 0.07998258722495556,
+            "hammer_only": 0.02975751533764152,
+            "both": 0.10267561373322143
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.001219160647130547,
+            "hammer_only": 0.01014661077274496,
+            "both": 0.011392015358713509
+          },
+          "measured_energy_on_lines_above_bound": 0.9999663681762566,
+          "unavoidable_relative_rms_if_cap": 0.9308328675137175,
+          "predicted_peak": 0.1009227333424488,
+          "complex_relative_rms": 1.0139065124693531,
+          "frac": 0.08932147747282543,
+          "signed_complex_correlation_real": -0.12658932442605156
+        },
+        "3": {
+          "peak_bound": {
+            "sensor_only": 0.23985031010446484,
+            "hammer_only": 0.08923628979119266,
+            "both": 0.30870195905912207
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.003655996383310759,
+            "hammer_only": 0.030427470037344216,
+            "both": 0.034319470858247804
+          },
+          "measured_energy_on_lines_above_bound": 0.9897630884004367,
+          "unavoidable_relative_rms_if_cap": 0.8089663347001168,
+          "predicted_peak": 0.28944793382088335,
+          "complex_relative_rms": 1.0587834888036094,
+          "frac": 0.08827583139863746,
+          "signed_complex_correlation_real": -0.13559318258666633
+        },
+        "5": {
+          "peak_bound": {
+            "sensor_only": 0.3994258123303335,
+            "hammer_only": 0.14860634357220595,
+            "both": 0.5154155224703513
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.00608837785118205,
+            "hammer_only": 0.050671258116816484,
+            "both": 0.05741413947103616
+          },
+          "measured_energy_on_lines_above_bound": 0.9495095149100269,
+          "unavoidable_relative_rms_if_cap": 0.7112350056503267,
+          "predicted_peak": 0.39847814574694146,
+          "complex_relative_rms": 1.1033367359857116,
+          "frac": 0.08606350681913764,
+          "signed_complex_correlation_real": -0.18054116216656174
+        }
+      }
+    },
+    {
+      "node": 29,
+      "drive": 28,
+      "peak_hz": 39.75,
+      "measured_peak": 1.338303647888697,
+      "nominal_peak": 2.404519471632589e-09,
+      "necessary_deg_each_at_peak": 11.18638951670233,
+      "worstcase_firstorder_peak_per_degree": {
+        "sensor_only": 0.2546461530793222,
+        "hammer_only": 0.0228621579952532,
+        "both": 0.2775083110745754
+      },
+      "caps": {
+        "1": {
+          "peak_bound": {
+            "sensor_only": 0.25463322540723415,
+            "hammer_only": 0.022860997717691067,
+            "both": 0.279168980556177
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.1143819044801203,
+            "hammer_only": 0.004356020695881861,
+            "both": 0.11888691600189706
+          },
+          "measured_energy_on_lines_above_bound": 0.9987070870821593,
+          "unavoidable_relative_rms_if_cap": 0.8853613300236717,
+          "predicted_peak": 0.1279608302202116,
+          "complex_relative_rms": 0.9952007837644188,
+          "frac": 0.23025321714897037,
+          "signed_complex_correlation_real": 0.10178119285916179
+        },
+        "3": {
+          "peak_bound": {
+            "sensor_only": 0.7635894440469019,
+            "hammer_only": 0.06855513973593769,
+            "both": 0.8472051637968828
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.3430063537774818,
+            "hammer_only": 0.01306275201596936,
+            "both": 0.3574089460356718
+          },
+          "measured_energy_on_lines_above_bound": 0.9699929055904692,
+          "unavoidable_relative_rms_if_cap": 0.686748276778372,
+          "predicted_peak": 0.3484291775381996,
+          "complex_relative_rms": 1.0006917023967359,
+          "frac": 0.23291517352191382,
+          "signed_complex_correlation_real": 0.09759873762331057
+        },
+        "5": {
+          "peak_bound": {
+            "sensor_only": 1.2716153465714308,
+            "hammer_only": 0.11416575787702127,
+            "both": 1.4275481152459928
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.5712129026706306,
+            "hammer_only": 0.021753568386674943,
+            "both": 0.596682208433525
+          },
+          "measured_energy_on_lines_above_bound": 0.9036807548717815,
+          "unavoidable_relative_rms_if_cap": 0.5153351403156161,
+          "predicted_peak": 0.5276228216986157,
+          "complex_relative_rms": 1.0191384691431566,
+          "frac": 0.23376832854170462,
+          "signed_complex_correlation_real": 0.09162537188834119
+        }
+      }
+    },
+    {
+      "node": 29,
+      "drive": 29,
+      "peak_hz": 47.0,
+      "measured_peak": 3.6384348507802198,
+      "nominal_peak": 1.4409550405496692e-09,
+      "necessary_deg_each_at_peak": 17.661553577268737,
+      "worstcase_firstorder_peak_per_degree": {
+        "sensor_only": 0.5098699242957903,
+        "hammer_only": 0.055314298278895065,
+        "both": 0.5243442593813608
+      },
+      "caps": {
+        "1": {
+          "peak_bound": {
+            "sensor_only": 0.5098440388724984,
+            "hammer_only": 0.05531149030558516,
+            "both": 0.5243985672556887
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.1143407238273417,
+            "hammer_only": 0.0481081128949683,
+            "both": 0.165143735363267
+          },
+          "measured_energy_on_lines_above_bound": 0.9962763793256342,
+          "unavoidable_relative_rms_if_cap": 0.9234043410590971,
+          "predicted_peak": 0.5098871236123678,
+          "complex_relative_rms": 1.0271897789781312,
+          "frac": 0.04589908508801887,
+          "signed_complex_correlation_real": -0.17378527344361486
+        },
+        "3": {
+          "peak_bound": {
+            "sensor_only": 1.5289109500731732,
+            "hammer_only": 0.1658670818521168,
+            "both": 1.5730418787527838
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.3428828623999404,
+            "hammer_only": 0.14426572383688965,
+            "both": 0.5113829881810855
+          },
+          "measured_energy_on_lines_above_bound": 0.9842073725027911,
+          "unavoidable_relative_rms_if_cap": 0.7823055283983977,
+          "predicted_peak": 1.527156631366497,
+          "complex_relative_rms": 1.1185527852849153,
+          "frac": 0.0469194270516603,
+          "signed_complex_correlation_real": -0.17639753324985327
+        },
+        "5": {
+          "peak_bound": {
+            "sensor_only": 2.5461151187919335,
+            "hammer_only": 0.2762205899096023,
+            "both": 2.620413250053108
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.5710072510232985,
+            "hammer_only": 0.24024756921828477,
+            "both": 0.8784632904974851
+          },
+          "measured_energy_on_lines_above_bound": 0.9570115038463178,
+          "unavoidable_relative_rms_if_cap": 0.6507411285946534,
+          "predicted_peak": 1.808548252244247,
+          "complex_relative_rms": 1.1677952547236756,
+          "frac": 0.060423692848144375,
+          "signed_complex_correlation_real": -0.2052566745079203
+        }
+      }
+    },
+    {
+      "node": 29,
+      "drive": 31,
+      "peak_hz": 39.5,
+      "measured_peak": 1.1223619499144744,
+      "nominal_peak": 1.9975919491419636e-09,
+      "necessary_deg_each_at_peak": 13.62425238810443,
+      "worstcase_firstorder_peak_per_degree": {
+        "sensor_only": 0.20951521497982456,
+        "hammer_only": 0.022985175429688275,
+        "both": 0.22618694605271814
+      },
+      "caps": {
+        "1": {
+          "peak_bound": {
+            "sensor_only": 0.20950457853898788,
+            "hammer_only": 0.0229840104975816,
+            "both": 0.22746718828274418
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.07875852269975776,
+            "hammer_only": 0.003046827177632289,
+            "both": 0.08190549207536867
+          },
+          "measured_energy_on_lines_above_bound": 0.9999974218638984,
+          "unavoidable_relative_rms_if_cap": 0.8859819800186084,
+          "predicted_peak": 0.19784436512149697,
+          "complex_relative_rms": 1.0034556950553744,
+          "frac": 0.155698549361855,
+          "signed_complex_correlation_real": 0.036878631337684875
+        },
+        "3": {
+          "peak_bound": {
+            "sensor_only": 0.6282584857711623,
+            "hammer_only": 0.06892402502361877,
+            "both": 0.689866913854168
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.23617961051111414,
+            "hammer_only": 0.00913676698323874,
+            "both": 0.24621693521503554
+          },
+          "measured_energy_on_lines_above_bound": 0.958568630779334,
+          "unavoidable_relative_rms_if_cap": 0.6896159906453179,
+          "predicted_peak": 0.5576301063200079,
+          "complex_relative_rms": 1.0511477100744582,
+          "frac": 0.1558410149128037,
+          "signed_complex_correlation_real": 0.035608736102000625
+        },
+        "5": {
+          "peak_bound": {
+            "sensor_only": 1.0462469568147061,
+            "hammer_only": 0.11478006624453058,
+            "both": 1.1617143559298897
+          },
+          "at_measured_peak_bound": {
+            "sensor_only": 0.39331294984924225,
+            "hammer_only": 0.015215575047186696,
+            "both": 0.4110260141185506
+          },
+          "measured_energy_on_lines_above_bound": 0.9029095006569595,
+          "unavoidable_relative_rms_if_cap": 0.5263447947887889,
+          "predicted_peak": 0.6954996038733552,
+          "complex_relative_rms": 1.0879020677176532,
+          "frac": 0.1563882602451974,
+          "signed_complex_correlation_real": 0.02871242041687074
+        }
+      }
+    }
+  ],
+  "repeat28": [
+    {
+      "node": 29,
+      "complex_frac": 0.8758750092360253,
+      "signed_complex_correlation_real": 0.9349070410493644,
+      "relative_repeat_difference": 0.36344730287378885,
+      "peak_ratio_db": -0.41793360430212584
+    },
+    {
+      "node": 4,
+      "complex_frac": 0.9440068803449227,
+      "signed_complex_correlation_real": 0.9712969850312843,
+      "relative_repeat_difference": 0.23995563262635144,
+      "peak_ratio_db": 0.21474158719374373
+    },
+    {
+      "node": 2,
+      "complex_frac": 0.9481579289292851,
+      "signed_complex_correlation_real": 0.9707063342160303,
+      "relative_repeat_difference": 0.2437041324082018,
+      "peak_ratio_db": -0.17907860773635104
+    }
+  ]
+}

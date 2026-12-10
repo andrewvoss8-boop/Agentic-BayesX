@@ -1,0 +1,9 @@
+# BayesX spring research workspace
+
+**December 10.** Start with the [project handoff](HANDOFF.md), the [cross-experiment decision review](experiments/README.md), and the [handoff evidence map](notes/evidence-map.md). A new glider orientation study found that 5° sensor and hammer tilts in the nominal model cannot account for the observed 10 Hz cross-axis peaks. The current British-narrated [research briefing video](research-video/bayesx-research-briefing.mp4) is five minutes long and includes captions.
+
+Andrew's Relativity proposal asks whether a team can predict an interface load before test, improve the prediction after a modal test, and quantify the risk of exceeding a limit in a changed configuration. Compare this against an experienced analyst using the same CMS/FBS backbone, data and budget. This folder contains the December 2026 evidence review, exploratory cross-drive diagnostic, student materials, and compute plan. The authoritative prior experiments and hash-locked November protocol live in the upstream [research branch](https://github.com/andrewvoss8-boop/Agentic-BayesX/tree/3cf9db18b9abf7bdd2ba78095afb6585a84b7289). See [the semester decision brief](research-brief.md) for results and [next experiments](notes/todo.md) for outstanding work.
+
+The locked test reached its negative threshold on December 6. On December 7 the original NASA time-history plot independently confirmed that the June short Test07 cache misses the physical strike. Open [the experiment](tier4-result/README.md) and [the timing audit](notes/measurement-audit.md) before interpreting earlier spatial scores.
+
+The [public dataset review](public-datasets.md) documents the glider ground test, riveted-sheet assembly and Orion beam sources. The glider's static bending calibration is documented. The internal dynamic strain export still needs an independent input-scale check before it can validate absolute section loads.

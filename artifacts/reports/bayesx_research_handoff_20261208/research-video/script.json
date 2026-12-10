@@ -1,0 +1,87 @@
+[
+  {
+    "id": "decision",
+    "title": "Can we clear this bracket?",
+    "section": "The vehicle decision",
+    "lines": [
+      "Andrew, imagine your team has tested a vehicle and now wants to install a different payload.",
+      "You measured motion at a few places. What force will go through this bracket on the next installation, and how much margin should the loads engineer carry?",
+      "That is the decision your Relativity proposal asks a Bayesian finite element model to improve."
+    ]
+  },
+  {
+    "id": "modes",
+    "title": "The same rhythm can hide two different loads",
+    "section": "Why transfer is hard",
+    "lines": [
+      "Two models can vibrate at the same frequency and agree at the instrumented point, yet bend differently at the bracket.",
+      "A modal test gives more weight to models that explain what we saw. If both models explain the sensor equally well, the test cannot choose between their load predictions.",
+      "Our summer spacecraft update learned about four combinations of nine stiffness parameters. A load elsewhere may depend on combinations the test barely constrained.",
+      "That parameter update follows Beck and Katafygiotis. Girolami's statistical finite element method enters a different part of our work, using measured motion to estimate a response at an unmeasured point."
+    ]
+  },
+  {
+    "id": "satellite",
+    "title": "Some information crosses the flange",
+    "section": "NASA ShockSat",
+    "lines": [
+      "On ShockSat, we hid forty-two upper stations and used four other sensors to estimate the error in NASA's model.",
+      "A simple correction nearly halved the typical error in the typical level across a frequency band. The detailed curve improved by only a little over one decibel.",
+      "Moving one sensor across the flange helped at exactly half the stations. The best location depends on which response you need."
+    ]
+  },
+  {
+    "id": "glider",
+    "title": "The model raised the whole aircraft’s gain",
+    "section": "Delft glider ground test",
+    "lines": [
+      "The glider gave us a physical clue. In a perfectly symmetric model, a sideways blow on the centreline produces almost no vertical motion at another centreline point.",
+      "The measured glider did move vertically. Our fit tried to close that enormous percentage error by raising the gain of the whole aircraft.",
+      "Removing those three sensor readings from the fit improved the two-sensor elevator prediction. We kept all three blows in the test."
+    ]
+  },
+  {
+    "id": "hidden",
+    "title": "The failures followed the direction of the blow",
+    "section": "Previously unopened aft-fuselage sensor",
+    "lines": [
+      "At a second sensor, we froze the predictions before reading its measurements. The revised interval covered all twelve other inputs. All three sideways centreline blows exceeded its upper limit.",
+      "Those three measured peaks ranged from one to five metres per second squared, per newton. The upper predictions were around two times ten to the minus eight in the same units.",
+      "An ordinary margin around a near-zero response cannot cover a missing path. The measurements alone do not tell us whether the cause lies in the structure, the suspension, or the test setup."
+    ]
+  },
+  {
+    "id": "margin",
+    "title": "What does the uncertainty buy the analyst?",
+    "section": "Elevator tip · original one-sensor fit",
+    "lines": [
+      "On the original elevator test, a conventional update and the Bayesian update both bounded all fifteen measured peaks when given the same assumed scatter.",
+      "Their typical headroom was just over fifteen decibels in both cases. That amounts to roughly six times the measured acceleration.",
+      "These data give us no reason to reduce a design margin. And acceleration per newton at the elevator is still a step away from force in a payload bracket.",
+      "The separate wing strain experiment also exposed a mismatch in measurement scales. A known dynamic force and a calibrated load channel belong in the next test."
+    ]
+  },
+  {
+    "id": "orient",
+    "title": "Could the sensor or hammer have been tilted?",
+    "section": "A test of the missing cross-axis response",
+    "lines": [
+      "A tilted sensor can register some horizontal motion as vertical. An angled hammer can introduce a vertical force. Those two explanations predict different curves across frequency.",
+      "We let both the hammer and the sensor tilt by up to five degrees in any direction. At the aft fuselage all three measured responses peaked at ten hertz.",
+      "At that frequency the strongest blow produced four point nine, against an upper bound of zero point one one, in acceleration per newton. The other two blows also exceeded their bounds.",
+      "This rules out modest orientation error alone in the nominal model. A repeat at one drive closely reproduced the peak. Identifying which physical path carries that motion is the next question.",
+      "The authors measured a wing bending and tail roll mode near ten hertz. Comparing its measured shape and phase across the aircraft could tell us whether it carries the missing motion."
+    ]
+  },
+  {
+    "id": "next",
+    "title": "The test that would change a vehicle decision",
+    "section": "Where the programme goes next",
+    "lines": [
+      "Use a removable joint with a directly calibrated load measurement. Measure force, sensor axes and repeatability, then dismantle and reinstall the assembly.",
+      "On the Orion beam, a range learned from retightening one build missed all four rebuilt resonance frequencies at the matched test condition. A new installation belongs in the validation set.",
+      "Give an analyst and the Bayesian workflow the same tests and time. Seal their upper load estimates before uncovering the rebuilt load. Compare underprediction, excess margin and analyst hours.",
+      "An agent can propose a joint or sensor correction and predict where it should help. The student's hidden-dot beam asks the smaller question we can test now. Which extra measurement improves a prediction somewhere else?"
+    ]
+  }
+]

@@ -1,0 +1,115 @@
+{
+  "checked": "2026-12-07",
+  "ground_doi": "10.4121/2c7ef9a5-d749-4b82-a63e-bde7d15d213e.v2",
+  "ground_public_files": [
+    {
+      "name": "Diana 2 GVT.zip",
+      "size": 283421505,
+      "computed_md5": "272f57c6edaa787b9d75196de61662aa"
+    },
+    {
+      "name": "README.md",
+      "size": 2459,
+      "computed_md5": "50c021feaf6ba2e997626de2abb283d3"
+    }
+  ],
+  "flight_doi": "10.4121/0c3fcef0-5b63-480c-ae40-3ff726c657e9.v1",
+  "flight_public_files": [
+    {
+      "name": "Arduino setup.zip",
+      "size": 1778183,
+      "computed_md5": "5c6999eaf145a4b2f81c6d9cf76a24d1"
+    },
+    {
+      "name": "Sensor calibration.zip",
+      "size": 49424275,
+      "computed_md5": "0f1e19c2f695ce41f6db1d54a36b381a"
+    },
+    {
+      "name": "Flight testing.zip",
+      "size": 2567506171,
+      "computed_md5": "b8de0b9dd229deb0ac22098fa1439f4c"
+    },
+    {
+      "name": "README.md",
+      "size": 3679,
+      "computed_md5": "87f7e01054a809ba389d8b841450fcd1"
+    }
+  ],
+  "checked_members": {
+    "Diana2.bdf": {
+      "size_bytes": 29823,
+      "sha256": "0111f2b0976c106e7c8144bd6a57c641731c75b1689cfa69c94852ddd8065f08",
+      "zip_crc32_verified": true
+    },
+    "Diana2_sensor_locations.xlsx": {
+      "size_bytes": 8100,
+      "sha256": "5273edc345838d5bc9b5d2154ab69406d8a68937f40a1018cb50296a09c12905",
+      "zip_crc32_verified": true
+    },
+    "Clean_FRF_ROS.unv": {
+      "size_bytes": 93318183,
+      "sha256": "8d120cea2277b17bbb5a6663399ee3982548c699e65e5935dd6c42b2ec52b706",
+      "zip_crc32_verified": true
+    },
+    "LoadCalib.mat": {
+      "size_bytes": 24848,
+      "sha256": "55185c272a53e234881c53d288000b29dd32784f24c79678691e2c6ab9653c5f",
+      "zip_crc32_verified": true
+    },
+    "LoadsModelling.m": {
+      "size_bytes": 4225,
+      "sha256": "4f6b2bf32a31b91957b5d840ac111320d74ee5af92ea7affc8727a3ff84a043d",
+      "zip_crc32_verified": true
+    }
+  },
+  "internal_response_export": {
+    "response_channels_by_header_unit": {
+      "uE": 21,
+      "deg/s^2": 33,
+      "m/s^2": 36
+    },
+    "complex_response_curves": 1350,
+    "drive_node_and_signed_direction": [
+      "Diana2:12:+X",
+      "Diana2:12:-Y",
+      "Diana2:12:-Z",
+      "Diana2:14:+X",
+      "Diana2:14:-Z",
+      "Diana2:18:-Z",
+      "Diana2:20:+X",
+      "Diana2:28:-Y",
+      "Diana2:29:+X",
+      "Diana2:29:-Y",
+      "Diana2:31:+X",
+      "Diana2:31:-Y",
+      "Diana2:31:-Z",
+      "Diana2:6:+X",
+      "Diana2:6:-Z"
+    ],
+    "lines_per_curve": 2561,
+    "start_hz": 0.0,
+    "step_hz": 0.1,
+    "reference_unit_label": "NONE",
+    "scope": "Frequency-response headers only. No response predictions scored."
+  },
+  "right_inner_bending_gauge": {
+    "label": "RI",
+    "node": 102,
+    "span_cm_from_centreline": 40.9,
+    "companion_calibration_station": "RI_ADS"
+  },
+  "calibration_check": {
+    "quantity": "Right inner-wing section bending moment",
+    "record_count": 98,
+    "published_plot_convention": "First bending coefficient times microstrain, zero intercept, as in LoadsModelling.m.",
+    "slope_Nm_per_microstrain": 0.38546452431857475,
+    "observed_moment_range_Nm": [
+      -16.830858507989163,
+      112.31256115865676
+    ],
+    "in_sample_mean_absolute_residual_Nm": 3.1839362869149554,
+    "in_sample_root_mean_squared_residual_Nm": 3.9961348445880485,
+    "scope": "Static calibration residuals on the published fit data. No held-out or dynamic performance test."
+  }
+}

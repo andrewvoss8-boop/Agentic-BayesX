@@ -1,0 +1,483 @@
+{
+  "target": "external node 23 +Z, right elevator tip",
+  "protocol_sha256": "fecd8ab1580697bc80c273738e7f6330a3a9db265b4f2758ed929dab31df6c5c",
+  "curves_sha256": "3e4cb724b19db01e06b324d5a9b1bbac4ba861a6d06a9882cefaeef0ee62b972",
+  "script_sha256": "98b6fbc5b5e1b98a87906dee82ca06775550470d74059741681f71cad27efbd7",
+  "dependencies_sha256": {
+    "model.py": "a5e2b9e6f5a4f9f90a89b6e29110e6666f674b5c16c8cc30a8f128b7dc7a1328",
+    "run.py": "fb422bd778fc303cdc77e1ae75a28883ed0ee6cf94afba1fac300a9211923000",
+    "observations.py": "640998b96267d48acec80c80220ad7f0fbe756f55518f5ffa8cfb95e1a879a7b"
+  },
+  "fits": [
+    {
+      "site": 6,
+      "arm": "base",
+      "sensors": [
+        2
+      ],
+      "frequency_multiplier": 0.9,
+      "damping": 0.06,
+      "gain_db": 18.0
+    },
+    {
+      "site": 6,
+      "arm": "extra",
+      "sensors": [
+        2,
+        20
+      ],
+      "frequency_multiplier": 0.9,
+      "damping": 0.06,
+      "gain_db": 18.0
+    },
+    {
+      "site": 12,
+      "arm": "base",
+      "sensors": [
+        2
+      ],
+      "frequency_multiplier": 0.9,
+      "damping": 0.06,
+      "gain_db": 18.0
+    },
+    {
+      "site": 12,
+      "arm": "extra",
+      "sensors": [
+        2,
+        20
+      ],
+      "frequency_multiplier": 0.9,
+      "damping": 0.06,
+      "gain_db": 18.0
+    },
+    {
+      "site": 14,
+      "arm": "base",
+      "sensors": [
+        2
+      ],
+      "frequency_multiplier": 0.9,
+      "damping": 0.06,
+      "gain_db": 18.0
+    },
+    {
+      "site": 14,
+      "arm": "extra",
+      "sensors": [
+        2,
+        20
+      ],
+      "frequency_multiplier": 0.9,
+      "damping": 0.06,
+      "gain_db": 18.0
+    },
+    {
+      "site": 18,
+      "arm": "base",
+      "sensors": [
+        2
+      ],
+      "frequency_multiplier": 0.9,
+      "damping": 0.06,
+      "gain_db": 18.0
+    },
+    {
+      "site": 18,
+      "arm": "extra",
+      "sensors": [
+        2,
+        20
+      ],
+      "frequency_multiplier": 0.9,
+      "damping": 0.06,
+      "gain_db": 18.0
+    },
+    {
+      "site": 20,
+      "arm": "base",
+      "sensors": [
+        2
+      ],
+      "frequency_multiplier": 0.9,
+      "damping": 0.06,
+      "gain_db": 18.0
+    },
+    {
+      "site": 20,
+      "arm": "extra",
+      "sensors": [
+        2,
+        20
+      ],
+      "frequency_multiplier": 0.9,
+      "damping": 0.06,
+      "gain_db": 18.0
+    },
+    {
+      "site": 28,
+      "arm": "base",
+      "sensors": [
+        2
+      ],
+      "frequency_multiplier": 0.9400000000000001,
+      "damping": 0.06,
+      "gain_db": 18.0
+    },
+    {
+      "site": 28,
+      "arm": "extra",
+      "sensors": [
+        2,
+        20
+      ],
+      "frequency_multiplier": 0.9600000000000001,
+      "damping": 0.06,
+      "gain_db": 18.0
+    },
+    {
+      "site": 29,
+      "arm": "base",
+      "sensors": [
+        2
+      ],
+      "frequency_multiplier": 0.9,
+      "damping": 0.06,
+      "gain_db": 18.0
+    },
+    {
+      "site": 29,
+      "arm": "extra",
+      "sensors": [
+        2,
+        20
+      ],
+      "frequency_multiplier": 0.9,
+      "damping": 0.06,
+      "gain_db": 18.0
+    },
+    {
+      "site": 31,
+      "arm": "base",
+      "sensors": [
+        2
+      ],
+      "frequency_multiplier": 0.9,
+      "damping": 0.06,
+      "gain_db": 18.0
+    },
+    {
+      "site": 31,
+      "arm": "extra",
+      "sensors": [
+        2,
+        20
+      ],
+      "frequency_multiplier": 0.9,
+      "damping": 0.06,
+      "gain_db": 18.0
+    }
+  ],
+  "predictions_db_re_1_ms2_per_N": [
+    {
+      "site": 6,
+      "direction": "+X",
+      "arm": "base",
+      "nominal": 11.774929834995334,
+      "deterministic": 20.087230483091673,
+      "bayesian": 20.087230483091673,
+      "lower90": 10.256870221018799,
+      "upper90": 29.998257727945173
+    },
+    {
+      "site": 6,
+      "direction": "-Z",
+      "arm": "base",
+      "nominal": 13.579333258938611,
+      "deterministic": 30.215043764913627,
+      "bayesian": 30.215043764913627,
+      "lower90": 20.34477575548277,
+      "upper90": 40.08556641368974
+    },
+    {
+      "site": 6,
+      "direction": "+X",
+      "arm": "extra",
+      "nominal": 11.774929834995334,
+      "deterministic": 20.087230483091673,
+      "bayesian": 20.203123371478714,
+      "lower90": 10.322487536684697,
+      "upper90": 30.065019575034455
+    },
+    {
+      "site": 6,
+      "direction": "-Z",
+      "arm": "extra",
+      "nominal": 13.579333258938611,
+      "deterministic": 30.215043764913627,
+      "bayesian": 30.21260540528442,
+      "lower90": 20.17942826899424,
+      "upper90": 39.94833297578741
+    },
+    {
+      "site": 12,
+      "direction": "+X",
+      "arm": "base",
+      "nominal": 24.328377908602832,
+      "deterministic": 33.04071084709963,
+      "bayesian": 33.04071084709963,
+      "lower90": 23.17231797524205,
+      "upper90": 42.91203562978241
+    },
+    {
+      "site": 12,
+      "direction": "-Y",
+      "arm": "base",
+      "nominal": 9.43584756114907,
+      "deterministic": 17.851132852118255,
+      "bayesian": 17.851132852118255,
+      "lower90": 8.027191260796192,
+      "upper90": 27.768180480536213
+    },
+    {
+      "site": 12,
+      "direction": "-Z",
+      "arm": "base",
+      "nominal": 23.34205824439637,
+      "deterministic": 33.28317346276212,
+      "bayesian": 33.28317346276212,
+      "lower90": 23.40040576094198,
+      "upper90": 43.142023251665016
+    },
+    {
+      "site": 12,
+      "direction": "+X",
+      "arm": "extra",
+      "nominal": 24.328377908602832,
+      "deterministic": 33.04071084709963,
+      "bayesian": 33.03122755823344,
+      "lower90": 23.15582378453395,
+      "upper90": 42.89778290016911
+    },
+    {
+      "site": 12,
+      "direction": "-Y",
+      "arm": "extra",
+      "nominal": 9.43584756114907,
+      "deterministic": 17.851132852118255,
+      "bayesian": 17.953672880798024,
+      "lower90": 8.086448147393677,
+      "upper90": 27.829264862051154
+    },
+    {
+      "site": 12,
+      "direction": "-Z",
+      "arm": "extra",
+      "nominal": 23.34205824439637,
+      "deterministic": 33.28317346276212,
+      "bayesian": 33.104098468807095,
+      "lower90": 22.99300490241873,
+      "upper90": 42.786592297218164
+    },
+    {
+      "site": 14,
+      "direction": "+X",
+      "arm": "base",
+      "nominal": 11.775606852421237,
+      "deterministic": 20.040399843310762,
+      "bayesian": 20.040399843310762,
+      "lower90": 10.215869781904411,
+      "upper90": 29.957852046635566
+    },
+    {
+      "site": 14,
+      "direction": "-Z",
+      "arm": "base",
+      "nominal": 21.366336567281078,
+      "deterministic": 29.449923632057754,
+      "bayesian": 29.449923632057754,
+      "lower90": 19.58273310558714,
+      "upper90": 39.32391871578346
+    },
+    {
+      "site": 14,
+      "direction": "+X",
+      "arm": "extra",
+      "nominal": 11.775606852421237,
+      "deterministic": 20.040399843310762,
+      "bayesian": 20.201220176768025,
+      "lower90": 10.297483615119901,
+      "upper90": 30.040258210489764
+    },
+    {
+      "site": 14,
+      "direction": "-Z",
+      "arm": "extra",
+      "nominal": 21.366336567281078,
+      "deterministic": 29.449923632057754,
+      "bayesian": 29.449923632057754,
+      "lower90": 19.481248422515943,
+      "upper90": 39.23235569120461
+    },
+    {
+      "site": 18,
+      "direction": "-Z",
+      "arm": "base",
+      "nominal": 17.268378773227244,
+      "deterministic": 28.518586534543758,
+      "bayesian": 28.518586534543758,
+      "lower90": 18.632956022955504,
+      "upper90": 38.377557659242754
+    },
+    {
+      "site": 18,
+      "direction": "-Z",
+      "arm": "extra",
+      "nominal": 17.268378773227244,
+      "deterministic": 28.518586534543758,
+      "bayesian": 28.406924762932938,
+      "lower90": 18.248079920711426,
+      "upper90": 38.06653937667944
+    },
+    {
+      "site": 20,
+      "direction": "+X",
+      "arm": "base",
+      "nominal": 22.395466589833568,
+      "deterministic": 31.019409273600523,
+      "bayesian": 31.019409273600523,
+      "lower90": 21.152169760076514,
+      "upper90": 40.89150950296903
+    },
+    {
+      "site": 20,
+      "direction": "+X",
+      "arm": "extra",
+      "nominal": 22.395466589833568,
+      "deterministic": 31.019409273600523,
+      "bayesian": 31.02094455871217,
+      "lower90": 21.141405137161367,
+      "upper90": 40.88326668100087
+    },
+    {
+      "site": 28,
+      "direction": "-Y",
+      "arm": "base",
+      "nominal": 24.854871444371447,
+      "deterministic": 33.441502078642046,
+      "bayesian": 33.460335114183636,
+      "lower90": 23.555313823033547,
+      "upper90": 43.3060873495509
+    },
+    {
+      "site": 28,
+      "direction": "-Y",
+      "arm": "extra",
+      "nominal": 24.854871444371447,
+      "deterministic": 33.402740224396624,
+      "bayesian": 31.48051388628599,
+      "lower90": 21.543905749883233,
+      "upper90": 41.58370534362016
+    },
+    {
+      "site": 29,
+      "direction": "+X",
+      "arm": "base",
+      "nominal": 31.093843626054216,
+      "deterministic": 39.396520884601884,
+      "bayesian": 39.39444091209543,
+      "lower90": 29.52716147726018,
+      "upper90": 49.26747616714272
+    },
+    {
+      "site": 29,
+      "direction": "-Y",
+      "arm": "base",
+      "nominal": 32.634028195306996,
+      "deterministic": 41.00664179112612,
+      "bayesian": 41.04715584594241,
+      "lower90": 31.164962166809357,
+      "upper90": 50.90604972945992
+    },
+    {
+      "site": 29,
+      "direction": "+X",
+      "arm": "extra",
+      "nominal": 31.093843626054216,
+      "deterministic": 39.396520884601884,
+      "bayesian": 39.39354852239972,
+      "lower90": 29.395677145500237,
+      "upper90": 49.16769140113219
+    },
+    {
+      "site": 29,
+      "direction": "-Y",
+      "arm": "extra",
+      "nominal": 32.634028195306996,
+      "deterministic": 41.00664179112612,
+      "bayesian": 41.04715584594241,
+      "lower90": 31.043330672991758,
+      "upper90": 50.81651462096462
+    },
+    {
+      "site": 31,
+      "direction": "+X",
+      "arm": "base",
+      "nominal": 14.320652227385608,
+      "deterministic": 22.67711298956091,
+      "bayesian": 22.682581393217596,
+      "lower90": 12.813454252254632,
+      "upper90": 32.55323974864498
+    },
+    {
+      "site": 31,
+      "direction": "-Y",
+      "arm": "base",
+      "nominal": 22.113908288799674,
+      "deterministic": 31.09214084151479,
+      "bayesian": 31.09064319556787,
+      "lower90": 21.22053010665818,
+      "upper90": 40.96001839223331
+    },
+    {
+      "site": 31,
+      "direction": "-Z",
+      "arm": "base",
+      "nominal": 12.092987267232647,
+      "deterministic": 33.43033015093157,
+      "bayesian": 33.43033015093157,
+      "lower90": 23.507958169641967,
+      "upper90": 43.25544645558294
+    },
+    {
+      "site": 31,
+      "direction": "+X",
+      "arm": "extra",
+      "nominal": 14.320652227385608,
+      "deterministic": 22.67711298956091,
+      "bayesian": 22.6853432487924,
+      "lower90": 12.75909918991529,
+      "upper90": 32.51248539700433
+    },
+    {
+      "site": 31,
+      "direction": "-Y",
+      "arm": "extra",
+      "nominal": 22.113908288799674,
+      "deterministic": 31.09214084151479,
+      "bayesian": 31.074207631587374,
+      "lower90": 21.1508973570807,
+      "upper90": 40.90400049773435
+    },
+    {
+      "site": 31,
+      "direction": "-Z",
+      "arm": "extra",
+      "nominal": 12.092987267232647,
+      "deterministic": 33.43033015093157,
+      "bayesian": 33.115202100110785,
+      "lower90": 22.726566270148915,
+      "upper90": 42.6488544166141
+    }
+  ]
+}

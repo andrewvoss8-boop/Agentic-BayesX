@@ -1,6 +1,40 @@
 # Memory
 
 ## CURRENT STATE (lead working state — keep short; update before risky steps and after each human decision)
+- 2026-11-20 **MIGRATION TO A NEW CLAUDE ACCOUNT.** Andrew asked for all findings documented for migration: see `MIGRATION.md` (repo root). Next action unchanged: allow the NASA host, then `bash gated_run.sh`.
+- 2026-11-17 **BURST-SURVEY FOUNDATION CHECK STAGED TO THE NETWORK GATE — CHECKER OVERALL YELLOW 14G/4Y/0R (after independent review, D11).**
+  Prereg is HASH-LOCKED (`prereg_lock.json`); M2 anchors to NASA numeric .pch FEM, SUPPORTED needs M1 and M2 <= 6 dB.
+  Workspace `artifacts/reports/shocksat_burst_survey_foundation_20261116/` (`packet.md`; replay `bash run_all.sh`).
+  BLOCKER: `mediaex-server.larc.nasa.gov` refused by this cloud environment's network policy (retried 2026-11-17 11:31Z on
+  Andrew's 'try again'; still 403). Session environment env_01JWZ89si4Ge3sKLzeqVSNKR. NEXT ACTION once allowed: `bash gated_run.sh`
+  (fetches tiers 0,1,2,4 = 138 MB to ~/.cache, scores the 262 unseen NASA plots per `prereg_gated_analysis.md`), then
+  `WITH_TIME_HISTORIES=1` for the 589 MB burst time histories and gates F1-F5. Do NOT change prereg rules after seeing plots.
+  KEY FACTS: NASA excluded shaker runs from correlation (attachment blocks mass-load modes); NASA sensor set weak above 150 Hz;
+  exploratory pilot (2 NASA drive points) NASA FEM vs NASA modal test 2.8-3.1 dB below 150 Hz vs project's 10.0 dB median on shock
+  sensors; 0/22 NASA modes resolvable for damping at 2.03 Hz lines, 19/22 at 0.125 Hz. Correction logged (D10): June work DID use the
+  burst-run frequency tables; raw .ati/.afu never used.
+  CONTINUITY GAP (read first): this branch's notes stop at 2026-07-22. The local working copy was deleted on
+  2026-10-02 after a private backup. Work from 2026-07-23 to 2026-08-12 (Cards G, H, I, J, master direction
+  review, shape-field transfer, modal-test standards memo, failure-attribution handoff) was never pushed here.
+  Its text record was recovered on 2026-11-14 and is stored on branch `claude/ecstatic-carson-c3e4f9` of the
+  PRIVATE repo `andrewvoss8-boop/bayesx-disk-backup-2026-10-02` under `recovered_text_extract/`. The newer
+  `notes/memory.md`, `runs.md`, `todo.md`, `lessons-learned.md` and `docs/report/project_log.md` live there, not
+  here. Terminal state of that record (2026-08-12): held-out FRF amplitude science YELLOW; agent selection never
+  beat random; handoff recommended a new high-quality modal campaign before more modeling.
+  HUMAN DIRECTION (Andrew, 2026-11-16, verbatim intent): (1) save the recovered extract; (2) test whether
+  `https://mediaex-server.larc.nasa.gov/shocksat/FEM_and_CAD.zip` is reachable; once reachable, pull only the
+  `Correlation/` folder by byte range and parse the burst-random files, because that step decides whether the
+  plan's foundation is real; (3) continue advancing the research autonomously, without using disk on his
+  computer, storing results and documentation on GitHub or other cloud locations; do not stop to ask for
+  direction; keep going and self-review until a dead end or bottleneck; if impossible, explain.
+  RESULT OF (2): BLOCKED. The cloud environment's network policy refused the host
+  (`mediaex-server.larc.nasa.gov:443`, proxy 403 on CONNECT, 2026-11-16T21:17Z). Fix is Andrew's: add that
+  host under Allowed domains in the cloud environment's network settings. Not routed around.
+  LEAD ASSUMPTIONS (flagged, Andrew may overrule): (a) "the plan" was written in a separate Claude review that
+  is not in either repo; it is reconstructed from Andrew's messages as: use NASA's own burst-random modal
+  survey (time histories for runs 78, 99, 139 and one FRF file), the fixed-base run 139, and the bolt-torque
+  sweep as the higher-quality campaign the August handoff asked for. (b) Recovered private material stays in
+  the private repo; only new work and summary-level pointers are committed to this public repo.
 - 2026-07-22 **CARD E CODEX UN-SUFFIXED EXECUTION COMPLETE — STOP_SYNTHETIC, CHECKER YELLOW.**
   Workspace `artifacts/reports/shocksat_structured_discrepancy_codex_20260722/`; replay `bash run_all.sh`.
   Immutable checker: **OVERALL YELLOW {GREEN:16, YELLOW:1, RED:0}**. S0 false positives 0/20;
