@@ -1,0 +1,20 @@
+{
+  "overall": "YELLOW",
+  "stage0": "YELLOW",
+  "selected_observable_class": null,
+  "S1_remodeling_value": "NOT_EVALUATED_STAGE0_STOP",
+  "S2_agent_intelligence": "NOT_EVALUATED_STAGE0_STOP",
+  "S3_transfer": "NOT_EVALUATED_STAGE0_STOP",
+  "S4_honesty": "NOT_EVALUATED_STAGE0_STOP",
+  "class_level_remodeling": "NOT_EVALUATED_STAGE0_STOP",
+  "sampler": "NOT_RUN",
+  "dev_queries": 0,
+  "vault_queries": 0,
+  "reason": "neither conditionally legal class clears all frozen discriminating-power and uncertainty gates",
+  "worst_case": {
+    "acoustic_b0_b2_signal_to_uncertainty": 0.26998644972571195,
+    "acoustic_pair_fraction": 0.3333333333333333,
+    "tap_b0_b2_signal_to_uncertainty": 1.52130429476222,
+    "tap_pair_fraction": 0.6
+  }
+}

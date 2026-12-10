@@ -1,0 +1,27 @@
+{
+  "candidate_id": "b0_nominal",
+  "track": "baseline",
+  "round": 0,
+  "candidate_kind": "property_only",
+  "operator_family": "none",
+  "hypothesis": "Untouched photo/deck-derived MPL prior defines the weakly correlated reference class.",
+  "diagnostic_basis": "Frozen B0 required by the campaign card; no data diagnosis or update used.",
+  "operations": [],
+  "continuous_parameters": [],
+  "expected_signature": "A distinct set of location-specific transfer features or acoustic spectral shapes in the 5-90 Hz admission band.",
+  "validation_artifacts": [
+    "checkpoints/stage0_b0_nominal.npz",
+    "out/validity_gate.json"
+  ],
+  "source_hashes": {
+    "model_meta": "f4418bc675fa0ee84632f497105cf85e3e9720b570c33a710d2137ea99c9f999",
+    "precheck_config": "d74a1db0fb0c38c98051de6fc57b15e205d189e7e67c9b4f86493c28ca07d12d",
+    "checkpoint": "8ac0308f27c67c3498031d71d9d6f68c6a0c62e318bbcdedc1bc71f967fea650"
+  },
+  "budget": {
+    "dev_queries": 0,
+    "full_eigensolves": 1,
+    "optimizer_starts": 0,
+    "posterior_runs": 0
+  }
+}

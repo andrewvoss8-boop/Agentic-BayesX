@@ -1,0 +1,62 @@
+{
+  "run_id": "mpl_agentic_remodel_bayes_20260720",
+  "overall": "RED",
+  "stage0_science_status": "NOT_EVALUATED",
+  "selected_observable_class": null,
+  "gates": {
+    "P00_precheck_integrity": {
+      "status": "RED",
+      "detail": "immutable precheck/config hash",
+      "reason": "PRECHECK.sha256 absent (expected on empty proof)"
+    },
+    "P01_raw_integrity": {
+      "status": "GREEN",
+      "detail": "13 raw CSV hashes and exact file set",
+      "expected_count": 13,
+      "present_count": 13,
+      "actual_sha256": {
+        "acoustic unloaded top.csv": "14e63b88860452ac15d3e4130aa89aba0f40e82f9510a73b000a922d87abc36a",
+        "center beam pull.csv": "d3500e3fd4430d4792fd03f0475efe6b1e0b565a8dfb2ba9653027ed2bbaf984",
+        "center beam tappers.csv": "f3eee5751006da510bed63221e51e08e9c09f5f397b396fbbd8ffb28ea8b062e",
+        "shield acoustic.csv": "d01c828e2df806e3dd6ff2ee7b8bf4a83d187134259750078173a9c938014844",
+        "shield tap.csv": "f7d0beb1120431dadbb47f75a0be2d76f8ca6afb4998128dfb77b33404d63c8a",
+        "solo beam 12 inch span (repeatability).csv": "83c7914c562f286b5faa0d5ca06c81eae4a498178e1683a4e37f52b0a6cd7980",
+        "solo beam 12 inch span.csv": "6513369b0d258a5cbcb9b7a83d3c24f333bd6ddd88a2a2e0e54f926517f30082",
+        "top left avi foot tap and acoustic.csv": "b5120ac3914549411113d3f808a14044f1d76ed1c6c9bfd64fbf002f8b1e3586",
+        "top left beam acoustic.csv": "96fd038415f5fa6bff1c6b369c5eab5cfaa06f78d0c658bf81ebb48b99b412d7",
+        "top left beam tap.csv": "da1db5ee86b1def33dd073d01efee6338a55d45d25a621daa4386eed0baee9ef",
+        "top right avi foot tap and acoustic.csv": "6f08d16a69e4b2ed874d5d5a64e9d7a3b7c4efff973cb12e45b03da067355384",
+        "unloaded top.csv": "8f88f60122c3bfafca213d533a3af16fa1e145ab65ffeddfacf0a78756dfc473",
+        "valve tap (engine mount) and acoustic.csv": "13f59954bc1c369db95b6dce9455d3c7925b35b4f4c5b7e15dcd77535da59b73"
+      }
+    },
+    "P02_condition_registry": {
+      "status": "RED",
+      "detail": "one legal acquisition row per raw record",
+      "reason": "registry is not a list"
+    },
+    "P03_data_audit": {
+      "status": "RED",
+      "detail": "raw header/count/sample-grid audit",
+      "evidence": null
+    },
+    "P04_validity_artifact": {
+      "status": "RED",
+      "detail": "frozen six-candidate menu present",
+      "expected": [
+        "b0_nominal",
+        "b2_d43_demo",
+        "p_geometry_shield_t_half",
+        "p_boundary_feet_springs",
+        "p_missing_white_box",
+        "p_missing_valve_assembly"
+      ],
+      "observed": null
+    },
+    "P05_finite_statistics": {
+      "status": "RED",
+      "detail": "all Stage-0 statistics finite"
+    }
+  },
+  "note": "Exit is non-zero only on RED. A checked YELLOW is the pre-registered honest Stage-0 stop."
+}

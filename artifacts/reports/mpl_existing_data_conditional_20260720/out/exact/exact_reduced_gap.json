@@ -1,0 +1,90 @@
+{
+  "gap_percent_at_calibration_point": {
+    "B0": {
+      "fold_hold_interface": 0.0,
+      "fold_hold_shield_mid": 0.0,
+      "fold_hold_top_left": 0.0,
+      "fold_hold_box": 0.0,
+      "fold_hold_valve": 0.0
+    },
+    "B1": {
+      "fold_hold_interface": 0.0,
+      "fold_hold_shield_mid": 0.10337686674356471,
+      "fold_hold_top_left": 0.21821701825664172,
+      "fold_hold_box": 0.26205656207826566,
+      "fold_hold_valve": 0.259333112504373
+    },
+    "B2": {
+      "fold_hold_interface": 0.0061871949468847364,
+      "fold_hold_shield_mid": 0.28300218814673356,
+      "fold_hold_top_left": 0.24107234852005088,
+      "fold_hold_box": 0.5162337217397795,
+      "fold_hold_valve": 0.3030196444044614
+    },
+    "M1_feet_boundary": {
+      "fold_hold_interface": 0.15705838876570624,
+      "fold_hold_shield_mid": 0.16717580551945962,
+      "fold_hold_top_left": 0.17353138349211292,
+      "fold_hold_box": 0.5154226339001993,
+      "fold_hold_valve": 0.7788917548954188
+    },
+    "M2_shield_connectivity": {
+      "fold_hold_interface": 0.0,
+      "fold_hold_shield_mid": 0.12751208803249217,
+      "fold_hold_top_left": 0.16925756885076268,
+      "fold_hold_box": 0.22256790588119152,
+      "fold_hold_valve": 0.2596775836206651
+    },
+    "N1_shield_t_half": {
+      "fold_hold_interface": 0.0,
+      "fold_hold_shield_mid": 0.2334566118644353,
+      "fold_hold_top_left": 0.16785874984273103,
+      "fold_hold_box": 0.1909369514793785,
+      "fold_hold_valve": 0.30932613825864996
+    },
+    "N2_missing_white_box": {
+      "fold_hold_interface": 0.0,
+      "fold_hold_shield_mid": 0.09011847335084942,
+      "fold_hold_top_left": 0.2609491562309515,
+      "fold_hold_box": 0.6566493266792808,
+      "fold_hold_valve": 0.3646803738649089
+    },
+    "N3_missing_valve_assembly": {
+      "fold_hold_interface": 0.3453915127783358,
+      "fold_hold_shield_mid": 0.12495207533841435,
+      "fold_hold_top_left": 0.5291303769794825,
+      "fold_hold_box": 0.31705230562811837,
+      "fold_hold_valve": 0.2874158664882741
+    }
+  },
+  "finalists": [
+    "B2"
+  ],
+  "mean_held_loss_percent": {
+    "B0": 7.381306,
+    "B1": 7.505377,
+    "B2": 7.154529,
+    "M1_feet_boundary": 7.540426,
+    "M2_shield_connectivity": 7.315126
+  },
+  "stratified_draw_confirmations": {
+    "B2": {
+      "draw_gaps_percent": [
+        0.67071,
+        0.2197,
+        0.634,
+        0.76452,
+        0.25808,
+        0.62775,
+        0.15713,
+        0.23097
+      ],
+      "max_gap_percent": 0.76452
+    }
+  },
+  "ordering_preserved_under_exact": true,
+  "ordering_reported": true,
+  "ordering_flips": [],
+  "n_full_order_eigensolves": 50,
+  "budget_max": 120
+}

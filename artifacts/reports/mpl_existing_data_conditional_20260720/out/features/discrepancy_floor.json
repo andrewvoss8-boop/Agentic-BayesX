@@ -1,0 +1,79 @@
+{
+  "inherited_global_floor_percent": 0.7171801071,
+  "fresh_global_q95_percent": 0.7117099207302757,
+  "fresh_vs_inherited_note": "fresh recompute is an independent sanity comparison, NOT a bit-match; predecessor consumed its RNG in a different order. The inherited constant is the hard minimum used everywhere.",
+  "tau_fold_percent": {
+    "fold_hold_interface": 0.875767407190904,
+    "fold_hold_shield_mid": 0.7846672866633909,
+    "fold_hold_top_left": 0.807137615921561,
+    "fold_hold_box": 0.7171801071,
+    "fold_hold_valve": 0.7171801071
+  },
+  "per_fold": {
+    "fold_hold_interface": {
+      "held_family": "interface",
+      "train_families": [
+        "shield_mid",
+        "top_left",
+        "box",
+        "valve"
+      ],
+      "fold_q95_percent": 0.875767407190904,
+      "tau_fold_percent": 0.875767407190904,
+      "floor_binding": false
+    },
+    "fold_hold_shield_mid": {
+      "held_family": "shield_mid",
+      "train_families": [
+        "interface",
+        "top_left",
+        "box",
+        "valve"
+      ],
+      "fold_q95_percent": 0.7846672866633909,
+      "tau_fold_percent": 0.7846672866633909,
+      "floor_binding": false
+    },
+    "fold_hold_top_left": {
+      "held_family": "top_left",
+      "train_families": [
+        "interface",
+        "shield_mid",
+        "box",
+        "valve"
+      ],
+      "fold_q95_percent": 0.807137615921561,
+      "tau_fold_percent": 0.807137615921561,
+      "floor_binding": false
+    },
+    "fold_hold_box": {
+      "held_family": "box",
+      "train_families": [
+        "interface",
+        "shield_mid",
+        "top_left",
+        "valve"
+      ],
+      "fold_q95_percent": 0.6544430549974982,
+      "tau_fold_percent": 0.7171801071,
+      "floor_binding": true
+    },
+    "fold_hold_valve": {
+      "held_family": "valve",
+      "train_families": [
+        "interface",
+        "shield_mid",
+        "top_left",
+        "box"
+      ],
+      "fold_q95_percent": 0.6499249381967541,
+      "tau_fold_percent": 0.7171801071,
+      "floor_binding": true
+    }
+  },
+  "required_sensitivity_multipliers": [
+    1,
+    2,
+    4
+  ]
+}

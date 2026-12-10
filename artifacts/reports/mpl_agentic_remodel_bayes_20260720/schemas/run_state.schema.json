@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "run_state.schema.json",
+  "title": "Long-running MPL campaign state",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["run_id", "schema_version", "current_stage", "status", "created_at", "updated_at", "stages"],
+  "properties": {
+    "run_id": {"type": "string", "pattern": "^mpl_agentic_remodel_bayes_[0-9]{8}$"},
+    "schema_version": {"const": "1.0.0"},
+    "current_stage": {
+      "enum": ["INIT", "DATA_AUDIT", "VALIDITY", "FREEZE", "BASELINES", "OPERATORS", "SEARCH", "FINALISTS", "VAULT", "REPORT", "COMPLETE"]
+    },
+    "status": {"enum": ["pending", "running", "complete", "blocked", "failed_integrity"]},
+    "created_at": {"type": "string", "format": "date-time"},
+    "updated_at": {"type": "string", "format": "date-time"},
+    "stages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "status", "command", "input_hashes", "output_hashes", "attempts"],
+        "properties": {
+          "name": {"type": "string"},
+          "status": {"enum": ["pending", "running", "complete", "blocked", "failed_integrity"]},
+          "command": {"type": "string"},
+          "input_hashes": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^[a-f0-9]{64}$"}},
+          "output_hashes": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^[a-f0-9]{64}$"}},
+          "started_at": {"type": ["string", "null"], "format": "date-time"},
+          "completed_at": {"type": ["string", "null"], "format": "date-time"},
+          "attempts": {"type": "integer", "minimum": 0},
+          "blocker": {"type": ["string", "null"]},
+          "fallback": {"type": ["string", "null"]}
+        }
+      }
+    }
+  }
+}
+

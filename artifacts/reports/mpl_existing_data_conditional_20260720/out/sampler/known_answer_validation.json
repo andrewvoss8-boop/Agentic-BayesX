@@ -1,0 +1,104 @@
+{
+  "passed": true,
+  "truth_log_multipliers": [
+    0.15,
+    -0.1,
+    0.08,
+    -0.05,
+    0.12,
+    -0.15
+  ],
+  "posterior_median": [
+    0.139,
+    0.0043,
+    0.0435,
+    -0.0482,
+    -0.0329,
+    -0.0125
+  ],
+  "interval_95": [
+    [
+      0.0989,
+      0.1717
+    ],
+    [
+      -0.3061,
+      0.2404
+    ],
+    [
+      -0.1315,
+      0.1766
+    ],
+    [
+      -0.1771,
+      0.0691
+    ],
+    [
+      -0.3087,
+      0.2019
+    ],
+    [
+      -0.2348,
+      0.1896
+    ]
+  ],
+  "truth_inside_95_raw_params": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "informed_directions": {
+    "n_informed": 2,
+    "direction_sds": [
+      0.0192,
+      0.0282,
+      0.0768,
+      0.1232,
+      0.1334,
+      0.1558
+    ],
+    "z_along_directions": [
+      0.775,
+      0.632,
+      1.989,
+      0.669,
+      0.316,
+      1.029
+    ],
+    "informed_mask": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "under_identified_directions_note": "directions with posterior SD >= 0.5 x prior SD are prior-dominated (see strain_energy.json: K_plate_bend/K_shield_mem near-zero in band); reported as under-identification, not sampler failure (D5)",
+  "prior_median_loss_percent": 3.66241,
+  "posterior_median_loss_percent": 0.47004,
+  "criteria": {
+    "loss_improves": true,
+    "median_loss_within_tau": true,
+    "truth_within_1p96sd_informed_directions": true
+  },
+  "tau_percent": 0.7171801071,
+  "n_levels": 4,
+  "acceptance": [
+    0.7907,
+    0.7733,
+    0.752,
+    0.7627
+  ],
+  "beta_ladder": [
+    0.0,
+    0.089097,
+    0.252083,
+    0.694082,
+    1.0
+  ],
+  "sampler": "TMCMC (gradient-free population); not NUTS/HMC by design (non-differentiable exact feature loss)"
+}

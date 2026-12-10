@@ -1,0 +1,16 @@
+{
+  "status": "GREEN",
+  "figure": "figures/fig_stage0_validity.png",
+  "pixel_dimensions": [
+    2440,
+    1000
+  ],
+  "minimum_font_pt": 8.3,
+  "clipped_text_detected": [],
+  "automated_checks": [
+    "all matplotlib text bounds inside canvas",
+    "pixel dimensions >= 1800x700",
+    "minimum declared font >= 8 pt"
+  ],
+  "manual_visual_review": "GREEN 2026-07-20: full-resolution inspection found readable labels, no clipping/overlap, direct threshold labels, and no color-only encoding"
+}

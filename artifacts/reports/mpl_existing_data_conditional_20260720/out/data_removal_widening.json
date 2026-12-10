@@ -1,0 +1,479 @@
+{
+  "ratios_fold_over_allfamilies_sd": {
+    "B1": {
+      "fold_hold_interface": [
+        0.752,
+        1.0789,
+        1.8051,
+        1.2166,
+        0.7711,
+        1.0934
+      ],
+      "fold_hold_shield_mid": [
+        0.7151,
+        0.9676,
+        0.8884,
+        0.8439,
+        0.8896,
+        1.0365
+      ],
+      "fold_hold_top_left": [
+        1.0896,
+        1.0681,
+        1.072,
+        0.9342,
+        0.8831,
+        1.0985
+      ],
+      "fold_hold_box": [
+        0.6259,
+        1.0407,
+        0.8898,
+        0.8357,
+        0.9391,
+        1.0464
+      ],
+      "fold_hold_valve": [
+        1.1128,
+        1.1746,
+        0.8227,
+        0.92,
+        1.0507,
+        1.0419
+      ]
+    },
+    "B2": {
+      "fold_hold_interface": [
+        1.2306,
+        1.0848,
+        2.1137,
+        1.5664,
+        1.1733,
+        1.1737
+      ],
+      "fold_hold_shield_mid": [
+        0.6929,
+        1.0517,
+        0.8516,
+        0.976,
+        1.1721,
+        0.9565
+      ],
+      "fold_hold_top_left": [
+        1.3501,
+        1.1509,
+        1.1743,
+        1.058,
+        1.1037,
+        1.0036
+      ],
+      "fold_hold_box": [
+        1.5146,
+        1.1535,
+        1.1979,
+        1.1562,
+        1.1194,
+        0.8925
+      ],
+      "fold_hold_valve": [
+        0.5167,
+        1.0168,
+        0.9079,
+        0.862,
+        1.0805,
+        1.1023
+      ]
+    },
+    "M1_feet_boundary": {
+      "fold_hold_interface": [
+        0.7387,
+        0.9539,
+        1.766,
+        1.3086,
+        0.8165,
+        0.9892
+      ],
+      "fold_hold_shield_mid": [
+        0.7295,
+        0.8726,
+        0.9566,
+        0.9479,
+        1.0766,
+        0.833
+      ],
+      "fold_hold_top_left": [
+        1.039,
+        0.9089,
+        0.9644,
+        0.9649,
+        0.9261,
+        0.8972
+      ],
+      "fold_hold_box": [
+        0.5536,
+        0.9358,
+        0.9487,
+        0.986,
+        1.0479,
+        0.8999
+      ],
+      "fold_hold_valve": [
+        1.0031,
+        1.0236,
+        0.7449,
+        0.8034,
+        0.9752,
+        0.8698
+      ]
+    },
+    "M2_shield_connectivity": {
+      "fold_hold_interface": [
+        1.0014,
+        1.169,
+        1.8352,
+        1.3064,
+        0.86,
+        1.1031
+      ],
+      "fold_hold_shield_mid": [
+        0.6976,
+        0.9322,
+        0.9441,
+        0.7797,
+        1.0019,
+        1.0161
+      ],
+      "fold_hold_top_left": [
+        1.3585,
+        0.9879,
+        1.0226,
+        0.8485,
+        0.9151,
+        1.0281
+      ],
+      "fold_hold_box": [
+        0.7406,
+        1.2311,
+        1.0168,
+        0.9653,
+        0.9621,
+        1.0132
+      ],
+      "fold_hold_valve": [
+        1.38,
+        1.1823,
+        0.9871,
+        1.0269,
+        0.9292,
+        1.0321
+      ]
+    },
+    "N1_shield_t_half": {
+      "fold_hold_interface": [
+        3.0436,
+        1.1495,
+        2.7143,
+        2.3005,
+        1.1918,
+        1.2813
+      ],
+      "fold_hold_shield_mid": [
+        1.6757,
+        1.2686,
+        1.3384,
+        1.5543,
+        1.0177,
+        0.8862
+      ],
+      "fold_hold_top_left": [
+        1.0223,
+        1.0109,
+        1.1636,
+        1.144,
+        1.0177,
+        0.9721
+      ],
+      "fold_hold_box": [
+        1.0632,
+        0.9235,
+        0.7825,
+        0.9755,
+        1.0682,
+        0.9312
+      ],
+      "fold_hold_valve": [
+        0.9181,
+        1.0967,
+        1.1903,
+        1.4206,
+        1.0712,
+        0.9324
+      ]
+    },
+    "N2_missing_white_box": {
+      "fold_hold_interface": [
+        0.9323,
+        1.0159,
+        1.729,
+        1.278,
+        0.899,
+        1.1779
+      ],
+      "fold_hold_shield_mid": [
+        0.7216,
+        0.8859,
+        0.8645,
+        0.8608,
+        1.0453,
+        1.034
+      ],
+      "fold_hold_top_left": [
+        1.2449,
+        1.0685,
+        1.0614,
+        1.0136,
+        0.9403,
+        1.1093
+      ],
+      "fold_hold_box": [
+        0.693,
+        1.0822,
+        1.0212,
+        1.0961,
+        1.1023,
+        1.0734
+      ],
+      "fold_hold_valve": [
+        1.3202,
+        1.1656,
+        0.8371,
+        1.0526,
+        1.1162,
+        1.2151
+      ]
+    },
+    "N3_missing_valve_assembly": {
+      "fold_hold_interface": [
+        0.939,
+        1.2289,
+        2.4386,
+        1.7351,
+        0.9658,
+        1.0074
+      ],
+      "fold_hold_shield_mid": [
+        1.3817,
+        1.0219,
+        1.6339,
+        2.1729,
+        0.9392,
+        1.053
+      ],
+      "fold_hold_top_left": [
+        1.0322,
+        1.2452,
+        2.6357,
+        3.5896,
+        1.0701,
+        1.0296
+      ],
+      "fold_hold_box": [
+        0.6347,
+        1.0952,
+        1.1662,
+        1.4202,
+        1.0822,
+        1.0452
+      ],
+      "fold_hold_valve": [
+        1.029,
+        1.0118,
+        0.9948,
+        1.0241,
+        1.0475,
+        1.0248
+      ]
+    }
+  },
+  "worst_narrowing_ratio": 0.5167,
+  "worst_case": "B2/fold_hold_valve/param0",
+  "per_seed_reproducibility_worst": {
+    "B1/fold_hold_interface": [
+      0.8712,
+      0.8671,
+      0.6036
+    ],
+    "B1/fold_hold_shield_mid": [
+      0.6986,
+      0.8502,
+      0.5413
+    ],
+    "B1/fold_hold_top_left": [
+      1.0972,
+      0.8317,
+      0.6986
+    ],
+    "B1/fold_hold_box": [
+      0.7056,
+      0.617,
+      0.7141
+    ],
+    "B1/fold_hold_valve": [
+      0.929,
+      0.8848,
+      0.5774
+    ],
+    "B2/fold_hold_interface": [
+      1.1466,
+      1.5198,
+      1.0231
+    ],
+    "B2/fold_hold_shield_mid": [
+      0.8041,
+      0.829,
+      0.5281
+    ],
+    "B2/fold_hold_top_left": [
+      0.9104,
+      0.9565,
+      0.8655
+    ],
+    "B2/fold_hold_box": [
+      0.8314,
+      0.9029,
+      0.7884
+    ],
+    "B2/fold_hold_valve": [
+      0.7041,
+      0.5517,
+      0.3162
+    ],
+    "M1_feet_boundary/fold_hold_interface": [
+      0.8515,
+      0.8569,
+      0.6075
+    ],
+    "M1_feet_boundary/fold_hold_shield_mid": [
+      0.6952,
+      0.7055,
+      0.6483
+    ],
+    "M1_feet_boundary/fold_hold_top_left": [
+      0.9329,
+      0.8684,
+      0.6049
+    ],
+    "M1_feet_boundary/fold_hold_box": [
+      0.5577,
+      0.5768,
+      0.5527
+    ],
+    "M1_feet_boundary/fold_hold_valve": [
+      0.8402,
+      0.7926,
+      0.593
+    ],
+    "M2_shield_connectivity/fold_hold_interface": [
+      1.1997,
+      0.9182,
+      0.6579
+    ],
+    "M2_shield_connectivity/fold_hold_shield_mid": [
+      0.6466,
+      0.8041,
+      0.5309
+    ],
+    "M2_shield_connectivity/fold_hold_top_left": [
+      0.8594,
+      0.865,
+      0.8091
+    ],
+    "M2_shield_connectivity/fold_hold_box": [
+      0.8551,
+      0.5235,
+      0.8124
+    ],
+    "M2_shield_connectivity/fold_hold_valve": [
+      0.9654,
+      0.8147,
+      0.8647
+    ],
+    "N1_shield_t_half/fold_hold_interface": [
+      1.1168,
+      1.0156,
+      1.5268
+    ],
+    "N1_shield_t_half/fold_hold_shield_mid": [
+      0.8696,
+      0.8034,
+      0.7787
+    ],
+    "N1_shield_t_half/fold_hold_top_left": [
+      0.9549,
+      0.8965,
+      0.7798
+    ],
+    "N1_shield_t_half/fold_hold_box": [
+      0.7023,
+      0.8419,
+      0.7704
+    ],
+    "N1_shield_t_half/fold_hold_valve": [
+      0.6934,
+      0.7974,
+      0.6154
+    ],
+    "N2_missing_white_box/fold_hold_interface": [
+      0.9948,
+      0.88,
+      0.6878
+    ],
+    "N2_missing_white_box/fold_hold_shield_mid": [
+      0.624,
+      0.8169,
+      0.5655
+    ],
+    "N2_missing_white_box/fold_hold_top_left": [
+      0.9187,
+      0.974,
+      0.7723
+    ],
+    "N2_missing_white_box/fold_hold_box": [
+      0.7063,
+      0.6536,
+      0.78
+    ],
+    "N2_missing_white_box/fold_hold_valve": [
+      0.8007,
+      0.8974,
+      0.7585
+    ],
+    "N3_missing_valve_assembly/fold_hold_interface": [
+      1.3959,
+      0.8221,
+      1.1539
+    ],
+    "N3_missing_valve_assembly/fold_hold_shield_mid": [
+      0.7713,
+      0.8301,
+      0.9118
+    ],
+    "N3_missing_valve_assembly/fold_hold_top_left": [
+      0.9712,
+      0.9178,
+      1.0558
+    ],
+    "N3_missing_valve_assembly/fold_hold_box": [
+      1.0627,
+      0.4833,
+      0.8571
+    ],
+    "N3_missing_valve_assembly/fold_hold_valve": [
+      0.9912,
+      0.7793,
+      0.8758
+    ]
+  },
+  "narrowing_explained_and_reproduced": true,
+  "explanation": "Removing a response family removes that family's contribution to the equal-family loss; the remaining-family loss surface can be locally steeper for parameter directions dominated by the remaining families (fewer competing terms to compromise between), which mildly sharpens the tempered posterior in those directions. Reproduced in 3/3 independent seeds at the worst case (B2/fold_hold_valve/param0); a mechanism check appears in findings.md. This is a property of the loss geometry, not information gain from deleted data."
+}

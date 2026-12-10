@@ -1,0 +1,62 @@
+[
+  {
+    "candidate_id": "b0_nominal",
+    "stage": "validity_only",
+    "candidate_spec": "out/candidates/b0_nominal.json",
+    "checkpoint": "checkpoints/stage0_b0_nominal.npz",
+    "checkpoint_sha256": "8ac0308f27c67c3498031d71d9d6f68c6a0c62e318bbcdedc1bc71f967fea650",
+    "mode_count_through_110_hz": 56,
+    "dev_score": null,
+    "posterior": null
+  },
+  {
+    "candidate_id": "b2_d43_demo",
+    "stage": "validity_only",
+    "candidate_spec": "out/candidates/b2_d43_demo.json",
+    "checkpoint": "checkpoints/stage0_b2_d43_demo.npz",
+    "checkpoint_sha256": "0b6ec0c2e2a371d27eef384597b2a18a6a862dc0068d6dbcc2e7c7372b16fcaa",
+    "mode_count_through_110_hz": 56,
+    "dev_score": null,
+    "posterior": null
+  },
+  {
+    "candidate_id": "p_geometry_shield_t_half",
+    "stage": "validity_only",
+    "candidate_spec": "out/candidates/p_geometry_shield_t_half.json",
+    "checkpoint": "checkpoints/stage0_p_geometry_shield_t_half.npz",
+    "checkpoint_sha256": "7a97b9380bee7cb30194868ba192ce1614e2525c4645e819c0d65d9a7fe442c4",
+    "mode_count_through_110_hz": 113,
+    "dev_score": null,
+    "posterior": null
+  },
+  {
+    "candidate_id": "p_boundary_feet_springs",
+    "stage": "validity_only",
+    "candidate_spec": "out/candidates/p_boundary_feet_springs.json",
+    "checkpoint": "checkpoints/stage0_p_boundary_feet_springs.npz",
+    "checkpoint_sha256": "7ca5dc2b346d804c8c6d03b7d8851b7a14d43e57633ef9059583cb7ca8d6921b",
+    "mode_count_through_110_hz": 56,
+    "dev_score": null,
+    "posterior": null
+  },
+  {
+    "candidate_id": "p_missing_white_box",
+    "stage": "validity_only",
+    "candidate_spec": "out/candidates/p_missing_white_box.json",
+    "checkpoint": "checkpoints/stage0_p_missing_white_box.npz",
+    "checkpoint_sha256": "00539a0b5b8021f9e7b7746e9dffd15a0bb0743d97ab6db1cc12e63067464029",
+    "mode_count_through_110_hz": 53,
+    "dev_score": null,
+    "posterior": null
+  },
+  {
+    "candidate_id": "p_missing_valve_assembly",
+    "stage": "validity_only",
+    "candidate_spec": "out/candidates/p_missing_valve_assembly.json",
+    "checkpoint": "checkpoints/stage0_p_missing_valve_assembly.npz",
+    "checkpoint_sha256": "12200a5acff481262573026f651dbea7a41199df52cdb379a9827caad45c78dd",
+    "mode_count_through_110_hz": 55,
+    "dev_score": null,
+    "posterior": null
+  }
+]

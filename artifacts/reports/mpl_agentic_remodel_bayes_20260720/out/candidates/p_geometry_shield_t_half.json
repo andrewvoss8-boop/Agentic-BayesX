@@ -1,0 +1,48 @@
+{
+  "candidate_id": "p_geometry_shield_t_half",
+  "track": "baseline",
+  "round": 0,
+  "candidate_kind": "genuine_model_form",
+  "operator_family": "geometry",
+  "hypothesis": "A deliberately thinner shield changes the low-band panel modal density enough to test observable power.",
+  "diagnostic_basis": "Validity stress perturbation only; not physically admissible for later search because 1.7 mm was confirmed.",
+  "operations": [
+    {
+      "operator": "change_shell_thickness",
+      "targets": [
+        "upper_shield",
+        "lower_shield"
+      ],
+      "values": {
+        "thickness_scale": 0.5,
+        "membrane_scale": 0.5,
+        "bending_scale": 0.125,
+        "mass_scale": 0.5
+      },
+      "units": {
+        "scales": "dimensionless"
+      },
+      "physical_bounds": {
+        "later_search": "excluded; confirmed thickness is 1.7 mm"
+      },
+      "source": "deliberate Stage-0 power-test perturbation"
+    }
+  ],
+  "continuous_parameters": [],
+  "expected_signature": "A distinct set of location-specific transfer features or acoustic spectral shapes in the 5-90 Hz admission band.",
+  "validation_artifacts": [
+    "checkpoints/stage0_p_geometry_shield_t_half.npz",
+    "out/validity_gate.json"
+  ],
+  "source_hashes": {
+    "model_meta": "f4418bc675fa0ee84632f497105cf85e3e9720b570c33a710d2137ea99c9f999",
+    "precheck_config": "d74a1db0fb0c38c98051de6fc57b15e205d189e7e67c9b4f86493c28ca07d12d",
+    "checkpoint": "7a97b9380bee7cb30194868ba192ce1614e2525c4645e819c0d65d9a7fe442c4"
+  },
+  "budget": {
+    "dev_queries": 0,
+    "full_eigensolves": 1,
+    "optimizer_starts": 0,
+    "posterior_runs": 0
+  }
+}

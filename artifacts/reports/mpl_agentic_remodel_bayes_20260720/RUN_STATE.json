@@ -1,0 +1,148 @@
+{
+  "run_id": "mpl_agentic_remodel_bayes_20260720",
+  "schema_version": "1.0.0",
+  "current_stage": "COMPLETE",
+  "status": "complete",
+  "created_at": "2026-07-20T19:21:47.261217+00:00",
+  "updated_at": "2026-07-20T20:58:29.352112+00:00",
+  "stages": [
+    {
+      "name": "INIT",
+      "status": "complete",
+      "command": "bootstrap.py",
+      "input_hashes": {},
+      "output_hashes": {},
+      "started_at": "2026-07-20T19:21:47.261217+00:00",
+      "completed_at": "2026-07-20T20:58:29.352112+00:00",
+      "attempts": 1,
+      "blocker": null,
+      "fallback": null
+    },
+    {
+      "name": "DATA_AUDIT",
+      "status": "complete",
+      "command": "python3 code/stage0.py",
+      "input_hashes": {},
+      "output_hashes": {
+        "condition_registry.json": "a7b9d5414a4d764e7a3525a9f01d4c555d0e20153218c27c27075fd9959b2e57",
+        "out/data_audit.json": "683b8b05efb4c8d9abf05c068da1d9666061700182c44fffc8233b8136f2046d"
+      },
+      "started_at": "2026-07-20T19:21:47.261217+00:00",
+      "completed_at": "2026-07-20T20:58:29.352112+00:00",
+      "attempts": 1,
+      "blocker": null,
+      "fallback": null
+    },
+    {
+      "name": "VALIDITY",
+      "status": "complete",
+      "command": "python3 code/stage0.py && python3 precheck.py",
+      "input_hashes": {},
+      "output_hashes": {
+        "out/validity_gate.json": "93ca744e13b55827fc70611d9cf290fa21842dac9a68ce0450b58276a8a8f1b8",
+        "precheck_report.json": "606282232d7a819be55d09d4bde6ae35806fb03ff2b2e5f389cc23ffb8730f78"
+      },
+      "started_at": "2026-07-20T19:21:47.261217+00:00",
+      "completed_at": "2026-07-20T20:58:29.352112+00:00",
+      "attempts": 1,
+      "blocker": null,
+      "fallback": null
+    },
+    {
+      "name": "FREEZE",
+      "status": "pending",
+      "command": "NOT RUN: pre-registered Stage-0 YELLOW stop",
+      "input_hashes": {},
+      "output_hashes": {},
+      "started_at": null,
+      "completed_at": null,
+      "attempts": 0,
+      "blocker": "No observable class cleared the discriminating-validity gate",
+      "fallback": "Acquire the minimum synchronized force/multi-response test in findings.md, then re-dispatch in a new workspace"
+    },
+    {
+      "name": "BASELINES",
+      "status": "pending",
+      "command": "NOT RUN: pre-registered Stage-0 YELLOW stop",
+      "input_hashes": {},
+      "output_hashes": {},
+      "started_at": null,
+      "completed_at": null,
+      "attempts": 0,
+      "blocker": "No observable class cleared the discriminating-validity gate",
+      "fallback": "Acquire the minimum synchronized force/multi-response test in findings.md, then re-dispatch in a new workspace"
+    },
+    {
+      "name": "OPERATORS",
+      "status": "pending",
+      "command": "NOT RUN: pre-registered Stage-0 YELLOW stop",
+      "input_hashes": {},
+      "output_hashes": {},
+      "started_at": null,
+      "completed_at": null,
+      "attempts": 0,
+      "blocker": "No observable class cleared the discriminating-validity gate",
+      "fallback": "Acquire the minimum synchronized force/multi-response test in findings.md, then re-dispatch in a new workspace"
+    },
+    {
+      "name": "SEARCH",
+      "status": "pending",
+      "command": "NOT RUN: pre-registered Stage-0 YELLOW stop",
+      "input_hashes": {},
+      "output_hashes": {},
+      "started_at": null,
+      "completed_at": null,
+      "attempts": 0,
+      "blocker": "No observable class cleared the discriminating-validity gate",
+      "fallback": "Acquire the minimum synchronized force/multi-response test in findings.md, then re-dispatch in a new workspace"
+    },
+    {
+      "name": "FINALISTS",
+      "status": "pending",
+      "command": "NOT RUN: pre-registered Stage-0 YELLOW stop",
+      "input_hashes": {},
+      "output_hashes": {},
+      "started_at": null,
+      "completed_at": null,
+      "attempts": 0,
+      "blocker": "No observable class cleared the discriminating-validity gate",
+      "fallback": "Acquire the minimum synchronized force/multi-response test in findings.md, then re-dispatch in a new workspace"
+    },
+    {
+      "name": "VAULT",
+      "status": "pending",
+      "command": "NOT RUN: pre-registered Stage-0 YELLOW stop",
+      "input_hashes": {},
+      "output_hashes": {},
+      "started_at": null,
+      "completed_at": null,
+      "attempts": 0,
+      "blocker": "No observable class cleared the discriminating-validity gate",
+      "fallback": "Acquire the minimum synchronized force/multi-response test in findings.md, then re-dispatch in a new workspace"
+    },
+    {
+      "name": "REPORT",
+      "status": "complete",
+      "command": "python3 code/make_figure.py && python3 code/package_stage0.py",
+      "input_hashes": {},
+      "output_hashes": {},
+      "started_at": "2026-07-20T19:21:47.261217+00:00",
+      "completed_at": "2026-07-20T20:58:29.352112+00:00",
+      "attempts": 1,
+      "blocker": null,
+      "fallback": null
+    },
+    {
+      "name": "COMPLETE",
+      "status": "complete",
+      "command": "bash run_all.sh",
+      "input_hashes": {},
+      "output_hashes": {},
+      "started_at": "2026-07-20T19:21:47.261217+00:00",
+      "completed_at": "2026-07-20T20:58:29.352112+00:00",
+      "attempts": 1,
+      "blocker": null,
+      "fallback": null
+    }
+  ]
+}

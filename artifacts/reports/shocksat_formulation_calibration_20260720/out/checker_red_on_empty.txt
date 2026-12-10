@@ -1,0 +1,13 @@
+[GREEN] G01_prereg_and_selfsha: missing=[], self-sha MATCH
+[RED] G02_f0_ordering: FileNotFoundError: [Errno 2] No such file or directory: '/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/f0_verdict.json'
+[RED] G03_exact_basis_only: AssertionError: no score partials
+[RED] G04_fold_provenance: AssertionError: no calibrated-arm partials
+[RED] G05_finiteness: FileNotFoundError: [Errno 2] No such file or directory: '/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/verdicts.json'
+[RED] G06_sampler_honesty: FileNotFoundError: [Errno 2] No such file or directory: '/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/nuts_diagnostics.json'
+[RED] G07_controls_identity_vgates: FileNotFoundError: [Errno 2] No such file or directory: '/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/results_table.json'
+[RED] G08_eig_and_runtime: FileNotFoundError: [Errno 2] No such file or directory: '/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/eigensolve_log.jsonl'
+[RED] G09_no_vault: FileNotFoundError: [Errno 2] No such file or directory: '/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/logs/vault_opens.jsonl'
+[RED] G10_figures: FileNotFoundError: [Errno 2] No such file or directory: '/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/tufte_lint.json'
+[RED] G11_verdict_consistency: FileNotFoundError: [Errno 2] No such file or directory: '/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/verdicts.json'
+[RED] G12_reused_code: FileNotFoundError: [Errno 2] No such file or directory: '/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/REUSED_code.sha256'
+OVERALL RED (1G/0Y/11R)

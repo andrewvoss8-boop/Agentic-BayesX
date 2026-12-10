@@ -1,0 +1,46 @@
+{
+  "candidate_id": "p_missing_white_box",
+  "track": "baseline",
+  "round": 0,
+  "candidate_kind": "genuine_model_form",
+  "operator_family": "missing_hardware",
+  "hypothesis": "Removing the upper white-box mass and attachment tests whether the observable detects a known mounted item.",
+  "diagnostic_basis": "Deliberate omission for Stage-0 power only; photographs support the hardware, so this is not a later proposal.",
+  "operations": [
+    {
+      "operator": "remove_hardware_class",
+      "targets": [
+        "white_box_upper",
+        "white_box_mount"
+      ],
+      "values": {
+        "mass_scale": 0.0,
+        "attachment_scale": 0.0
+      },
+      "units": {
+        "scales": "dimensionless"
+      },
+      "physical_bounds": {
+        "later_search": "excluded; hardware observed"
+      },
+      "source": "deliberate Stage-0 power-test perturbation"
+    }
+  ],
+  "continuous_parameters": [],
+  "expected_signature": "A distinct set of location-specific transfer features or acoustic spectral shapes in the 5-90 Hz admission band.",
+  "validation_artifacts": [
+    "checkpoints/stage0_p_missing_white_box.npz",
+    "out/validity_gate.json"
+  ],
+  "source_hashes": {
+    "model_meta": "f4418bc675fa0ee84632f497105cf85e3e9720b570c33a710d2137ea99c9f999",
+    "precheck_config": "d74a1db0fb0c38c98051de6fc57b15e205d189e7e67c9b4f86493c28ca07d12d",
+    "checkpoint": "00539a0b5b8021f9e7b7746e9dffd15a0bb0743d97ab6db1cc12e63067464029"
+  },
+  "budget": {
+    "dev_queries": 0,
+    "full_eigensolves": 1,
+    "optimizer_starts": 0,
+    "posterior_runs": 0
+  }
+}

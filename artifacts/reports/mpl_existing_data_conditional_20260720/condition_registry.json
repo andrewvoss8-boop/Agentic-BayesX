@@ -1,0 +1,639 @@
+[
+  {
+    "condition_id": "uncoupled_interface_acoustic",
+    "raw_files": [
+      "acoustic unloaded top.csv"
+    ],
+    "configuration": {
+      "boundary_condition": "feet SPC-fixed",
+      "hardware_state": "stand only"
+    },
+    "response": {
+      "sensor": "MMF KS78C accelerometer, 100 mV/g nominal",
+      "location": "top-center interface",
+      "axis": "out-of-plane of shield (global X in FEM)",
+      "units": "m/s^2"
+    },
+    "excitation": {
+      "type": "stationary pink-noise speaker",
+      "location": "fixed speaker facing shield",
+      "input_measured": false,
+      "input_units": null
+    },
+    "acquisition": {
+      "sample_rate_hz": 10000.0,
+      "duration_s": 79.0271,
+      "simultaneous_group": null,
+      "replicate_group": null
+    },
+    "input_relation": {
+      "shared_realization": false,
+      "shared_clock": false,
+      "repeatability_quantified": false
+    },
+    "data_quality": {
+      "clipped": false,
+      "usable_band_hz": [
+        5.0,
+        90.0
+      ],
+      "frequency_resolution_hz": 0.125,
+      "quality_artifact": "MPL test stand/FEM/test_data_scan_20260611/run_mapping.md; second_pass.md"
+    },
+    "admissible_observable_class": "repeated_source_pseudo_transmissibility",
+    "split_eligibility": {
+      "train": true,
+      "dev": true,
+      "vault": false,
+      "reason": "Nested leave-one-physical-regime-out eligible; no true untouched vault because all records were analyzed in the frozen predecessor."
+    }
+  },
+  {
+    "condition_id": "coupled_ruler_pull",
+    "raw_files": [
+      "center beam pull.csv"
+    ],
+    "configuration": {
+      "boundary_condition": "feet SPC-fixed; ruler clamped to shield",
+      "hardware_state": "stand plus clamp/ruler/accelerometer mass"
+    },
+    "response": {
+      "sensor": "MMF KS78C accelerometer, 100 mV/g nominal",
+      "location": "ruler tip",
+      "axis": "out-of-plane of shield (global X in FEM)",
+      "units": "m/s^2"
+    },
+    "excitation": {
+      "type": "manual pull and release",
+      "location": "ruler tip",
+      "input_measured": false,
+      "input_units": null
+    },
+    "acquisition": {
+      "sample_rate_hz": 10000.0,
+      "duration_s": 37.042,
+      "simultaneous_group": null,
+      "replicate_group": null
+    },
+    "input_relation": {
+      "shared_realization": false,
+      "shared_clock": false,
+      "repeatability_quantified": false
+    },
+    "data_quality": {
+      "clipped": false,
+      "usable_band_hz": [
+        2.0,
+        90.0
+      ],
+      "frequency_resolution_hz": 0.25,
+      "quality_artifact": "MPL test stand/FEM/test_data_scan_20260611/run_mapping.md; second_pass.md"
+    },
+    "admissible_observable_class": "response_only_features",
+    "split_eligibility": {
+      "train": false,
+      "dev": false,
+      "vault": false,
+      "reason": "Registered but excluded from primary validity: current B0 has no clamp/ruler forward model."
+    }
+  },
+  {
+    "condition_id": "coupled_ruler_taps",
+    "raw_files": [
+      "center beam tappers.csv"
+    ],
+    "configuration": {
+      "boundary_condition": "feet SPC-fixed; ruler clamped to shield",
+      "hardware_state": "stand plus clamp/ruler/accelerometer mass"
+    },
+    "response": {
+      "sensor": "MMF KS78C accelerometer, 100 mV/g nominal",
+      "location": "ruler tip",
+      "axis": "out-of-plane of shield (global X in FEM)",
+      "units": "m/s^2"
+    },
+    "excitation": {
+      "type": "hand wrench taps",
+      "location": "four registered stand locations",
+      "input_measured": false,
+      "input_units": null
+    },
+    "acquisition": {
+      "sample_rate_hz": 10000.0,
+      "duration_s": 107.9028,
+      "simultaneous_group": null,
+      "replicate_group": null
+    },
+    "input_relation": {
+      "shared_realization": false,
+      "shared_clock": false,
+      "repeatability_quantified": false
+    },
+    "data_quality": {
+      "clipped": false,
+      "usable_band_hz": [
+        5.0,
+        90.0
+      ],
+      "frequency_resolution_hz": 0.4,
+      "quality_artifact": "MPL test stand/FEM/test_data_scan_20260611/run_mapping.md; second_pass.md"
+    },
+    "admissible_observable_class": "response_only_features",
+    "split_eligibility": {
+      "train": false,
+      "dev": false,
+      "vault": false,
+      "reason": "Registered but excluded from primary validity: current B0 has no clamp/ruler forward model."
+    }
+  },
+  {
+    "condition_id": "uncoupled_shield_acoustic",
+    "raw_files": [
+      "shield acoustic.csv"
+    ],
+    "configuration": {
+      "boundary_condition": "feet SPC-fixed",
+      "hardware_state": "stand only"
+    },
+    "response": {
+      "sensor": "MMF KS78C accelerometer, 100 mV/g nominal",
+      "location": "shield middle",
+      "axis": "out-of-plane of shield (global X in FEM)",
+      "units": "m/s^2"
+    },
+    "excitation": {
+      "type": "stationary pink-noise speaker",
+      "location": "fixed speaker facing shield",
+      "input_measured": false,
+      "input_units": null
+    },
+    "acquisition": {
+      "sample_rate_hz": 10000.0,
+      "duration_s": 75.3396,
+      "simultaneous_group": null,
+      "replicate_group": null
+    },
+    "input_relation": {
+      "shared_realization": false,
+      "shared_clock": false,
+      "repeatability_quantified": false
+    },
+    "data_quality": {
+      "clipped": false,
+      "usable_band_hz": [
+        5.0,
+        90.0
+      ],
+      "frequency_resolution_hz": 0.125,
+      "quality_artifact": "MPL test stand/FEM/test_data_scan_20260611/run_mapping.md; second_pass.md"
+    },
+    "admissible_observable_class": "repeated_source_pseudo_transmissibility",
+    "split_eligibility": {
+      "train": true,
+      "dev": true,
+      "vault": false,
+      "reason": "Nested leave-one-physical-regime-out eligible; no true untouched vault because all records were analyzed in the frozen predecessor."
+    }
+  },
+  {
+    "condition_id": "uncoupled_shield_taps",
+    "raw_files": [
+      "shield tap.csv"
+    ],
+    "configuration": {
+      "boundary_condition": "feet SPC-fixed",
+      "hardware_state": "stand only"
+    },
+    "response": {
+      "sensor": "MMF KS78C accelerometer, 100 mV/g nominal",
+      "location": "shield middle",
+      "axis": "out-of-plane of shield (global X in FEM)",
+      "units": "m/s^2"
+    },
+    "excitation": {
+      "type": "hand wrench taps",
+      "location": "five registered stand locations",
+      "input_measured": false,
+      "input_units": null
+    },
+    "acquisition": {
+      "sample_rate_hz": 10000.0,
+      "duration_s": 87.2948,
+      "simultaneous_group": null,
+      "replicate_group": null
+    },
+    "input_relation": {
+      "shared_realization": false,
+      "shared_clock": false,
+      "repeatability_quantified": false
+    },
+    "data_quality": {
+      "clipped": false,
+      "usable_band_hz": [
+        5.0,
+        90.0
+      ],
+      "frequency_resolution_hz": 0.4,
+      "quality_artifact": "MPL test stand/FEM/test_data_scan_20260611/run_mapping.md; second_pass.md"
+    },
+    "admissible_observable_class": "response_only_features",
+    "split_eligibility": {
+      "train": true,
+      "dev": true,
+      "vault": false,
+      "reason": "Nested leave-one-physical-regime-out eligible; no true untouched vault because all records were analyzed in the frozen predecessor."
+    }
+  },
+  {
+    "condition_id": "solo_ruler_pull_2",
+    "raw_files": [
+      "solo beam 12 inch span (repeatability).csv"
+    ],
+    "configuration": {
+      "boundary_condition": "12-inch cantilever re-clamped to Tormach 770",
+      "hardware_state": "ruler plus accelerometer/magnet"
+    },
+    "response": {
+      "sensor": "MMF KS78C accelerometer, 100 mV/g nominal",
+      "location": "ruler tip",
+      "axis": "out-of-plane of shield (global X in FEM)",
+      "units": "m/s^2"
+    },
+    "excitation": {
+      "type": "manual pull and release",
+      "location": "ruler tip",
+      "input_measured": false,
+      "input_units": null
+    },
+    "acquisition": {
+      "sample_rate_hz": 10000.0,
+      "duration_s": 73.7652,
+      "simultaneous_group": null,
+      "replicate_group": "solo_ruler_reclamp"
+    },
+    "input_relation": {
+      "shared_realization": false,
+      "shared_clock": false,
+      "repeatability_quantified": true
+    },
+    "data_quality": {
+      "clipped": false,
+      "usable_band_hz": [
+        2.0,
+        90.0
+      ],
+      "frequency_resolution_hz": 0.25,
+      "quality_artifact": "MPL test stand/FEM/test_data_scan_20260611/run_mapping.md; second_pass.md"
+    },
+    "admissible_observable_class": "response_only_features",
+    "split_eligibility": {
+      "train": false,
+      "dev": false,
+      "vault": false,
+      "reason": "Registered but excluded from primary validity: current B0 has no clamp/ruler forward model."
+    }
+  },
+  {
+    "condition_id": "solo_ruler_pull_1",
+    "raw_files": [
+      "solo beam 12 inch span.csv"
+    ],
+    "configuration": {
+      "boundary_condition": "12-inch cantilever clamped to Tormach 770",
+      "hardware_state": "ruler plus accelerometer/magnet"
+    },
+    "response": {
+      "sensor": "MMF KS78C accelerometer, 100 mV/g nominal",
+      "location": "ruler tip",
+      "axis": "out-of-plane of shield (global X in FEM)",
+      "units": "m/s^2"
+    },
+    "excitation": {
+      "type": "manual pull and release",
+      "location": "ruler tip",
+      "input_measured": false,
+      "input_units": null
+    },
+    "acquisition": {
+      "sample_rate_hz": 10000.0,
+      "duration_s": 39.3332,
+      "simultaneous_group": null,
+      "replicate_group": "solo_ruler_reclamp"
+    },
+    "input_relation": {
+      "shared_realization": false,
+      "shared_clock": false,
+      "repeatability_quantified": true
+    },
+    "data_quality": {
+      "clipped": false,
+      "usable_band_hz": [
+        2.0,
+        90.0
+      ],
+      "frequency_resolution_hz": 0.25,
+      "quality_artifact": "MPL test stand/FEM/test_data_scan_20260611/run_mapping.md; second_pass.md"
+    },
+    "admissible_observable_class": "response_only_features",
+    "split_eligibility": {
+      "train": false,
+      "dev": false,
+      "vault": false,
+      "reason": "Registered but excluded from primary validity: current B0 has no clamp/ruler forward model."
+    }
+  },
+  {
+    "condition_id": "uncoupled_box_left_mixed",
+    "raw_files": [
+      "top left avi foot tap and acoustic.csv"
+    ],
+    "configuration": {
+      "boundary_condition": "feet SPC-fixed",
+      "hardware_state": "stand plus mounted hardware"
+    },
+    "response": {
+      "sensor": "MMF KS78C accelerometer, 100 mV/g nominal",
+      "location": "electronics-box left foot",
+      "axis": "out-of-plane of shield (global X in FEM)",
+      "units": "m/s^2"
+    },
+    "excitation": {
+      "type": "three engine-beam wrench taps then stationary pink-noise speaker",
+      "location": "engine beam / fixed speaker",
+      "input_measured": false,
+      "input_units": null
+    },
+    "acquisition": {
+      "sample_rate_hz": 10000.0,
+      "duration_s": 73.1252,
+      "simultaneous_group": null,
+      "replicate_group": null
+    },
+    "input_relation": {
+      "shared_realization": false,
+      "shared_clock": false,
+      "repeatability_quantified": false
+    },
+    "data_quality": {
+      "clipped": false,
+      "usable_band_hz": [
+        5.0,
+        90.0
+      ],
+      "frequency_resolution_hz": 0.125,
+      "quality_artifact": "MPL test stand/FEM/test_data_scan_20260611/run_mapping.md; second_pass.md"
+    },
+    "admissible_observable_class": "repeated_source_pseudo_transmissibility",
+    "split_eligibility": {
+      "train": true,
+      "dev": true,
+      "vault": false,
+      "reason": "Nested leave-one-physical-regime-out eligible; no true untouched vault because all records were analyzed in the frozen predecessor."
+    }
+  },
+  {
+    "condition_id": "uncoupled_top_left_acoustic",
+    "raw_files": [
+      "top left beam acoustic.csv"
+    ],
+    "configuration": {
+      "boundary_condition": "feet SPC-fixed",
+      "hardware_state": "stand only"
+    },
+    "response": {
+      "sensor": "MMF KS78C accelerometer, 100 mV/g nominal",
+      "location": "top-left steel beam",
+      "axis": "out-of-plane of shield (global X in FEM)",
+      "units": "m/s^2"
+    },
+    "excitation": {
+      "type": "stationary pink-noise speaker",
+      "location": "fixed speaker facing shield",
+      "input_measured": false,
+      "input_units": null
+    },
+    "acquisition": {
+      "sample_rate_hz": 10000.0,
+      "duration_s": 47.154,
+      "simultaneous_group": null,
+      "replicate_group": null
+    },
+    "input_relation": {
+      "shared_realization": false,
+      "shared_clock": false,
+      "repeatability_quantified": false
+    },
+    "data_quality": {
+      "clipped": false,
+      "usable_band_hz": [
+        5.0,
+        90.0
+      ],
+      "frequency_resolution_hz": 0.125,
+      "quality_artifact": "MPL test stand/FEM/test_data_scan_20260611/run_mapping.md; second_pass.md"
+    },
+    "admissible_observable_class": "repeated_source_pseudo_transmissibility",
+    "split_eligibility": {
+      "train": true,
+      "dev": true,
+      "vault": false,
+      "reason": "Nested leave-one-physical-regime-out eligible; no true untouched vault because all records were analyzed in the frozen predecessor."
+    }
+  },
+  {
+    "condition_id": "uncoupled_top_left_taps",
+    "raw_files": [
+      "top left beam tap.csv"
+    ],
+    "configuration": {
+      "boundary_condition": "feet SPC-fixed",
+      "hardware_state": "stand only"
+    },
+    "response": {
+      "sensor": "MMF KS78C accelerometer, 100 mV/g nominal",
+      "location": "top-left steel beam",
+      "axis": "out-of-plane of shield (global X in FEM)",
+      "units": "m/s^2"
+    },
+    "excitation": {
+      "type": "hand wrench taps",
+      "location": "four registered stand locations",
+      "input_measured": false,
+      "input_units": null
+    },
+    "acquisition": {
+      "sample_rate_hz": 10000.0,
+      "duration_s": 95.8452,
+      "simultaneous_group": null,
+      "replicate_group": null
+    },
+    "input_relation": {
+      "shared_realization": false,
+      "shared_clock": false,
+      "repeatability_quantified": false
+    },
+    "data_quality": {
+      "clipped": false,
+      "usable_band_hz": [
+        5.0,
+        90.0
+      ],
+      "frequency_resolution_hz": 0.4,
+      "quality_artifact": "MPL test stand/FEM/test_data_scan_20260611/run_mapping.md; second_pass.md"
+    },
+    "admissible_observable_class": "response_only_features",
+    "split_eligibility": {
+      "train": true,
+      "dev": true,
+      "vault": false,
+      "reason": "Nested leave-one-physical-regime-out eligible; no true untouched vault because all records were analyzed in the frozen predecessor."
+    }
+  },
+  {
+    "condition_id": "uncoupled_box_right_mixed",
+    "raw_files": [
+      "top right avi foot tap and acoustic.csv"
+    ],
+    "configuration": {
+      "boundary_condition": "feet SPC-fixed",
+      "hardware_state": "stand plus mounted hardware"
+    },
+    "response": {
+      "sensor": "MMF KS78C accelerometer, 100 mV/g nominal",
+      "location": "electronics-box right foot",
+      "axis": "out-of-plane of shield (global X in FEM)",
+      "units": "m/s^2"
+    },
+    "excitation": {
+      "type": "three engine-beam wrench taps then stationary pink-noise speaker",
+      "location": "engine beam / fixed speaker",
+      "input_measured": false,
+      "input_units": null
+    },
+    "acquisition": {
+      "sample_rate_hz": 10000.0,
+      "duration_s": 64.9972,
+      "simultaneous_group": null,
+      "replicate_group": null
+    },
+    "input_relation": {
+      "shared_realization": false,
+      "shared_clock": false,
+      "repeatability_quantified": false
+    },
+    "data_quality": {
+      "clipped": false,
+      "usable_band_hz": [
+        5.0,
+        90.0
+      ],
+      "frequency_resolution_hz": 0.125,
+      "quality_artifact": "MPL test stand/FEM/test_data_scan_20260611/run_mapping.md; second_pass.md"
+    },
+    "admissible_observable_class": "repeated_source_pseudo_transmissibility",
+    "split_eligibility": {
+      "train": true,
+      "dev": true,
+      "vault": false,
+      "reason": "Nested leave-one-physical-regime-out eligible; no true untouched vault because all records were analyzed in the frozen predecessor."
+    }
+  },
+  {
+    "condition_id": "uncoupled_interface_taps",
+    "raw_files": [
+      "unloaded top.csv"
+    ],
+    "configuration": {
+      "boundary_condition": "feet SPC-fixed",
+      "hardware_state": "stand only"
+    },
+    "response": {
+      "sensor": "MMF KS78C accelerometer, 100 mV/g nominal",
+      "location": "top-center interface",
+      "axis": "out-of-plane of shield (global X in FEM)",
+      "units": "m/s^2"
+    },
+    "excitation": {
+      "type": "hand wrench taps",
+      "location": "five registered stand locations",
+      "input_measured": false,
+      "input_units": null
+    },
+    "acquisition": {
+      "sample_rate_hz": 10000.0,
+      "duration_s": 114.4326,
+      "simultaneous_group": null,
+      "replicate_group": null
+    },
+    "input_relation": {
+      "shared_realization": false,
+      "shared_clock": false,
+      "repeatability_quantified": false
+    },
+    "data_quality": {
+      "clipped": true,
+      "usable_band_hz": [
+        5.0,
+        90.0
+      ],
+      "frequency_resolution_hz": 0.4,
+      "quality_artifact": "MPL test stand/FEM/test_data_scan_20260611/run_mapping.md; second_pass.md"
+    },
+    "admissible_observable_class": "response_only_features",
+    "split_eligibility": {
+      "train": true,
+      "dev": true,
+      "vault": false,
+      "reason": "Nested leave-one-physical-regime-out eligible; no true untouched vault because all records were analyzed in the frozen predecessor."
+    }
+  },
+  {
+    "condition_id": "uncoupled_valve_mixed",
+    "raw_files": [
+      "valve tap (engine mount) and acoustic.csv"
+    ],
+    "configuration": {
+      "boundary_condition": "feet SPC-fixed",
+      "hardware_state": "stand plus mounted hardware"
+    },
+    "response": {
+      "sensor": "MMF KS78C accelerometer, 100 mV/g nominal",
+      "location": "valve-frame top node proxy",
+      "axis": "out-of-plane of shield (global X in FEM)",
+      "units": "m/s^2"
+    },
+    "excitation": {
+      "type": "three engine-beam wrench taps then stationary pink-noise speaker",
+      "location": "engine beam / fixed speaker",
+      "input_measured": false,
+      "input_units": null
+    },
+    "acquisition": {
+      "sample_rate_hz": 10000.0,
+      "duration_s": 86.0788,
+      "simultaneous_group": null,
+      "replicate_group": null
+    },
+    "input_relation": {
+      "shared_realization": false,
+      "shared_clock": false,
+      "repeatability_quantified": false
+    },
+    "data_quality": {
+      "clipped": false,
+      "usable_band_hz": [
+        5.0,
+        90.0
+      ],
+      "frequency_resolution_hz": 0.125,
+      "quality_artifact": "MPL test stand/FEM/test_data_scan_20260611/run_mapping.md; second_pass.md"
+    },
+    "admissible_observable_class": "repeated_source_pseudo_transmissibility",
+    "split_eligibility": {
+      "train": true,
+      "dev": true,
+      "vault": false,
+      "reason": "Nested leave-one-physical-regime-out eligible; no true untouched vault because all records were analyzed in the frozen predecessor."
+    }
+  }
+]

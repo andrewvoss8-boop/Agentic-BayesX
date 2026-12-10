@@ -1,0 +1,98 @@
+{
+  "run_id": "mpl_existing_data_conditional_20260720",
+  "overall": "RED",
+  "overall_ceiling": "YELLOW",
+  "counts": {
+    "GREEN": 7,
+    "YELLOW": 0,
+    "RED": 10
+  },
+  "science_complete": false,
+  "gates": [
+    {
+      "gate": "inputs.raw_records",
+      "status": "GREEN",
+      "reason": "13 raw records match predecessor locks"
+    },
+    {
+      "gate": "inputs.predecessor_locks",
+      "status": "GREEN",
+      "reason": "predecessor PRECHECK/config/registry intact"
+    },
+    {
+      "gate": "inputs.frozen_model",
+      "status": "GREEN",
+      "reason": "frozen model meta/arrays intact"
+    },
+    {
+      "gate": "inputs.registry_copy",
+      "status": "GREEN",
+      "reason": "condition_registry copied without change"
+    },
+    {
+      "gate": "freeze.artifacts",
+      "status": "GREEN",
+      "reason": "all freeze artifacts present"
+    },
+    {
+      "gate": "freeze.candidate_specs",
+      "status": "GREEN",
+      "reason": "all candidate specs present"
+    },
+    {
+      "gate": "freeze.menu_integrity",
+      "status": "GREEN",
+      "reason": "menu frozen, controls excluded, common vector correct"
+    },
+    {
+      "gate": "science.artifacts",
+      "status": "RED",
+      "reason": "science not complete; missing ['out/model_registry.json', 'out/verdicts.json', 'out/query_log.jsonl', 'out/features/observed_features.json', 'out/features/discrepancy_floor.json', 'out/vgates/vgate_summary.json', 'out/scores/fold_scores.json', 'out/scores/paired_bootstrap.json', 'out/sampler/sampler_diagnostics.json', 'out/sampler/known_answer_validation.json', 'out/identifiability/strain_energy.json', 'out/identifiability/fim.json', 'out/exact/exact_reduced_gap.json', 'out/sensitivity/sensitivity.json', 'out/robustness/acoustic_robustness.json', 'out/data_removal_widening.json', 'figure_qa.json', 'tufte_lint.txt', 'runtime.json', 'manifest.json', 'packet.md', 'findings.md']"
+    },
+    {
+      "gate": "science.floor",
+      "status": "RED",
+      "reason": "discrepancy_floor.json missing"
+    },
+    {
+      "gate": "science.query_log",
+      "status": "RED",
+      "reason": "query_log.jsonl missing"
+    },
+    {
+      "gate": "science.recompute",
+      "status": "RED",
+      "reason": "paired_bootstrap.json or verdicts.json missing"
+    },
+    {
+      "gate": "science.sampler",
+      "status": "RED",
+      "reason": "sampler diagnostics or known-answer validation missing"
+    },
+    {
+      "gate": "science.identifiability",
+      "status": "RED",
+      "reason": "strain-energy or FIM artifact missing"
+    },
+    {
+      "gate": "science.data_removal",
+      "status": "RED",
+      "reason": "data_removal_widening.json missing"
+    },
+    {
+      "gate": "science.exact_gap",
+      "status": "RED",
+      "reason": "exact_reduced_gap.json missing"
+    },
+    {
+      "gate": "science.language_ceiling",
+      "status": "RED",
+      "reason": "packet.md missing; findings.md missing"
+    },
+    {
+      "gate": "science.figures_runtime",
+      "status": "RED",
+      "reason": "figure_qa.json missing; tufte_lint.txt missing; runtime.json missing"
+    }
+  ]
+}

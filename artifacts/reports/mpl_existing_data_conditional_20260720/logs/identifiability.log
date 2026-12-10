@@ -1,0 +1,17 @@
+{
+  "n_above": {
+    "fold_hold_interface": 3,
+    "fold_hold_shield_mid": 3,
+    "fold_hold_top_left": 3,
+    "fold_hold_box": 3,
+    "fold_hold_valve": 3
+  },
+  "classes": {
+    "K_shield_bend": "in_load_path_above_floor",
+    "K_shield_mem": "in_load_path_below_discrepancy_floor",
+    "K_beam_wall": "in_load_path_above_floor",
+    "K_beam_rest": "in_load_path_above_floor",
+    "K_plate_bend": "in_load_path_below_discrepancy_floor",
+    "K_bush_joints": "in_load_path_above_floor"
+  }
+}

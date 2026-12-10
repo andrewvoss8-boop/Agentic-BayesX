@@ -1,0 +1,19 @@
+{
+ "cid": "f0ctrl_p203",
+ "track": "f0_control",
+ "round": 0,
+ "ops": [
+  {
+   "op": "formulation",
+   "pids": [
+    203
+   ],
+   "name": "ctrlform203",
+   "br_scale": 1.2327736529833717,
+   "ts_t": 5.0
+  }
+ ],
+ "rationale": "F0 \u00a72.3(a) control: same edit on physically-dissimilar thin welded top-box wall (1832 quads vs winner 3200; no thick section/bolt land/corner radius)",
+ "evidence": "pre-registered in out/f0/checks.json BEFORE scoring",
+ "cls": "element_formulation"
+}

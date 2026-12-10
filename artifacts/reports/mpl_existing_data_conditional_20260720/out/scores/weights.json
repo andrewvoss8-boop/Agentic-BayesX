@@ -1,0 +1,376 @@
+{
+  "loss_tempered_plausibility_weights": {
+    "fold_hold_interface": {
+      "B0": 0.06464,
+      "B1": 0.1907,
+      "B2": 0.37168,
+      "M1_feet_boundary": 0.20683,
+      "M2_shield_connectivity": 0.16615
+    },
+    "fold_hold_shield_mid": {
+      "B0": 4e-05,
+      "B1": 0.04469,
+      "B2": 0.82609,
+      "M1_feet_boundary": 0.05244,
+      "M2_shield_connectivity": 0.07674
+    },
+    "fold_hold_top_left": {
+      "B0": 0.00144,
+      "B1": 0.16675,
+      "B2": 0.48486,
+      "M1_feet_boundary": 0.15219,
+      "M2_shield_connectivity": 0.19476
+    },
+    "fold_hold_box": {
+      "B0": 0.00724,
+      "B1": 0.30157,
+      "B2": 0.13878,
+      "M1_feet_boundary": 0.33485,
+      "M2_shield_connectivity": 0.21756
+    },
+    "fold_hold_valve": {
+      "B0": 0.0,
+      "B1": 0.02993,
+      "B2": 0.89161,
+      "M1_feet_boundary": 0.03979,
+      "M2_shield_connectivity": 0.03867
+    },
+    "all_families": {
+      "B0": 0.00031,
+      "B1": 0.09878,
+      "B2": 0.67277,
+      "M1_feet_boundary": 0.0907,
+      "M2_shield_connectivity": 0.13745
+    }
+  },
+  "logZ": {
+    "B1": {
+      "fold_hold_interface": {
+        "mean": -30.9311281212975,
+        "seed_spread": 0.1969563727411554
+      },
+      "fold_hold_shield_mid": {
+        "mean": -36.40596949400427,
+        "seed_spread": 2.3137493748973696
+      },
+      "fold_hold_top_left": {
+        "mean": -35.70787040232464,
+        "seed_spread": 1.8479695361099502
+      },
+      "fold_hold_box": {
+        "mean": -47.19314389650711,
+        "seed_spread": 1.5228065069031302
+      },
+      "fold_hold_valve": {
+        "mean": -51.38029785255787,
+        "seed_spread": 1.856294031879699
+      },
+      "all_families": {
+        "mean": -47.207349032805986,
+        "seed_spread": 2.1353534591421592
+      }
+    },
+    "B2": {
+      "fold_hold_interface": {
+        "mean": -30.26381511073158,
+        "seed_spread": 0.3140631027094827
+      },
+      "fold_hold_shield_mid": {
+        "mean": -33.48901392691021,
+        "seed_spread": 1.9892819964904618
+      },
+      "fold_hold_top_left": {
+        "mean": -34.64050107343278,
+        "seed_spread": 1.8100299665081039
+      },
+      "fold_hold_box": {
+        "mean": -47.96922579009121,
+        "seed_spread": 1.8215517104239396
+      },
+      "fold_hold_valve": {
+        "mean": -47.98618815315451,
+        "seed_spread": 1.2230134755955717
+      },
+      "all_families": {
+        "mean": -45.28880608381803,
+        "seed_spread": 2.287768385768942
+      }
+    },
+    "M1_feet_boundary": {
+      "fold_hold_interface": {
+        "mean": -30.84996337612775,
+        "seed_spread": 0.1997819085752397
+      },
+      "fold_hold_shield_mid": {
+        "mean": -36.246117658187245,
+        "seed_spread": 2.305380768723083
+      },
+      "fold_hold_top_left": {
+        "mean": -35.799262509300156,
+        "seed_spread": 1.388945373421734
+      },
+      "fold_hold_box": {
+        "mean": -47.08847190379664,
+        "seed_spread": 1.2098452834458158
+      },
+      "fold_hold_valve": {
+        "mean": -51.0954852787718,
+        "seed_spread": 1.6403710321558478
+      },
+      "all_families": {
+        "mean": -47.29263713701,
+        "seed_spread": 2.293293123441444
+      }
+    },
+    "M2_shield_connectivity": {
+      "fold_hold_interface": {
+        "mean": -31.068966347919616,
+        "seed_spread": 0.2694727177126026
+      },
+      "fold_hold_shield_mid": {
+        "mean": -35.865277068306526,
+        "seed_spread": 1.8525841045225064
+      },
+      "fold_hold_top_left": {
+        "mean": -35.552608886245004,
+        "seed_spread": 2.029465818269813
+      },
+      "fold_hold_box": {
+        "mean": -47.519691102772015,
+        "seed_spread": 1.6648893983447124
+      },
+      "fold_hold_valve": {
+        "mean": -51.12419470425346,
+        "seed_spread": 2.164548527912565
+      },
+      "all_families": {
+        "mean": -46.87697954987889,
+        "seed_spread": 2.4108080869468793
+      }
+    },
+    "N1_shield_t_half": {
+      "fold_hold_interface": {
+        "mean": -26.31796171949422,
+        "seed_spread": 0.8309869561923797
+      },
+      "fold_hold_shield_mid": {
+        "mean": -32.797356576159764,
+        "seed_spread": 0.17442328851711153
+      },
+      "fold_hold_top_left": {
+        "mean": -27.965244016163155,
+        "seed_spread": 1.1266626352240792
+      },
+      "fold_hold_box": {
+        "mean": -38.48913559326048,
+        "seed_spread": 0.9390479209607676
+      },
+      "fold_hold_valve": {
+        "mean": -39.321692642317096,
+        "seed_spread": 1.4301423956108437
+      },
+      "all_families": {
+        "mean": -37.834668050349464,
+        "seed_spread": 0.4270555156319915
+      }
+    },
+    "N2_missing_white_box": {
+      "fold_hold_interface": {
+        "mean": -31.06321386700887,
+        "seed_spread": 0.11801789887087466
+      },
+      "fold_hold_shield_mid": {
+        "mean": -36.29983054731345,
+        "seed_spread": 2.135422154158192
+      },
+      "fold_hold_top_left": {
+        "mean": -35.79144689917705,
+        "seed_spread": 1.6581672677907378
+      },
+      "fold_hold_box": {
+        "mean": -47.50778762995075,
+        "seed_spread": 1.1698276158972476
+      },
+      "fold_hold_valve": {
+        "mean": -51.35077730576677,
+        "seed_spread": 1.9040509765116624
+      },
+      "all_families": {
+        "mean": -47.23434795264229,
+        "seed_spread": 2.289165543735038
+      }
+    },
+    "N3_missing_valve_assembly": {
+      "fold_hold_interface": {
+        "mean": -42.240217138531854,
+        "seed_spread": 0.7441727962103286
+      },
+      "fold_hold_shield_mid": {
+        "mean": -50.22592177459588,
+        "seed_spread": 1.7428507592376903
+      },
+      "fold_hold_top_left": {
+        "mean": -48.29516129671421,
+        "seed_spread": 1.3017644997564162
+      },
+      "fold_hold_box": {
+        "mean": -61.19365887235339,
+        "seed_spread": 0.3706904648513145
+      },
+      "fold_hold_valve": {
+        "mean": -50.34196576405216,
+        "seed_spread": 1.1974822609749367
+      },
+      "all_families": {
+        "mean": -59.36967419101625,
+        "seed_spread": 1.0614385797094315
+      }
+    },
+    "B0": {
+      "fold_hold_interface": {
+        "mean": -32.01303068783523,
+        "seed_spread": 0.0,
+        "note": "point hypothesis: tempered likelihood at theta_0 (labeled, no volume factor)"
+      },
+      "fold_hold_shield_mid": {
+        "mean": -43.40269121781831,
+        "seed_spread": 0.0,
+        "note": "point hypothesis: tempered likelihood at theta_0 (labeled, no volume factor)"
+      },
+      "fold_hold_top_left": {
+        "mean": -40.45694651656793,
+        "seed_spread": 0.0,
+        "note": "point hypothesis: tempered likelihood at theta_0 (labeled, no volume factor)"
+      },
+      "fold_hold_box": {
+        "mean": -50.921947606366075,
+        "seed_spread": 0.0,
+        "note": "point hypothesis: tempered likelihood at theta_0 (labeled, no volume factor)"
+      },
+      "fold_hold_valve": {
+        "mean": -63.62669963313902,
+        "seed_spread": 0.0,
+        "note": "point hypothesis: tempered likelihood at theta_0 (labeled, no volume factor)"
+      },
+      "all_families": {
+        "mean": -52.96389460872712,
+        "seed_spread": 0.0,
+        "note": "point hypothesis: tempered likelihood at theta_0 (labeled, no volume factor)"
+      }
+    }
+  },
+  "sensitivity": {
+    "tau_x2": {
+      "fold_hold_interface": {
+        "B0": 0.28593,
+        "B1": 0.15164,
+        "B2": 0.21469,
+        "M1_feet_boundary": 0.18079,
+        "M2_shield_connectivity": 0.16695
+      },
+      "fold_hold_shield_mid": {
+        "B0": 0.30147,
+        "B1": 0.11425,
+        "B2": 0.30517,
+        "M1_feet_boundary": 0.18749,
+        "M2_shield_connectivity": 0.09163
+      },
+      "fold_hold_top_left": {
+        "B0": 0.28092,
+        "B1": 0.27903,
+        "B2": 0.22732,
+        "M1_feet_boundary": 0.07829,
+        "M2_shield_connectivity": 0.13445
+      },
+      "fold_hold_box": {
+        "B0": 0.35497,
+        "B1": 0.16233,
+        "B2": 0.11667,
+        "M1_feet_boundary": 0.1635,
+        "M2_shield_connectivity": 0.20253
+      },
+      "fold_hold_valve": {
+        "B0": 0.1157,
+        "B1": 0.16837,
+        "B2": 0.33993,
+        "M1_feet_boundary": 0.18318,
+        "M2_shield_connectivity": 0.19282
+      }
+    },
+    "tau_x4": {
+      "fold_hold_interface": {
+        "B0": 0.31773,
+        "B1": 0.15436,
+        "B2": 0.16956,
+        "M1_feet_boundary": 0.18523,
+        "M2_shield_connectivity": 0.17311
+      },
+      "fold_hold_shield_mid": {
+        "B0": 0.68501,
+        "B1": 0.05988,
+        "B2": 0.09185,
+        "M1_feet_boundary": 0.12718,
+        "M2_shield_connectivity": 0.03607
+      },
+      "fold_hold_top_left": {
+        "B0": 0.42514,
+        "B1": 0.29845,
+        "B2": 0.13898,
+        "M1_feet_boundary": 0.03824,
+        "M2_shield_connectivity": 0.09919
+      },
+      "fold_hold_box": {
+        "B0": 0.47127,
+        "B1": 0.12396,
+        "B2": 0.09595,
+        "M1_feet_boundary": 0.11985,
+        "M2_shield_connectivity": 0.18897
+      },
+      "fold_hold_valve": {
+        "B0": 0.68475,
+        "B1": 0.07832,
+        "B2": 0.06969,
+        "M1_feet_boundary": 0.08084,
+        "M2_shield_connectivity": 0.0864
+      }
+    },
+    "equal_weight": {
+      "fold_hold_interface": {
+        "B0": 0.2,
+        "B1": 0.2,
+        "B2": 0.2,
+        "M1_feet_boundary": 0.2,
+        "M2_shield_connectivity": 0.2
+      },
+      "fold_hold_shield_mid": {
+        "B0": 0.2,
+        "B1": 0.2,
+        "B2": 0.2,
+        "M1_feet_boundary": 0.2,
+        "M2_shield_connectivity": 0.2
+      },
+      "fold_hold_top_left": {
+        "B0": 0.2,
+        "B1": 0.2,
+        "B2": 0.2,
+        "M1_feet_boundary": 0.2,
+        "M2_shield_connectivity": 0.2
+      },
+      "fold_hold_box": {
+        "B0": 0.2,
+        "B1": 0.2,
+        "B2": 0.2,
+        "M1_feet_boundary": 0.2,
+        "M2_shield_connectivity": 0.2
+      },
+      "fold_hold_valve": {
+        "B0": 0.2,
+        "B1": 0.2,
+        "B2": 0.2,
+        "M1_feet_boundary": 0.2,
+        "M2_shield_connectivity": 0.2
+      }
+    }
+  },
+  "label": "loss-tempered plausibility weights among PHYSICAL classes only; NOT posterior probabilities that any model is true; negative controls excluded by construction"
+}

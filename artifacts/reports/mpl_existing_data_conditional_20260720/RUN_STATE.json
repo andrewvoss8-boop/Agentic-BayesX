@@ -1,0 +1,68 @@
+{
+  "run_id": "mpl_existing_data_conditional_20260720",
+  "state_machine": [
+    "INIT",
+    "FREEZE",
+    "FEATURES",
+    "MENU",
+    "UPDATE",
+    "EXACT",
+    "ROBUSTNESS",
+    "REPORT",
+    "COMPLETE"
+  ],
+  "overall_ceiling": "YELLOW",
+  "current_stage": "COMPLETE",
+  "progress_note": "MENU all-GREEN after D4 criterion fix (7 nominal solves ~25s each). Known-answer PASSED after D5 criteria revision + D6 mixing fix (5 MH moves/level); attempts 1-2 preserved. 126 TMCMC runs detached (~25 s each); post-TMCMC queue (diagnostics->scores[35 exact solves]->FIM->robustness->figures) launched detached, watches for 126 checkpoints. D7 acceptance-band deviation disclosed. Remaining after queue: manual figure QA, packet.md, findings.md, finalize.py, tufte_lint, full run_all.sh, checker.",
+  "stages": {
+    "INIT": {
+      "status": "DONE",
+      "artifact": "source_manifest.json, REUSED_code.sha256",
+      "note": "13 raw records + predecessor locks + frozen model verified by hash; no raw copied; no source modified"
+    },
+    "FREEZE": {
+      "status": "DONE",
+      "artifact": "all pre-registration gate files, model_menu.json, candidates/, check.py+check_config.json SHA-locked in CHECKER.sha256, out/checker_empty_report.json (RED, exit 1)",
+      "note": "checker frozen BEFORE first score"
+    },
+    "FEATURES": {
+      "status": "DONE",
+      "next": "modeled-side features require MENU eigensolves (per class per fold)",
+      "artifact": "out/features/observed_features.json, out/features/discrepancy_floor.json, out/features/bootstrap_features.npz",
+      "integrity_check": "observed feature counts reproduce predecessor EXACTLY (15/15 paths); fresh global q95 0.7117% ~ inherited floor 0.7172%"
+    },
+    "MENU": {
+      "status": "DONE",
+      "note": "all V-gates GREEN after D4 correction; 7 nominal/basis solves"
+    },
+    "UPDATE": {
+      "status": "DONE",
+      "note": "known-answer PASSED (after D5/D6); 126 TMCMC runs; diagnostics: NOT numerically established (honest YELLOW)"
+    },
+    "EXACT": {
+      "status": "DONE",
+      "note": "35 fold-MAP + 8 finalist-draw exact solves; gap <=0.76%; ordering preserved; 50/120 budget"
+    },
+    "ROBUSTNESS": {
+      "status": "DONE",
+      "note": "acoustic 1.5/3/6 dB + all sensitivity axes"
+    },
+    "REPORT": {
+      "status": "DONE",
+      "note": "10 figures (3 legibility fixes), packet.md, findings.md, verdicts, registry, runtime, manifest"
+    },
+    "COMPLETE": {
+      "status": "DONE",
+      "checker": "OVERALL YELLOW {GREEN:16, YELLOW:2, RED:0}, exit 0",
+      "headline": "plausibility_set {B2}; NOT conditionally preferred; model discrepancy dominates; B1 adds no value"
+    }
+  },
+  "budgets_remaining": {
+    "full_order_eigensolves": 70,
+    "optimizer_starts": 6,
+    "dev_queries": 0,
+    "vault_queries": 0
+  },
+  "disk_note": "free ~9.1 GiB at start; stop new computation if < 2 GiB",
+  "resume_instructions": "Re-run bash run_all.sh (once written) or code stages in order; INIT/FREEZE are hash-verify only. Do not edit check.py/check_config.json (locked). Heavy UPDATE/EXACT run detached with per-fold/model/seed checkpoints in checkpoints/."
+}

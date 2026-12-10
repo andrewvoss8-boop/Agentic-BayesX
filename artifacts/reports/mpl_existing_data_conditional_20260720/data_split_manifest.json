@@ -1,0 +1,38 @@
+{
+  "run_id": "mpl_existing_data_conditional_20260720",
+  "scheme": "repeated-data cross-validation (NOT unseen/untouched; no vault exists)",
+  "note": "Five outer leave-one-response-family-out folds. The complete held family (every tap path AND acoustic record at that response family) stays out of fitting. Electronics-box left and right are grouped in one fold. Coupled/solo ruler records are registered but excluded from the primary analysis (no V-gated ruler forward model frozen).",
+  "families": ["interface", "shield_mid", "top_left", "box", "valve"],
+  "tap_paths_by_family": {
+    "interface": ["interface__interface", "interface__engine", "interface__shield", "interface__top_left"],
+    "shield_mid": ["shield__interface", "shield__shield", "shield__engine", "shield__top_left"],
+    "top_left": ["top_left__interface", "top_left__shield", "top_left__engine", "top_left__top_left"],
+    "box": ["box_left__engine", "box_right__engine"],
+    "valve": ["valve__engine"]
+  },
+  "acoustic_records_by_family": {
+    "interface": ["interface"],
+    "shield_mid": ["shield_mid"],
+    "top_left": ["top_left"],
+    "box": ["box_left", "box_right"],
+    "valve": ["valve"]
+  },
+  "outer_folds": [
+    {"fold_id": "fold_hold_interface", "held_family": "interface"},
+    {"fold_id": "fold_hold_shield_mid", "held_family": "shield_mid"},
+    {"fold_id": "fold_hold_top_left", "held_family": "top_left"},
+    {"fold_id": "fold_hold_box", "held_family": "box"},
+    {"fold_id": "fold_hold_valve", "held_family": "valve"}
+  ],
+  "excluded_from_primary": {
+    "ruler_records": ["coupled_ruler_pull", "coupled_ruler_taps", "solo_ruler_pull_1", "solo_ruler_pull_2"],
+    "reason": "No source-backed, V-gated ruler/clamp forward model frozen before scoring; reported only as unused conditions."
+  },
+  "uncertainty": {
+    "tap": "registered-hit bootstrap within the training fold",
+    "acoustic": "block bootstrap within the training fold",
+    "n_resamples_min": 400,
+    "headline_seed": 20260720,
+    "replication_seeds": [20260721, 20260722]
+  }
+}

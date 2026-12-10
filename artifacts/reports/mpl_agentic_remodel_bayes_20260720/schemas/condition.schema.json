@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "condition.schema.json",
+  "title": "MPL dynamic-test condition",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "condition_id",
+    "raw_files",
+    "configuration",
+    "response",
+    "excitation",
+    "acquisition",
+    "input_relation",
+    "data_quality",
+    "admissible_observable_class",
+    "split_eligibility"
+  ],
+  "properties": {
+    "condition_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_.-]+$"},
+    "raw_files": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "configuration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["boundary_condition", "hardware_state"],
+      "properties": {
+        "boundary_condition": {"type": "string"},
+        "hardware_state": {"type": "string"}
+      }
+    },
+    "response": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sensor", "location", "axis", "units"],
+      "properties": {
+        "sensor": {"type": "string"},
+        "location": {"type": "string"},
+        "axis": {"type": "string"},
+        "units": {"type": "string"}
+      }
+    },
+    "excitation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "location", "input_measured", "input_units"],
+      "properties": {
+        "type": {"type": "string"},
+        "location": {"type": "string"},
+        "input_measured": {"type": "boolean"},
+        "input_units": {"type": ["string", "null"]}
+      }
+    },
+    "acquisition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sample_rate_hz", "duration_s", "simultaneous_group", "replicate_group"],
+      "properties": {
+        "sample_rate_hz": {"type": "number", "exclusiveMinimum": 0},
+        "duration_s": {"type": "number", "exclusiveMinimum": 0},
+        "simultaneous_group": {"type": ["string", "null"]},
+        "replicate_group": {"type": ["string", "null"]}
+      }
+    },
+    "input_relation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["shared_realization", "shared_clock", "repeatability_quantified"],
+      "properties": {
+        "shared_realization": {"type": "boolean"},
+        "shared_clock": {"type": "boolean"},
+        "repeatability_quantified": {"type": "boolean"}
+      }
+    },
+    "data_quality": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["clipped", "usable_band_hz", "frequency_resolution_hz", "quality_artifact"],
+      "properties": {
+        "clipped": {"type": "boolean"},
+        "usable_band_hz": {
+          "type": "array",
+          "minItems": 2,
+          "items": {"type": "number", "minimum": 0}
+        },
+        "frequency_resolution_hz": {"type": "number", "exclusiveMinimum": 0},
+        "quality_artifact": {"type": "string"}
+      }
+    },
+    "admissible_observable_class": {
+      "enum": ["calibrated_frf", "simultaneous_transmissibility", "repeated_source_pseudo_transmissibility", "response_only_features", "none"]
+    },
+    "split_eligibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["train", "dev", "vault", "reason"],
+      "properties": {
+        "train": {"type": "boolean"},
+        "dev": {"type": "boolean"},
+        "vault": {"type": "boolean"},
+        "reason": {"type": "string"}
+      }
+    }
+  }
+}
+

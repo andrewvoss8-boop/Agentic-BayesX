@@ -48,3 +48,22 @@ artifacts/reports/statfem_shocksat_eval_20260616/data/V_keep.npy
 # Large regenerable page-render QA image sets (deliverable docx/pdf + build script are the provenance)
 artifacts/reports/shocksat_results_summary_20260721/qa/
 docs/agents/structured_discrepancy_codex_review_20260722/qa/
+
+# 2026-12-10 recovery of late-July workspaces from the Oct 2 backup release.
+# Code, text, checker files and summary PNGs are tracked; bulk solver outputs stay in the
+# backup release (bayesx-disk-backup-2026-10-02, backup-2026-10-02; hashes in source-manifest.json).
+artifacts/reports/*/checkpoints/
+artifacts/reports/*/qa/
+artifacts/reports/*/data/packages/
+*.unv
+*.h5
+*.zip
+artifacts/reports/mpl_existing_data_conditional_20260720/**/*.npz
+artifacts/reports/shocksat_formulation_calibration_20260720/**/*.npz
+artifacts/reports/shocksat_formulation_calibration_20260720/**/*.npy
+artifacts/reports/mpl_agentic_remodel_bayes_20260720/**/*.npz
+MPL test stand/FEM/test_data/
+MPL test stand/**/*.jpeg
+MPL test stand/**/*.wav
+MPL test stand/**/*.xlsx
+MPL test stand/**/*.dat

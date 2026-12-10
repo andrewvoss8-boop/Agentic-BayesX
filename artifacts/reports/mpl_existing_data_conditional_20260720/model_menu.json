@@ -1,0 +1,88 @@
+{
+  "run_id": "mpl_existing_data_conditional_20260720",
+  "frozen_before_first_score": true,
+  "note": "Frozen bounded menu. No adaptive A-versus-random search; no candidate may be added, repaired, or replaced after the first observed model-to-data score. Negative controls are excluded from physical finalists and the plausibility set.",
+  "common_property_update": {
+    "parameters": ["K_shield_bend", "K_shield_mem", "K_beam_wall", "K_beam_rest", "K_plate_bend", "K_bush_joints"],
+    "description": "Six dimensionless stiffness multipliers applied inside every updatable class. Fixed masses stay at model values. D43-defining scalars are class definitions, not fitted parameters.",
+    "prior_primary": "independent log(theta_g) ~ Normal(0, 0.12)",
+    "prior_sensitivity_log_sd": [0.06, 0.12, 0.24],
+    "prior_provenance": "legacy engineering prior scale (2026-06 rebuild), NOT information from current response scores"
+  },
+  "physical_classes": [
+    {
+      "id": "B0",
+      "candidate_spec": "candidates/B0.json",
+      "role": "no-update baseline (required control)",
+      "updatable": false,
+      "finalist_eligible": true,
+      "source": "untouched photo/deck-derived prior at nominal properties (mpl_stand_fem_rebuild_20260611 nominal_scalars)"
+    },
+    {
+      "id": "B1",
+      "candidate_spec": "candidates/B1.json",
+      "role": "property-update control (required)",
+      "updatable": true,
+      "finalist_eligible": true,
+      "source": "B0 structure plus the common six-multiplier property update"
+    },
+    {
+      "id": "B2",
+      "candidate_spec": "candidates/B2.json",
+      "role": "documented human D43 split-mount class (required human control)",
+      "updatable": true,
+      "finalist_eligible": true,
+      "source": "documented D43 split-mount: shield-attachment and electronics-box translation soften plus box rotation stiffen (predecessor b2_d43_demo), plus the identical common update"
+    },
+    {
+      "id": "M1_feet_boundary",
+      "candidate_spec": "candidates/M1_feet_boundary.json",
+      "role": "genuine physical class: boundary representation",
+      "updatable": true,
+      "finalist_eligible": true,
+      "source": "feet are bolted to a bench, not perfectly rigid; boundary compliance is a documented model-provenance uncertainty. Class engages the feet-spring boundary group (nominal fixed) as an SPC-vs-compliant boundary-representation alternative. Card explicitly favors boundary-representation classes.",
+      "class_defining": "fix_feet=false with feet_springs engaged; distinct from all SPC-fixed classes"
+    },
+    {
+      "id": "M2_shield_connectivity",
+      "candidate_spec": "candidates/M2_shield_connectivity.json",
+      "role": "genuine physical class: attachment connectivity",
+      "updatable": true,
+      "finalist_eligible": true,
+      "source": "shield-to-frame attachment connectivity (bolt-hole clearance, gasket/washer compliance visible in scan photos) is a documented uncertainty. Class treats the shield-attachment stiffness group as a reduced-connectivity representation, distinct from the D43 electronics-box translation/rotation split.",
+      "class_defining": "K_shield_att reduced to 0.5 as a connectivity representation; card favors attachment-connectivity classes"
+    }
+  ],
+  "negative_controls": [
+    {
+      "id": "N1_shield_t_half",
+      "candidate_spec": "candidates/N1_shield_t_half.json",
+      "role": "validity-only negative control (liveness/score interpretation)",
+      "updatable": true,
+      "finalist_eligible": false,
+      "source": "half shield thickness (bending stiffness x0.125, membrane x0.5, mass x0.5). CANNOT be a plausible physical model, finalist, or evidence the shield is thinner."
+    },
+    {
+      "id": "N2_missing_white_box",
+      "candidate_spec": "candidates/N2_missing_white_box.json",
+      "role": "validity-only negative control (liveness/score interpretation)",
+      "updatable": true,
+      "finalist_eligible": false,
+      "source": "removal of the photographed white-box hardware (stiffness and mass to zero). CANNOT be selected as plausible or evidence the hardware is absent."
+    },
+    {
+      "id": "N3_missing_valve_assembly",
+      "candidate_spec": "candidates/N3_missing_valve_assembly.json",
+      "role": "validity-only negative control (liveness/score interpretation)",
+      "updatable": true,
+      "finalist_eligible": false,
+      "source": "removal of the photographed valve assembly (frame/mount stiffness and valve masses to zero). CANNOT be selected as plausible or evidence the hardware is absent."
+    }
+  ],
+  "budget": {
+    "physical_classes_used": 5,
+    "physical_classes_max": 6,
+    "negative_controls_used": 3,
+    "negative_controls_max": 3
+  }
+}

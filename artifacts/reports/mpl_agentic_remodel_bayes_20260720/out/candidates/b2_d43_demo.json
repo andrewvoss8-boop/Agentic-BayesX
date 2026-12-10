@@ -1,0 +1,46 @@
+{
+  "candidate_id": "b2_d43_demo",
+  "track": "human",
+  "round": 0,
+  "candidate_kind": "combined",
+  "operator_family": "connectivity",
+  "hypothesis": "Separate translational and rotational electronics-box mount compliance can create the observed rocking feature.",
+  "diagnostic_basis": "Human D43 control from the frozen predecessor, evaluated at its documented demonstration scalars.",
+  "operations": [
+    {
+      "operator": "split_mount_translation_rotation",
+      "targets": [
+        "electronics_box_mount"
+      ],
+      "values": {
+        "K_shield_att_scale": 0.3,
+        "K_translation_scale": 0.3,
+        "K_rotation_scale": 3.0
+      },
+      "units": {
+        "scales": "dimensionless"
+      },
+      "physical_bounds": {
+        "use": "validity demonstration point only"
+      },
+      "source": "frozen predecessor D43"
+    }
+  ],
+  "continuous_parameters": [],
+  "expected_signature": "A distinct set of location-specific transfer features or acoustic spectral shapes in the 5-90 Hz admission band.",
+  "validation_artifacts": [
+    "checkpoints/stage0_b2_d43_demo.npz",
+    "out/validity_gate.json"
+  ],
+  "source_hashes": {
+    "model_meta": "f4418bc675fa0ee84632f497105cf85e3e9720b570c33a710d2137ea99c9f999",
+    "precheck_config": "d74a1db0fb0c38c98051de6fc57b15e205d189e7e67c9b4f86493c28ca07d12d",
+    "checkpoint": "0b6ec0c2e2a371d27eef384597b2a18a6a862dc0068d6dbcc2e7c7372b16fcaa"
+  },
+  "budget": {
+    "dev_queries": 0,
+    "full_eigensolves": 1,
+    "optimizer_starts": 0,
+    "posterior_runs": 0
+  }
+}

@@ -1,0 +1,394 @@
+{
+  "all_green": true,
+  "gates": {
+    "V1_identity_B0": {
+      "status": "GREEN",
+      "max_rel_freq_diff_vs_predecessor": 2.197640593729224e-08,
+      "n_compared": 56
+    },
+    "V1_identity_B2": {
+      "status": "GREEN",
+      "max_rel_freq_diff_vs_predecessor": 2.0048185003936044e-08,
+      "n_compared": 56
+    },
+    "V1_identity_M1_feet_boundary": {
+      "status": "GREEN",
+      "max_rel_freq_diff_vs_predecessor": 1.5753461053446006e-08,
+      "n_compared": 56
+    },
+    "V1_identity_N1_shield_t_half": {
+      "status": "GREEN",
+      "max_rel_freq_diff_vs_predecessor": 5.2967451740302225e-08,
+      "n_compared": 113
+    },
+    "V1_identity_N2_missing_white_box": {
+      "status": "GREEN",
+      "max_rel_freq_diff_vs_predecessor": 4.080290786814633e-08,
+      "n_compared": 53
+    },
+    "V1_identity_N3_missing_valve_assembly": {
+      "status": "GREEN",
+      "max_rel_freq_diff_vs_predecessor": 1.255035844911308e-08,
+      "n_compared": 55
+    },
+    "V1_identity_M2_reversibility": {
+      "status": "GREEN",
+      "max_abs_K_diff": 0.0,
+      "max_abs_M_diff": 0.0
+    },
+    "V2_rigid_body": {
+      "status": "GREEN",
+      "relative_residuals": [
+        1.0768818192747492e-17,
+        1.4779462267717683e-17,
+        1.0245174331874145e-17,
+        4.839753089375802e-16,
+        6.852113322748257e-16,
+        1.0837870726430545e-15
+      ],
+      "note": "translations exact; rotations tested against assembled K with feet springs off"
+    },
+    "V3_positive_finite_B0": {
+      "status": "GREEN",
+      "min_freq_hz": 13.511065157977912,
+      "n_modes": 153
+    },
+    "V3_positive_finite_B2": {
+      "status": "GREEN",
+      "min_freq_hz": 13.295670698549701,
+      "n_modes": 153
+    },
+    "V3_positive_finite_M1_feet_boundary": {
+      "status": "GREEN",
+      "min_freq_hz": 13.510544239750379,
+      "n_modes": 153
+    },
+    "V3_positive_finite_M2_shield_connectivity": {
+      "status": "GREEN",
+      "min_freq_hz": 13.399543719256208,
+      "n_modes": 153
+    },
+    "V3_positive_finite_N1_shield_t_half": {
+      "status": "GREEN",
+      "min_freq_hz": 6.116257329553818,
+      "n_modes": 153
+    },
+    "V3_positive_finite_N2_missing_white_box": {
+      "status": "GREEN",
+      "min_freq_hz": 13.511328388655592,
+      "n_modes": 148
+    },
+    "V3_positive_finite_N3_missing_valve_assembly": {
+      "status": "GREEN",
+      "min_freq_hz": 13.510606315725237,
+      "n_modes": 149
+    },
+    "V4a_reduced_identity_B0": {
+      "status": "GREEN",
+      "max_rel_diff_theta0": 1.1055120973483453e-08
+    },
+    "V4b_perturbation_B0": {
+      "status": "GREEN",
+      "per_group": {
+        "K_shield_bend": {
+          "min_rel_shift": 1.8369143088669965e-05,
+          "max_rel_shift": 0.0942947140727221,
+          "trace_ratio_vs_first_order": 1.0000000000356937
+        },
+        "K_shield_mem": {
+          "min_rel_shift": 3.363724083741056e-08,
+          "max_rel_shift": 0.0015608652391259172,
+          "trace_ratio_vs_first_order": 1.0000000077755187
+        },
+        "K_beam_wall": {
+          "min_rel_shift": 2.856085242936869e-05,
+          "max_rel_shift": 0.035461824947356266,
+          "trace_ratio_vs_first_order": 1.0000000004024414
+        },
+        "K_beam_rest": {
+          "min_rel_shift": 1.3575002762695684e-05,
+          "max_rel_shift": 0.06844393294549886,
+          "trace_ratio_vs_first_order": 1.0000000001000495
+        },
+        "K_plate_bend": {
+          "min_rel_shift": 1.938887720657751e-08,
+          "max_rel_shift": 0.00022485431649779596,
+          "trace_ratio_vs_first_order": 1.0000001383096042
+        },
+        "K_bush_joints": {
+          "min_rel_shift": 2.6105122464549228e-06,
+          "max_rel_shift": 0.015579154753777887,
+          "trace_ratio_vs_first_order": 1.0000000005656628
+        }
+      },
+      "criteria": "D4: monotonicity >= -1e-9; responsiveness >= 1e-4; trace ratio in [0.3,1.05]",
+      "basis": "reduced (class-own <=300 Hz); exact gap measured later"
+    },
+    "V4a_reduced_identity_B2": {
+      "status": "GREEN",
+      "max_rel_diff_theta0": 1.1374946356688104e-08
+    },
+    "V4b_perturbation_B2": {
+      "status": "GREEN",
+      "per_group": {
+        "K_shield_bend": {
+          "min_rel_shift": 1.5413453238227307e-05,
+          "max_rel_shift": 0.09301963403370456,
+          "trace_ratio_vs_first_order": 0.9999999999728318
+        },
+        "K_shield_mem": {
+          "min_rel_shift": 2.754390784886408e-07,
+          "max_rel_shift": 0.0010197123865112304,
+          "trace_ratio_vs_first_order": 0.9999999880998057
+        },
+        "K_beam_wall": {
+          "min_rel_shift": 3.645715992201524e-05,
+          "max_rel_shift": 0.02322644259572582,
+          "trace_ratio_vs_first_order": 0.9999999997124616
+        },
+        "K_beam_rest": {
+          "min_rel_shift": 1.5803126405972086e-05,
+          "max_rel_shift": 0.07372580890081072,
+          "trace_ratio_vs_first_order": 0.9999999999211745
+        },
+        "K_plate_bend": {
+          "min_rel_shift": 1.1472753446414577e-08,
+          "max_rel_shift": 0.00021619984079402976,
+          "trace_ratio_vs_first_order": 0.99999989416144
+        },
+        "K_bush_joints": {
+          "min_rel_shift": 4.084032616621353e-06,
+          "max_rel_shift": 0.01663000103378252,
+          "trace_ratio_vs_first_order": 0.9999999995665855
+        }
+      },
+      "criteria": "D4: monotonicity >= -1e-9; responsiveness >= 1e-4; trace ratio in [0.3,1.05]",
+      "basis": "reduced (class-own <=300 Hz); exact gap measured later"
+    },
+    "V4a_reduced_identity_M1_feet_boundary": {
+      "status": "GREEN",
+      "max_rel_diff_theta0": 1.1645486174229261e-08
+    },
+    "V4b_perturbation_M1_feet_boundary": {
+      "status": "GREEN",
+      "per_group": {
+        "K_shield_bend": {
+          "min_rel_shift": 1.8896116259759635e-05,
+          "max_rel_shift": 0.09414881201370837,
+          "trace_ratio_vs_first_order": 1.0000000000575289
+        },
+        "K_shield_mem": {
+          "min_rel_shift": 8.737055593498797e-08,
+          "max_rel_shift": 0.001549008970779957,
+          "trace_ratio_vs_first_order": 1.0000000125619668
+        },
+        "K_beam_wall": {
+          "min_rel_shift": 2.5711873453979637e-05,
+          "max_rel_shift": 0.03534983548910479,
+          "trace_ratio_vs_first_order": 1.0000000006503251
+        },
+        "K_beam_rest": {
+          "min_rel_shift": 1.4282435935218542e-05,
+          "max_rel_shift": 0.06837450580972154,
+          "trace_ratio_vs_first_order": 1.000000000162701
+        },
+        "K_plate_bend": {
+          "min_rel_shift": 2.0203098543143434e-08,
+          "max_rel_shift": 0.0002244197590635238,
+          "trace_ratio_vs_first_order": 1.000000223489252
+        },
+        "K_bush_joints": {
+          "min_rel_shift": 2.8935401416593945e-06,
+          "max_rel_shift": 0.014862826546669674,
+          "trace_ratio_vs_first_order": 1.0000000009267376
+        }
+      },
+      "criteria": "D4: monotonicity >= -1e-9; responsiveness >= 1e-4; trace ratio in [0.3,1.05]",
+      "basis": "reduced (class-own <=300 Hz); exact gap measured later"
+    },
+    "V4a_reduced_identity_M2_shield_connectivity": {
+      "status": "GREEN",
+      "max_rel_diff_theta0": 2.147649123492771e-08
+    },
+    "V4b_perturbation_M2_shield_connectivity": {
+      "status": "GREEN",
+      "per_group": {
+        "K_shield_bend": {
+          "min_rel_shift": 1.6795988802061305e-05,
+          "max_rel_shift": 0.0938558599239147,
+          "trace_ratio_vs_first_order": 0.9999999999735635
+        },
+        "K_shield_mem": {
+          "min_rel_shift": 4.302969585415339e-08,
+          "max_rel_shift": 0.0009014161964472833,
+          "trace_ratio_vs_first_order": 0.999999990799017
+        },
+        "K_beam_wall": {
+          "min_rel_shift": 3.199856182684928e-05,
+          "max_rel_shift": 0.03576011410817327,
+          "trace_ratio_vs_first_order": 0.9999999997123521
+        },
+        "K_beam_rest": {
+          "min_rel_shift": 1.5166973991380802e-05,
+          "max_rel_shift": 0.07254096532316354,
+          "trace_ratio_vs_first_order": 0.9999999999234652
+        },
+        "K_plate_bend": {
+          "min_rel_shift": 1.7687556421267697e-08,
+          "max_rel_shift": 0.00022683222871788502,
+          "trace_ratio_vs_first_order": 0.9999998958456284
+        },
+        "K_bush_joints": {
+          "min_rel_shift": 2.058713930875103e-06,
+          "max_rel_shift": 0.016196385856775904,
+          "trace_ratio_vs_first_order": 0.9999999995754753
+        }
+      },
+      "criteria": "D4: monotonicity >= -1e-9; responsiveness >= 1e-4; trace ratio in [0.3,1.05]",
+      "basis": "reduced (class-own <=300 Hz); exact gap measured later"
+    },
+    "V4a_reduced_identity_N1_shield_t_half": {
+      "status": "GREEN",
+      "max_rel_diff_theta0": 2.941263777193199e-08
+    },
+    "V4b_perturbation_N1_shield_t_half": {
+      "status": "GREEN",
+      "per_group": {
+        "K_shield_bend": {
+          "min_rel_shift": 8.015339647664857e-08,
+          "max_rel_shift": 0.09539861384579053,
+          "trace_ratio_vs_first_order": 1.00000000003412
+        },
+        "K_shield_mem": {
+          "min_rel_shift": 6.401908975771828e-08,
+          "max_rel_shift": 0.006165888507383819,
+          "trace_ratio_vs_first_order": 1.0000000015254469
+        },
+        "K_beam_wall": {
+          "min_rel_shift": 3.466647273537503e-06,
+          "max_rel_shift": 0.04988326061954314,
+          "trace_ratio_vs_first_order": 1.0000000000939242
+        },
+        "K_beam_rest": {
+          "min_rel_shift": 5.877326732466704e-07,
+          "max_rel_shift": 0.07498718648932856,
+          "trace_ratio_vs_first_order": 1.0000000000243054
+        },
+        "K_plate_bend": {
+          "min_rel_shift": 3.0406912143229774e-09,
+          "max_rel_shift": 0.00016061854494547399,
+          "trace_ratio_vs_first_order": 1.0000000333908392
+        },
+        "K_bush_joints": {
+          "min_rel_shift": 2.0909626459772551e-07,
+          "max_rel_shift": 0.020850966375598617,
+          "trace_ratio_vs_first_order": 1.0000000001363911
+        }
+      },
+      "criteria": "D4: monotonicity >= -1e-9; responsiveness >= 1e-4; trace ratio in [0.3,1.05]",
+      "basis": "reduced (class-own <=300 Hz); exact gap measured later"
+    },
+    "V4a_reduced_identity_N2_missing_white_box": {
+      "status": "GREEN",
+      "max_rel_diff_theta0": 2.0752580393531874e-08
+    },
+    "V4b_perturbation_N2_missing_white_box": {
+      "status": "GREEN",
+      "per_group": {
+        "K_shield_bend": {
+          "min_rel_shift": 0.00010190223963636848,
+          "max_rel_shift": 0.09430867296885637,
+          "trace_ratio_vs_first_order": 1.0000000000433171
+        },
+        "K_shield_mem": {
+          "min_rel_shift": 4.8705066405325613e-08,
+          "max_rel_shift": 0.002184320339030218,
+          "trace_ratio_vs_first_order": 1.0000000094982622
+        },
+        "K_beam_wall": {
+          "min_rel_shift": 1.4756939605614055e-05,
+          "max_rel_shift": 0.03599173362892746,
+          "trace_ratio_vs_first_order": 1.0000000005038803
+        },
+        "K_beam_rest": {
+          "min_rel_shift": 1.345922594864988e-05,
+          "max_rel_shift": 0.07919078629415759,
+          "trace_ratio_vs_first_order": 1.0000000001206617
+        },
+        "K_plate_bend": {
+          "min_rel_shift": 1.2006722387824739e-08,
+          "max_rel_shift": 0.00022641910448960265,
+          "trace_ratio_vs_first_order": 1.0000001698114496
+        },
+        "K_bush_joints": {
+          "min_rel_shift": 2.394435875506098e-06,
+          "max_rel_shift": 0.01566402222751137,
+          "trace_ratio_vs_first_order": 1.0000000006924543
+        }
+      },
+      "criteria": "D4: monotonicity >= -1e-9; responsiveness >= 1e-4; trace ratio in [0.3,1.05]",
+      "basis": "reduced (class-own <=300 Hz); exact gap measured later"
+    },
+    "V4a_reduced_identity_N3_missing_valve_assembly": {
+      "status": "GREEN",
+      "max_rel_diff_theta0": 1.1059321512393159e-08
+    },
+    "V4b_perturbation_N3_missing_valve_assembly": {
+      "status": "GREEN",
+      "per_group": {
+        "K_shield_bend": {
+          "min_rel_shift": 1.8366196191101535e-05,
+          "max_rel_shift": 0.09470415682603292,
+          "trace_ratio_vs_first_order": 0.9999999999959515
+        },
+        "K_shield_mem": {
+          "min_rel_shift": 3.363547164430934e-08,
+          "max_rel_shift": 0.0023215420045745033,
+          "trace_ratio_vs_first_order": 0.9999999991278734
+        },
+        "K_beam_wall": {
+          "min_rel_shift": 1.1712069794352574e-05,
+          "max_rel_shift": 0.037976746342171006,
+          "trace_ratio_vs_first_order": 0.9999999999543393
+        },
+        "K_beam_rest": {
+          "min_rel_shift": 1.3312708967141454e-05,
+          "max_rel_shift": 0.07639008435299062,
+          "trace_ratio_vs_first_order": 0.9999999999891284
+        },
+        "K_plate_bend": {
+          "min_rel_shift": 1.4006862301228583e-08,
+          "max_rel_shift": 0.00023589248058281963,
+          "trace_ratio_vs_first_order": 0.9999999852293255
+        },
+        "K_bush_joints": {
+          "min_rel_shift": 1.2028373471318227e-06,
+          "max_rel_shift": 0.016201847134766214,
+          "trace_ratio_vs_first_order": 0.9999999999380734
+        }
+      },
+      "criteria": "D4: monotonicity >= -1e-9; responsiveness >= 1e-4; trace ratio in [0.3,1.05]",
+      "basis": "reduced (class-own <=300 Hz); exact gap measured later"
+    },
+    "V5_resolution_B0": {
+      "status": "GREEN",
+      "max_feature_shift_hz_04_to_02": 0.20000000000000995,
+      "n_features": 40
+    },
+    "element_patch_known_answer": {
+      "status": "GREEN",
+      "note": "not applicable: all menu classes are group-scalar/boundary/connectivity variants of the frozen rebuilt model; no new element formulation is introduced, so no element/patch test exists to run. Documented rather than silently skipped."
+    }
+  },
+  "structures": [
+    "B0",
+    "B2",
+    "M1_feet_boundary",
+    "M2_shield_connectivity",
+    "N1_shield_t_half",
+    "N2_missing_white_box",
+    "N3_missing_valve_assembly"
+  ],
+  "note_B1": "B1 shares B0's structure/basis; it differs only by the fitted common update.",
+  "runtime_s": 5.5
+}

@@ -1,0 +1,66 @@
+{
+  "figures": {
+    "fig01_graphical_model.png": {
+      "width_px": 1586,
+      "height_px": 715,
+      "bytes": 135450,
+      "auto_pass": true
+    },
+    "fig02_observed_vs_predicted.png": {
+      "width_px": 1245,
+      "height_px": 1568,
+      "bytes": 140500,
+      "auto_pass": true
+    },
+    "fig03_fold_losses.png": {
+      "width_px": 1309,
+      "height_px": 664,
+      "bytes": 71292,
+      "auto_pass": true
+    },
+    "fig04_weights_sensitivity.png": {
+      "width_px": 1458,
+      "height_px": 549,
+      "bytes": 136648,
+      "auto_pass": true
+    },
+    "fig05_priors.png": {
+      "width_px": 1090,
+      "height_px": 650,
+      "bytes": 88711,
+      "auto_pass": true
+    },
+    "fig06_posterior_diagnostics.png": {
+      "width_px": 2160,
+      "height_px": 1144,
+      "bytes": 209910,
+      "auto_pass": true
+    },
+    "fig07_identifiability.png": {
+      "width_px": 1528,
+      "height_px": 571,
+      "bytes": 131694,
+      "auto_pass": true
+    },
+    "fig08_acoustic.png": {
+      "width_px": 1440,
+      "height_px": 558,
+      "bytes": 98949,
+      "auto_pass": true
+    },
+    "fig09_widening_gap.png": {
+      "width_px": 1439,
+      "height_px": 583,
+      "bytes": 142342,
+      "auto_pass": true
+    },
+    "fig10_model_average.png": {
+      "width_px": 1175,
+      "height_px": 1568,
+      "bytes": 159533,
+      "auto_pass": true
+    }
+  },
+  "all_pass": true,
+  "manual_review": "done 2026-07-21: all 10 PNGs inspected at full resolution; fixed fig02 title overlap, fig06 row spacing, fig09 title collision before finalization; remaining minor stamp/label overlaps judged legible; fonts >=6.5pt, no clipped axes, no unrendered math strings"
+}

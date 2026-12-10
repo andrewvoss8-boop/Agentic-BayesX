@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "evaluation.schema.json",
+  "title": "MPL candidate held-out evaluation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "candidate_id",
+    "split_id",
+    "condition_id",
+    "observable_class",
+    "evaluation_basis",
+    "training_condition_ids",
+    "heldout_condition_ids",
+    "metrics",
+    "coverage",
+    "sampler",
+    "identifiability",
+    "complexity",
+    "provenance"
+  ],
+  "properties": {
+    "candidate_id": {"type": "string"},
+    "split_id": {"type": "string"},
+    "condition_id": {"type": "string"},
+    "observable_class": {"enum": ["calibrated_frf", "simultaneous_transmissibility", "repeated_source_pseudo_transmissibility", "response_only_features"]},
+    "evaluation_basis": {"const": "candidate_own_exact"},
+    "training_condition_ids": {"type": "array", "items": {"type": "string"}},
+    "heldout_condition_ids": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "metrics": {"type": "object", "minProperties": 1, "additionalProperties": {"type": "number"}},
+    "coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["nominal", "observed", "n", "status"],
+      "properties": {
+        "nominal": {"type": "number", "exclusiveMinimum": 0, "maximum": 1},
+        "observed": {"type": "number", "minimum": 0, "maximum": 1},
+        "n": {"type": "integer", "minimum": 1},
+        "status": {"enum": ["green", "yellow", "red", "not_applicable"]}
+      }
+    },
+    "sampler": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["method", "posterior_claim", "chains", "max_rhat", "min_ess", "divergence_fraction", "status"],
+      "properties": {
+        "method": {"enum": ["none", "map", "nuts", "hmc", "tmcmc"]},
+        "posterior_claim": {"type": "boolean"},
+        "chains": {"type": "integer", "minimum": 0},
+        "max_rhat": {"type": ["number", "null"]},
+        "min_ess": {"type": ["number", "null"]},
+        "divergence_fraction": {"type": ["number", "null"]},
+        "status": {"enum": ["green", "yellow", "red", "not_applicable"]}
+      }
+    },
+    "identifiability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["realized_discrepancy_floor", "strong_combination_count", "raw_parameter_count", "artifact"],
+      "properties": {
+        "realized_discrepancy_floor": {"type": "number", "minimum": 0},
+        "strong_combination_count": {"type": "integer", "minimum": 0},
+        "raw_parameter_count": {"type": "integer", "minimum": 0},
+        "artifact": {"type": "string"}
+      }
+    },
+    "complexity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["dof", "parameter_count", "active_runtime_s"],
+      "properties": {
+        "dof": {"type": "integer", "minimum": 1},
+        "parameter_count": {"type": "integer", "minimum": 0},
+        "active_runtime_s": {"type": "number", "minimum": 0}
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["candidate_sha256", "code_sha256", "data_split_sha256"],
+      "properties": {
+        "candidate_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "code_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "data_split_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+      }
+    }
+  }
+}
+

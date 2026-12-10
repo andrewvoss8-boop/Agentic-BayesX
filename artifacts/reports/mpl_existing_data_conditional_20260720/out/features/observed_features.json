@@ -1,0 +1,156 @@
+{
+  "band_hz": [
+    5.0,
+    90.0
+  ],
+  "n_resamples": 400,
+  "seed": 20260720,
+  "observed_features_hz": {
+    "interface__interface": [
+      78.4
+    ],
+    "interface__engine": [
+      11.6,
+      78.8
+    ],
+    "interface__shield": [
+      10.0,
+      21.2,
+      78.8
+    ],
+    "interface__top_left": [
+      21.2,
+      78.8
+    ],
+    "shield__interface": [
+      10.0,
+      21.2,
+      86.0
+    ],
+    "shield__shield": [
+      10.0,
+      21.2,
+      66.0
+    ],
+    "shield__engine": [
+      6.4,
+      11.6,
+      14.0,
+      18.8,
+      23.2,
+      26.0,
+      34.8,
+      38.4,
+      47.2,
+      50.4,
+      55.6,
+      61.2,
+      66.0,
+      76.8,
+      80.0
+    ],
+    "shield__top_left": [
+      10.0,
+      21.2,
+      55.6,
+      66.0
+    ],
+    "top_left__interface": [
+      21.2,
+      55.6,
+      86.0
+    ],
+    "top_left__shield": [
+      10.0,
+      21.2,
+      55.6,
+      66.0
+    ],
+    "top_left__engine": [
+      11.2,
+      16.4,
+      20.8,
+      23.2,
+      26.8,
+      30.8,
+      47.2,
+      55.6,
+      61.2,
+      66.0,
+      67.6,
+      72.4,
+      76.8,
+      80.0
+    ],
+    "top_left__top_left": [
+      21.2,
+      55.6,
+      66.0
+    ],
+    "box_left__engine": [
+      11.6,
+      23.2,
+      26.8,
+      30.8,
+      32.8,
+      55.6,
+      72.0,
+      80.0
+    ],
+    "box_right__engine": [
+      11.2,
+      26.8,
+      55.6,
+      72.0,
+      76.4,
+      80.0
+    ],
+    "valve__engine": [
+      11.2,
+      13.6,
+      16.8,
+      23.2,
+      28.0,
+      30.8,
+      36.4,
+      52.8,
+      55.6,
+      66.0,
+      80.0
+    ]
+  },
+  "observed_feature_counts": {
+    "interface__interface": 1,
+    "interface__engine": 2,
+    "interface__shield": 3,
+    "interface__top_left": 2,
+    "shield__interface": 3,
+    "shield__shield": 3,
+    "shield__engine": 15,
+    "shield__top_left": 4,
+    "top_left__interface": 3,
+    "top_left__shield": 4,
+    "top_left__engine": 14,
+    "top_left__top_left": 3,
+    "box_left__engine": 8,
+    "box_right__engine": 6,
+    "valve__engine": 11
+  },
+  "families": {
+    "interface__interface": "interface",
+    "interface__engine": "interface",
+    "interface__shield": "interface",
+    "interface__top_left": "interface",
+    "shield__interface": "shield_mid",
+    "shield__shield": "shield_mid",
+    "shield__engine": "shield_mid",
+    "shield__top_left": "shield_mid",
+    "top_left__interface": "top_left",
+    "top_left__shield": "top_left",
+    "top_left__engine": "top_left",
+    "top_left__top_left": "top_left",
+    "box_left__engine": "box",
+    "box_right__engine": "box",
+    "valve__engine": "valve"
+  }
+}

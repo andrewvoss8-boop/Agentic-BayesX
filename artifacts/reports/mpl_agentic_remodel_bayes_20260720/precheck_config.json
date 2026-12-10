@@ -1,0 +1,77 @@
+{
+  "run_id": "mpl_agentic_remodel_bayes_20260720",
+  "schema_version": "1.0.0",
+  "seed": 20260720,
+  "n_resamples": 400,
+  "n_null": 2000,
+  "expected_raw_sha256": {
+    "acoustic unloaded top.csv": "14e63b88860452ac15d3e4130aa89aba0f40e82f9510a73b000a922d87abc36a",
+    "center beam pull.csv": "d3500e3fd4430d4792fd03f0475efe6b1e0b565a8dfb2ba9653027ed2bbaf984",
+    "center beam tappers.csv": "f3eee5751006da510bed63221e51e08e9c09f5f397b396fbbd8ffb28ea8b062e",
+    "shield acoustic.csv": "d01c828e2df806e3dd6ff2ee7b8bf4a83d187134259750078173a9c938014844",
+    "shield tap.csv": "f7d0beb1120431dadbb47f75a0be2d76f8ca6afb4998128dfb77b33404d63c8a",
+    "solo beam 12 inch span (repeatability).csv": "83c7914c562f286b5faa0d5ca06c81eae4a498178e1683a4e37f52b0a6cd7980",
+    "solo beam 12 inch span.csv": "6513369b0d258a5cbcb9b7a83d3c24f333bd6ddd88a2a2e0e54f926517f30082",
+    "top left avi foot tap and acoustic.csv": "b5120ac3914549411113d3f808a14044f1d76ed1c6c9bfd64fbf002f8b1e3586",
+    "top left beam acoustic.csv": "96fd038415f5fa6bff1c6b369c5eab5cfaa06f78d0c658bf81ebb48b99b412d7",
+    "top left beam tap.csv": "da1db5ee86b1def33dd073d01efee6338a55d45d25a621daa4386eed0baee9ef",
+    "top right avi foot tap and acoustic.csv": "6f08d16a69e4b2ed874d5d5a64e9d7a3b7c4efff973cb12e45b03da067355384",
+    "unloaded top.csv": "8f88f60122c3bfafca213d533a3af16fa1e145ab65ffeddfacf0a78756dfc473",
+    "valve tap (engine mount) and acoustic.csv": "13f59954bc1c369db95b6dce9455d3c7925b35b4f4c5b7e15dcd77535da59b73"
+  },
+  "frozen_source_sha256": {
+    "model/meta.json": "f4418bc675fa0ee84632f497105cf85e3e9720b570c33a710d2137ea99c9f999",
+    "model/arrays.npz": "4805c79e0229eab837dd6e8f0ef7388911f998524a57dc52febe9a8f620cdc88",
+    "run_mapping.md": "e96f6ffd29f73ff05ddf8bf43f225dc06c0d09efcfca2d6b23f0f8529466d5ca",
+    "features.json": "b49b7ac9891ee155cdedfd19371cd26ce4c23327ea95244be16b5c528ac93eb7"
+  },
+  "candidate_ids": [
+    "b0_nominal",
+    "b2_d43_demo",
+    "p_geometry_shield_t_half",
+    "p_boundary_feet_springs",
+    "p_missing_white_box",
+    "p_missing_valve_assembly"
+  ],
+  "bands_hz": {"primary": [5.0, 90.0], "sparse_diagnostic": [5.0, 35.0]},
+  "tap": {
+    "sample_rate_hz": 10000.0,
+    "window_s": 2.5,
+    "minimum_window_s": 0.75,
+    "next_event_guard_s": 0.05,
+    "window": "hann",
+    "detrend": "mean",
+    "frequency_resolution_hz": 0.4,
+    "saturation_reject_ms2": 883.0,
+    "peak_prominence_fraction": 0.08,
+    "minimum_peak_separation_hz": 1.5
+  },
+  "acoustic": {
+    "sample_rate_hz": 10000.0,
+    "welch_frame_s": 8.0,
+    "overlap_fraction": 0.5,
+    "window": "hann",
+    "detrend": "constant",
+    "frequency_resolution_hz": 0.125,
+    "forcing_color_sd_db": [1.5, 3.0, 6.0],
+    "admission_forcing_color_sd_db": 6.0,
+    "normalization": "subtract within-record mean log amplitude over 5-90 Hz"
+  },
+  "distance": {"relative_error_cap_percent": 10.0, "empty_set_cost_percent": 10.0},
+  "admission": {
+    "minimum_condition_families": 3,
+    "minimum_balanced_recovery": 0.70,
+    "minimum_signal_to_uncertainty": 2.0,
+    "minimum_pair_fraction_above_threshold": 0.80,
+    "null_quantile": 0.95,
+    "confidence_level": 0.95
+  },
+  "candidate_scalars": {
+    "b0_nominal": {"fix_feet": true, "updates": {}},
+    "b2_d43_demo": {"fix_feet": true, "updates": {"K_shield_att": 0.3, "K_att_ebox": 0.3, "K_att_ebox_rot": 3.0}},
+    "p_geometry_shield_t_half": {"fix_feet": true, "updates": {"K_shield_mem": 0.5, "K_shield_bend": 0.125, "M_m_shield": 0.5}},
+    "p_boundary_feet_springs": {"fix_feet": false, "updates": {"K_feet_springs": 1.0}},
+    "p_missing_white_box": {"fix_feet": true, "updates": {"K_att_wbox": 0.0, "M_m_wbox": 0.0}},
+    "p_missing_valve_assembly": {"fix_feet": true, "updates": {"K_valveframe": 0.0, "K_valve_mount": 0.0, "M_m_valveframe": 0.0, "M_m_valvemass": 0.0}}
+  }
+}

@@ -1,0 +1,1136 @@
+{
+  "per_fold": {
+    "fold_hold_interface": {
+      "B0": {
+        "held_out_loss_percent": 8.876266,
+        "theta_median": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reduced_exact_gap_percent": 0.0,
+        "missed_features": 7,
+        "extra_features": 6,
+        "coverage_90": 0.125,
+        "tau_fold_percent": 0.875767407190904
+      },
+      "B1": {
+        "held_out_loss_percent": 8.655003,
+        "theta_median": [
+          -0.1755,
+          -0.0272,
+          -0.0056,
+          0.007,
+          -0.034,
+          0.0356
+        ],
+        "reduced_exact_gap_percent": 0.0,
+        "missed_features": 7,
+        "extra_features": 6,
+        "coverage_90": 0.125,
+        "tau_fold_percent": 0.875767407190904
+      },
+      "B2": {
+        "held_out_loss_percent": 8.813614,
+        "theta_median": [
+          0.0387,
+          0.0114,
+          0.0211,
+          -0.0637,
+          -0.018,
+          0.0019
+        ],
+        "reduced_exact_gap_percent": 0.006187,
+        "missed_features": 7,
+        "extra_features": 8,
+        "coverage_90": 0.25,
+        "tau_fold_percent": 0.875767407190904
+      },
+      "M1_feet_boundary": {
+        "held_out_loss_percent": 8.631357,
+        "theta_median": [
+          -0.1674,
+          -0.0256,
+          -0.0077,
+          0.0049,
+          -0.0208,
+          0.0289
+        ],
+        "reduced_exact_gap_percent": 0.157058,
+        "missed_features": 7,
+        "extra_features": 6,
+        "coverage_90": 0.125,
+        "tau_fold_percent": 0.875767407190904
+      },
+      "M2_shield_connectivity": {
+        "held_out_loss_percent": 8.694331,
+        "theta_median": [
+          -0.1619,
+          -0.0295,
+          -0.0212,
+          0.0158,
+          -0.0292,
+          0.0368
+        ],
+        "reduced_exact_gap_percent": 0.0,
+        "missed_features": 7,
+        "extra_features": 6,
+        "coverage_90": 0.125,
+        "tau_fold_percent": 0.875767407190904
+      },
+      "N1_shield_t_half": {
+        "held_out_loss_percent": 8.175648,
+        "theta_median": [
+          0.2301,
+          0.0209,
+          0.0264,
+          -0.0201,
+          -0.0311,
+          -0.0082
+        ],
+        "reduced_exact_gap_percent": 0.0,
+        "missed_features": 6,
+        "extra_features": 9,
+        "coverage_90": 0.375,
+        "tau_fold_percent": 0.875767407190904
+      },
+      "N2_missing_white_box": {
+        "held_out_loss_percent": 8.670515,
+        "theta_median": [
+          -0.1644,
+          -0.0213,
+          -0.0072,
+          -0.0002,
+          -0.0438,
+          0.0341
+        ],
+        "reduced_exact_gap_percent": 0.0,
+        "missed_features": 7,
+        "extra_features": 6,
+        "coverage_90": 0.125,
+        "tau_fold_percent": 0.875767407190904
+      },
+      "N3_missing_valve_assembly": {
+        "held_out_loss_percent": 8.876266,
+        "theta_median": [
+          -0.0868,
+          0.007,
+          0.033,
+          -0.165,
+          -0.0132,
+          -0.027
+        ],
+        "reduced_exact_gap_percent": 0.345392,
+        "missed_features": 7,
+        "extra_features": 6,
+        "coverage_90": 0.375,
+        "tau_fold_percent": 0.875767407190904
+      }
+    },
+    "fold_hold_shield_mid": {
+      "B0": {
+        "held_out_loss_percent": 7.663734,
+        "theta_median": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reduced_exact_gap_percent": 0.0,
+        "missed_features": 19,
+        "extra_features": 6,
+        "coverage_90": 0.08,
+        "tau_fold_percent": 0.7846672866633909
+      },
+      "B1": {
+        "held_out_loss_percent": 8.197819,
+        "theta_median": [
+          0.2592,
+          -0.0095,
+          0.1162,
+          -0.1513,
+          0.0662,
+          0.0191
+        ],
+        "reduced_exact_gap_percent": 0.103377,
+        "missed_features": 20,
+        "extra_features": 17,
+        "coverage_90": 0.16,
+        "tau_fold_percent": 0.7846672866633909
+      },
+      "B2": {
+        "held_out_loss_percent": 8.574663,
+        "theta_median": [
+          0.0601,
+          0.0222,
+          0.1353,
+          -0.1616,
+          -0.002,
+          -0.0087
+        ],
+        "reduced_exact_gap_percent": 0.283002,
+        "missed_features": 24,
+        "extra_features": 11,
+        "coverage_90": 0.04,
+        "tau_fold_percent": 0.7846672866633909
+      },
+      "M1_feet_boundary": {
+        "held_out_loss_percent": 8.277152,
+        "theta_median": [
+          0.2493,
+          -0.0228,
+          0.1236,
+          -0.1551,
+          0.0291,
+          0.0256
+        ],
+        "reduced_exact_gap_percent": 0.167176,
+        "missed_features": 21,
+        "extra_features": 17,
+        "coverage_90": 0.2,
+        "tau_fold_percent": 0.7846672866633909
+      },
+      "M2_shield_connectivity": {
+        "held_out_loss_percent": 7.949696,
+        "theta_median": [
+          0.2868,
+          -0.008,
+          0.1067,
+          -0.1333,
+          0.056,
+          0.0253
+        ],
+        "reduced_exact_gap_percent": 0.127512,
+        "missed_features": 20,
+        "extra_features": 14,
+        "coverage_90": 0.12,
+        "tau_fold_percent": 0.7846672866633909
+      },
+      "N1_shield_t_half": {
+        "held_out_loss_percent": 5.69514,
+        "theta_median": [
+          0.2347,
+          0.0608,
+          0.1536,
+          -0.1426,
+          0.0531,
+          0.0126
+        ],
+        "reduced_exact_gap_percent": 0.233457,
+        "missed_features": 15,
+        "extra_features": 13,
+        "coverage_90": 0.4,
+        "tau_fold_percent": 0.7846672866633909
+      },
+      "N2_missing_white_box": {
+        "held_out_loss_percent": 8.197819,
+        "theta_median": [
+          0.2568,
+          -0.0273,
+          0.117,
+          -0.1504,
+          0.0212,
+          0.0271
+        ],
+        "reduced_exact_gap_percent": 0.090118,
+        "missed_features": 20,
+        "extra_features": 17,
+        "coverage_90": 0.2,
+        "tau_fold_percent": 0.7846672866633909
+      },
+      "N3_missing_valve_assembly": {
+        "held_out_loss_percent": 8.077081,
+        "theta_median": [
+          0.0531,
+          0.0205,
+          0.0377,
+          -0.2399,
+          -0.0179,
+          -0.0456
+        ],
+        "reduced_exact_gap_percent": 0.124952,
+        "missed_features": 20,
+        "extra_features": 10,
+        "coverage_90": 0.24,
+        "tau_fold_percent": 0.7846672866633909
+      }
+    },
+    "fold_hold_top_left": {
+      "B0": {
+        "held_out_loss_percent": 7.865023,
+        "theta_median": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reduced_exact_gap_percent": 0.0,
+        "missed_features": 17,
+        "extra_features": 8,
+        "coverage_90": 0.041666666666666664,
+        "tau_fold_percent": 0.807137615921561
+      },
+      "B1": {
+        "held_out_loss_percent": 8.340041,
+        "theta_median": [
+          0.018,
+          -0.0118,
+          0.137,
+          -0.1342,
+          0.0201,
+          0.0006
+        ],
+        "reduced_exact_gap_percent": 0.218217,
+        "missed_features": 20,
+        "extra_features": 10,
+        "coverage_90": 0.16666666666666666,
+        "tau_fold_percent": 0.807137615921561
+      },
+      "B2": {
+        "held_out_loss_percent": 7.411255,
+        "theta_median": [
+          0.026,
+          0.0363,
+          0.1403,
+          -0.1558,
+          -0.0162,
+          -0.0087
+        ],
+        "reduced_exact_gap_percent": 0.241072,
+        "missed_features": 20,
+        "extra_features": 11,
+        "coverage_90": 0.16666666666666666,
+        "tau_fold_percent": 0.807137615921561
+      },
+      "M1_feet_boundary": {
+        "held_out_loss_percent": 8.011537,
+        "theta_median": [
+          -0.0747,
+          -0.0078,
+          0.1461,
+          -0.1345,
+          -0.0105,
+          -0.0103
+        ],
+        "reduced_exact_gap_percent": 0.173531,
+        "missed_features": 18,
+        "extra_features": 8,
+        "coverage_90": 0.16666666666666666,
+        "tau_fold_percent": 0.807137615921561
+      },
+      "M2_shield_connectivity": {
+        "held_out_loss_percent": 7.433891,
+        "theta_median": [
+          0.2865,
+          -0.0214,
+          0.1163,
+          -0.1272,
+          0.003,
+          -0.0007
+        ],
+        "reduced_exact_gap_percent": 0.169258,
+        "missed_features": 19,
+        "extra_features": 16,
+        "coverage_90": 0.16666666666666666,
+        "tau_fold_percent": 0.807137615921561
+      },
+      "N1_shield_t_half": {
+        "held_out_loss_percent": 7.264467,
+        "theta_median": [
+          0.2647,
+          0.0371,
+          0.1426,
+          -0.1263,
+          0.0615,
+          -0.0009
+        ],
+        "reduced_exact_gap_percent": 0.167859,
+        "missed_features": 19,
+        "extra_features": 12,
+        "coverage_90": 0.25,
+        "tau_fold_percent": 0.807137615921561
+      },
+      "N2_missing_white_box": {
+        "held_out_loss_percent": 7.94619,
+        "theta_median": [
+          -0.0008,
+          -0.0346,
+          0.143,
+          -0.15,
+          -0.0177,
+          0.0191
+        ],
+        "reduced_exact_gap_percent": 0.260949,
+        "missed_features": 19,
+        "extra_features": 10,
+        "coverage_90": 0.16666666666666666,
+        "tau_fold_percent": 0.807137615921561
+      },
+      "N3_missing_valve_assembly": {
+        "held_out_loss_percent": 7.23755,
+        "theta_median": [
+          -0.1243,
+          0.0006,
+          0.0977,
+          -0.2274,
+          0.0191,
+          -0.0156
+        ],
+        "reduced_exact_gap_percent": 0.52913,
+        "missed_features": 18,
+        "extra_features": 9,
+        "coverage_90": 0.25,
+        "tau_fold_percent": 0.807137615921561
+      }
+    },
+    "fold_hold_box": {
+      "B0": {
+        "held_out_loss_percent": 7.956051,
+        "theta_median": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reduced_exact_gap_percent": 0.0,
+        "missed_features": 11,
+        "extra_features": 6,
+        "coverage_90": 0.14285714285714285,
+        "tau_fold_percent": 0.7171801071
+      },
+      "B1": {
+        "held_out_loss_percent": 6.677249,
+        "theta_median": [
+          0.0574,
+          0.0477,
+          0.1331,
+          -0.1694,
+          -0.0001,
+          0.0081
+        ],
+        "reduced_exact_gap_percent": 0.262057,
+        "missed_features": 9,
+        "extra_features": 6,
+        "coverage_90": 0.14285714285714285,
+        "tau_fold_percent": 0.7171801071
+      },
+      "B2": {
+        "held_out_loss_percent": 5.03197,
+        "theta_median": [
+          0.0414,
+          0.017,
+          0.1414,
+          -0.1646,
+          -0.0144,
+          0.0269
+        ],
+        "reduced_exact_gap_percent": 0.516234,
+        "missed_features": 5,
+        "extra_features": 6,
+        "coverage_90": 0.35714285714285715,
+        "tau_fold_percent": 0.7171801071
+      },
+      "M1_feet_boundary": {
+        "held_out_loss_percent": 6.840942,
+        "theta_median": [
+          0.0534,
+          0.0366,
+          0.1323,
+          -0.1683,
+          0.0027,
+          0.0061
+        ],
+        "reduced_exact_gap_percent": 0.515423,
+        "missed_features": 9,
+        "extra_features": 6,
+        "coverage_90": 0.21428571428571427,
+        "tau_fold_percent": 0.7171801071
+      },
+      "M2_shield_connectivity": {
+        "held_out_loss_percent": 6.840942,
+        "theta_median": [
+          0.0541,
+          0.0107,
+          0.1438,
+          -0.1817,
+          -0.0061,
+          0.014
+        ],
+        "reduced_exact_gap_percent": 0.222568,
+        "missed_features": 9,
+        "extra_features": 6,
+        "coverage_90": 0.21428571428571427,
+        "tau_fold_percent": 0.7171801071
+      },
+      "N1_shield_t_half": {
+        "held_out_loss_percent": 5.558882,
+        "theta_median": [
+          0.2861,
+          0.0025,
+          0.1373,
+          -0.1285,
+          0.0657,
+          -0.0194
+        ],
+        "reduced_exact_gap_percent": 0.190937,
+        "missed_features": 10,
+        "extra_features": 1,
+        "coverage_90": 0.14285714285714285,
+        "tau_fold_percent": 0.7171801071
+      },
+      "N2_missing_white_box": {
+        "held_out_loss_percent": 6.742651,
+        "theta_median": [
+          0.0562,
+          0.0185,
+          0.1368,
+          -0.1799,
+          0.0004,
+          0.0083
+        ],
+        "reduced_exact_gap_percent": 0.656649,
+        "missed_features": 9,
+        "extra_features": 6,
+        "coverage_90": 0.35714285714285715,
+        "tau_fold_percent": 0.7171801071
+      },
+      "N3_missing_valve_assembly": {
+        "held_out_loss_percent": 7.72078,
+        "theta_median": [
+          -0.0709,
+          0.0005,
+          0.0326,
+          -0.2617,
+          0.014,
+          -0.0241
+        ],
+        "reduced_exact_gap_percent": 0.317052,
+        "missed_features": 11,
+        "extra_features": 8,
+        "coverage_90": 0.21428571428571427,
+        "tau_fold_percent": 0.7171801071
+      }
+    },
+    "fold_hold_valve": {
+      "B0": {
+        "held_out_loss_percent": 4.545455,
+        "theta_median": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "reduced_exact_gap_percent": 0.0,
+        "missed_features": 10,
+        "extra_features": 0,
+        "coverage_90": 0.09090909090909091,
+        "tau_fold_percent": 0.7171801071
+      },
+      "B1": {
+        "held_out_loss_percent": 5.656772,
+        "theta_median": [
+          0.0217,
+          0.0176,
+          0.1317,
+          -0.1878,
+          0.0137,
+          -0.0251
+        ],
+        "reduced_exact_gap_percent": 0.259333,
+        "missed_features": 10,
+        "extra_features": 0,
+        "coverage_90": 0.09090909090909091,
+        "tau_fold_percent": 0.7171801071
+      },
+      "B2": {
+        "held_out_loss_percent": 5.941142,
+        "theta_median": [
+          0.0273,
+          0.0653,
+          0.1191,
+          -0.2024,
+          0.0091,
+          -0.0079
+        ],
+        "reduced_exact_gap_percent": 0.30302,
+        "missed_features": 10,
+        "extra_features": 0,
+        "coverage_90": 0.09090909090909091,
+        "tau_fold_percent": 0.7171801071
+      },
+      "M1_feet_boundary": {
+        "held_out_loss_percent": 5.941142,
+        "theta_median": [
+          -0.1231,
+          0.031,
+          0.1365,
+          -0.2015,
+          0.0177,
+          -0.032
+        ],
+        "reduced_exact_gap_percent": 0.778892,
+        "missed_features": 10,
+        "extra_features": 0,
+        "coverage_90": 0.09090909090909091,
+        "tau_fold_percent": 0.7171801071
+      },
+      "M2_shield_connectivity": {
+        "held_out_loss_percent": 5.656772,
+        "theta_median": [
+          0.0632,
+          0.0028,
+          0.1186,
+          -0.1771,
+          0.0016,
+          0.0061
+        ],
+        "reduced_exact_gap_percent": 0.259678,
+        "missed_features": 10,
+        "extra_features": 0,
+        "coverage_90": 0.09090909090909091,
+        "tau_fold_percent": 0.7171801071
+      },
+      "N1_shield_t_half": {
+        "held_out_loss_percent": 5.375058,
+        "theta_median": [
+          0.2781,
+          0.0197,
+          0.1329,
+          -0.1569,
+          0.0618,
+          0.0058
+        ],
+        "reduced_exact_gap_percent": 0.309326,
+        "missed_features": 10,
+        "extra_features": 0,
+        "coverage_90": 0.09090909090909091,
+        "tau_fold_percent": 0.7171801071
+      },
+      "N2_missing_white_box": {
+        "held_out_loss_percent": 5.656772,
+        "theta_median": [
+          0.0224,
+          0.0269,
+          0.1337,
+          -0.2009,
+          -0.0154,
+          -0.0128
+        ],
+        "reduced_exact_gap_percent": 0.36468,
+        "missed_features": 10,
+        "extra_features": 0,
+        "coverage_90": 0.09090909090909091,
+        "tau_fold_percent": 0.7171801071
+      },
+      "N3_missing_valve_assembly": {
+        "held_out_loss_percent": 10.0,
+        "theta_median": [
+          -0.1489,
+          0.0082,
+          0.065,
+          -0.245,
+          0.022,
+          -0.067
+        ],
+        "reduced_exact_gap_percent": 0.287416,
+        "missed_features": 11,
+        "extra_features": 0,
+        "coverage_90": 0.0,
+        "tau_fold_percent": 0.7171801071
+      }
+    }
+  },
+  "pair_differences_vs_controls": {
+    "B0": {
+      "vs_B1": {
+        "fold_hold_interface": {
+          "mean": -0.234683,
+          "se": 0.001105
+        },
+        "fold_hold_shield_mid": {
+          "mean": 0.490342,
+          "se": 0.007728
+        },
+        "fold_hold_top_left": {
+          "mean": 0.504153,
+          "se": 0.002463
+        },
+        "fold_hold_box": {
+          "mean": -1.275898,
+          "se": 0.005746
+        },
+        "fold_hold_valve": {
+          "mean": 1.113355,
+          "se": 0.000294
+        }
+      },
+      "vs_B2": {
+        "fold_hold_interface": {
+          "mean": -0.062652,
+          "se": 0.0
+        },
+        "fold_hold_shield_mid": {
+          "mean": 0.848015,
+          "se": 0.007218
+        },
+        "fold_hold_top_left": {
+          "mean": -0.340996,
+          "se": 0.007968
+        },
+        "fold_hold_box": {
+          "mean": -2.671247,
+          "se": 0.011143
+        },
+        "fold_hold_valve": {
+          "mean": 1.398235,
+          "se": 0.000368
+        }
+      }
+    },
+    "B1": {
+      "vs_B0": {
+        "fold_hold_interface": {
+          "mean": 0.234683,
+          "se": 0.001105
+        },
+        "fold_hold_shield_mid": {
+          "mean": -0.490342,
+          "se": 0.007728
+        },
+        "fold_hold_top_left": {
+          "mean": -0.504153,
+          "se": 0.002463
+        },
+        "fold_hold_box": {
+          "mean": 1.275898,
+          "se": 0.005746
+        },
+        "fold_hold_valve": {
+          "mean": -1.113355,
+          "se": 0.000294
+        }
+      },
+      "vs_B2": {
+        "fold_hold_interface": {
+          "mean": 0.172031,
+          "se": 0.001105
+        },
+        "fold_hold_shield_mid": {
+          "mean": 0.357673,
+          "se": 0.010781
+        },
+        "fold_hold_top_left": {
+          "mean": -0.845148,
+          "se": 0.005638
+        },
+        "fold_hold_box": {
+          "mean": -1.395349,
+          "se": 0.011291
+        },
+        "fold_hold_valve": {
+          "mean": 0.28488,
+          "se": 7.4e-05
+        }
+      }
+    },
+    "B2": {
+      "vs_B0": {
+        "fold_hold_interface": {
+          "mean": 0.062652,
+          "se": 0.0
+        },
+        "fold_hold_shield_mid": {
+          "mean": -0.848015,
+          "se": 0.007218
+        },
+        "fold_hold_top_left": {
+          "mean": 0.340996,
+          "se": 0.007968
+        },
+        "fold_hold_box": {
+          "mean": 2.671247,
+          "se": 0.011143
+        },
+        "fold_hold_valve": {
+          "mean": -1.398235,
+          "se": 0.000368
+        }
+      },
+      "vs_B1": {
+        "fold_hold_interface": {
+          "mean": -0.172031,
+          "se": 0.001105
+        },
+        "fold_hold_shield_mid": {
+          "mean": -0.357673,
+          "se": 0.010781
+        },
+        "fold_hold_top_left": {
+          "mean": 0.845148,
+          "se": 0.005638
+        },
+        "fold_hold_box": {
+          "mean": 1.395349,
+          "se": 0.011291
+        },
+        "fold_hold_valve": {
+          "mean": -0.28488,
+          "se": 7.4e-05
+        }
+      }
+    },
+    "M1_feet_boundary": {
+      "vs_B0": {
+        "fold_hold_interface": {
+          "mean": 0.255474,
+          "se": 0.00087
+        },
+        "fold_hold_shield_mid": {
+          "mean": -0.574243,
+          "se": 0.007018
+        },
+        "fold_hold_top_left": {
+          "mean": -0.135183,
+          "se": 0.001308
+        },
+        "fold_hold_box": {
+          "mean": 1.128722,
+          "se": 0.005672
+        },
+        "fold_hold_valve": {
+          "mean": -1.398235,
+          "se": 0.000368
+        }
+      },
+      "vs_B1": {
+        "fold_hold_interface": {
+          "mean": 0.020791,
+          "se": 0.000235
+        },
+        "fold_hold_shield_mid": {
+          "mean": -0.083901,
+          "se": 0.001036
+        },
+        "fold_hold_top_left": {
+          "mean": 0.36897,
+          "se": 0.003548
+        },
+        "fold_hold_box": {
+          "mean": -0.147176,
+          "se": 0.000689
+        },
+        "fold_hold_valve": {
+          "mean": -0.28488,
+          "se": 7.4e-05
+        }
+      },
+      "vs_B2": {
+        "fold_hold_interface": {
+          "mean": 0.192822,
+          "se": 0.00087
+        },
+        "fold_hold_shield_mid": {
+          "mean": 0.273772,
+          "se": 0.01027
+        },
+        "fold_hold_top_left": {
+          "mean": -0.476179,
+          "se": 0.009097
+        },
+        "fold_hold_box": {
+          "mean": -1.542525,
+          "se": 0.011531
+        },
+        "fold_hold_valve": {
+          "mean": 0.0,
+          "se": 0.0
+        }
+      }
+    },
+    "M2_shield_connectivity": {
+      "vs_B0": {
+        "fold_hold_interface": {
+          "mean": 0.1925,
+          "se": 0.00087
+        },
+        "fold_hold_shield_mid": {
+          "mean": -0.302048,
+          "se": 0.009501
+        },
+        "fold_hold_top_left": {
+          "mean": 0.387246,
+          "se": 0.010338
+        },
+        "fold_hold_box": {
+          "mean": 1.046273,
+          "se": 0.003814
+        },
+        "fold_hold_valve": {
+          "mean": -1.113355,
+          "se": 0.000294
+        }
+      },
+      "vs_B1": {
+        "fold_hold_interface": {
+          "mean": -0.042183,
+          "se": 0.000235
+        },
+        "fold_hold_shield_mid": {
+          "mean": 0.188295,
+          "se": 0.004988
+        },
+        "fold_hold_top_left": {
+          "mean": 0.891398,
+          "se": 0.008543
+        },
+        "fold_hold_box": {
+          "mean": -0.229625,
+          "se": 0.005657
+        },
+        "fold_hold_valve": {
+          "mean": 0.0,
+          "se": 0.0
+        }
+      },
+      "vs_B2": {
+        "fold_hold_interface": {
+          "mean": 0.129848,
+          "se": 0.00087
+        },
+        "fold_hold_shield_mid": {
+          "mean": 0.545967,
+          "se": 0.013421
+        },
+        "fold_hold_top_left": {
+          "mean": 0.04625,
+          "se": 0.00653
+        },
+        "fold_hold_box": {
+          "mean": -1.624974,
+          "se": 0.007895
+        },
+        "fold_hold_valve": {
+          "mean": 0.28488,
+          "se": 7.4e-05
+        }
+      }
+    },
+    "N1_shield_t_half": {
+      "vs_B0": {
+        "fold_hold_interface": {
+          "mean": 0.618366,
+          "se": 0.006771
+        },
+        "fold_hold_shield_mid": {
+          "mean": 1.98611,
+          "se": 0.006365
+        },
+        "fold_hold_top_left": {
+          "mean": 0.673836,
+          "se": 0.0063
+        },
+        "fold_hold_box": {
+          "mean": 2.266074,
+          "se": 0.014515
+        },
+        "fold_hold_valve": {
+          "mean": -0.831131,
+          "se": 0.000221
+        }
+      },
+      "vs_B1": {
+        "fold_hold_interface": {
+          "mean": 0.383683,
+          "se": 0.007876
+        },
+        "fold_hold_shield_mid": {
+          "mean": 2.476452,
+          "se": 0.007584
+        },
+        "fold_hold_top_left": {
+          "mean": 1.177988,
+          "se": 0.007743
+        },
+        "fold_hold_box": {
+          "mean": 0.990176,
+          "se": 0.016862
+        },
+        "fold_hold_valve": {
+          "mean": 0.282224,
+          "se": 7.4e-05
+        }
+      },
+      "vs_B2": {
+        "fold_hold_interface": {
+          "mean": 0.555714,
+          "se": 0.006771
+        },
+        "fold_hold_shield_mid": {
+          "mean": 2.834125,
+          "se": 0.00816
+        },
+        "fold_hold_top_left": {
+          "mean": 0.33284,
+          "se": 0.012347
+        },
+        "fold_hold_box": {
+          "mean": -0.405172,
+          "se": 0.015849
+        },
+        "fold_hold_valve": {
+          "mean": 0.567103,
+          "se": 0.000147
+        }
+      }
+    },
+    "N2_missing_white_box": {
+      "vs_B0": {
+        "fold_hold_interface": {
+          "mean": 0.21346,
+          "se": 0.000635
+        },
+        "fold_hold_shield_mid": {
+          "mean": -0.490342,
+          "se": 0.007728
+        },
+        "fold_hold_top_left": {
+          "mean": -0.141046,
+          "se": 0.004486
+        },
+        "fold_hold_box": {
+          "mean": 1.216399,
+          "se": 0.005649
+        },
+        "fold_hold_valve": {
+          "mean": -1.113355,
+          "se": 0.000294
+        }
+      },
+      "vs_B1": {
+        "fold_hold_interface": {
+          "mean": -0.021223,
+          "se": 0.00047
+        },
+        "fold_hold_shield_mid": {
+          "mean": 0.0,
+          "se": 0.0
+        },
+        "fold_hold_top_left": {
+          "mean": 0.363106,
+          "se": 0.0028
+        },
+        "fold_hold_box": {
+          "mean": -0.059499,
+          "se": 0.000348
+        },
+        "fold_hold_valve": {
+          "mean": 0.0,
+          "se": 0.0
+        }
+      },
+      "vs_B2": {
+        "fold_hold_interface": {
+          "mean": 0.150808,
+          "se": 0.000635
+        },
+        "fold_hold_shield_mid": {
+          "mean": 0.357673,
+          "se": 0.010781
+        },
+        "fold_hold_top_left": {
+          "mean": -0.482042,
+          "se": 0.004998
+        },
+        "fold_hold_box": {
+          "mean": -1.454848,
+          "se": 0.011282
+        },
+        "fold_hold_valve": {
+          "mean": 0.28488,
+          "se": 7.4e-05
+        }
+      }
+    },
+    "N3_missing_valve_assembly": {
+      "vs_B0": {
+        "fold_hold_interface": {
+          "mean": 0.0,
+          "se": 0.0
+        },
+        "fold_hold_shield_mid": {
+          "mean": -0.390206,
+          "se": 0.002453
+        },
+        "fold_hold_top_left": {
+          "mean": 0.613309,
+          "se": 0.003708
+        },
+        "fold_hold_box": {
+          "mean": 0.475991,
+          "se": 0.016973
+        },
+        "fold_hold_valve": {
+          "mean": -5.464735,
+          "se": 0.001472
+        }
+      },
+      "vs_B1": {
+        "fold_hold_interface": {
+          "mean": -0.234683,
+          "se": 0.001105
+        },
+        "fold_hold_shield_mid": {
+          "mean": 0.100136,
+          "se": 0.008158
+        },
+        "fold_hold_top_left": {
+          "mean": 1.117461,
+          "se": 0.005088
+        },
+        "fold_hold_box": {
+          "mean": -0.799907,
+          "se": 0.018861
+        },
+        "fold_hold_valve": {
+          "mean": -4.35138,
+          "se": 0.001177
+        }
+      },
+      "vs_B2": {
+        "fold_hold_interface": {
+          "mean": -0.062652,
+          "se": 0.0
+        },
+        "fold_hold_shield_mid": {
+          "mean": 0.457809,
+          "se": 0.005078
+        },
+        "fold_hold_top_left": {
+          "mean": 0.272313,
+          "se": 0.010041
+        },
+        "fold_hold_box": {
+          "mean": -2.195255,
+          "se": 0.020621
+        },
+        "fold_hold_valve": {
+          "mean": -4.0665,
+          "se": 0.001104
+        }
+      }
+    }
+  },
+  "definition_missed_extra": "count at half-cap 5% directional distance",
+  "calibration_point": "pooled 3-seed posterior median (exact candidate-own solve)"
+}

@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-07-20T19:21:47.261217+00:00",
+  "harness_source": "docs/lab/mpl_agentic_remodel_bayes_harness",
+  "files_sha256": {
+    "RUNNER_PROMPT.md": "baf07f6c658d896904f8bcff875d017aa532b4ad22a4a4e15299f4f0aa20fbef",
+    "RUN_STATE.json": "e6196af178a5186677518fa2113a62f28ea90f59c306a6be3ee87f2352e67446",
+    "schemas/candidate.schema.json": "137639ee128d123b425da8a47280c9512a1ff923311c5a29f3f125c4ba8d671a",
+    "schemas/condition.schema.json": "c9530ca9e8f2e5b783168820732398c016995e4367298789461fd9219af642e5",
+    "schemas/evaluation.schema.json": "bfb9024290e164106761087bdb274d1bce829b2eda7c756038b28ca016ecd1ce",
+    "schemas/run_state.schema.json": "fe4e296791ffbfa8cecbe4677e95982056555baf48d08eb80d52720756412bdc"
+  },
+  "science_run": false
+}

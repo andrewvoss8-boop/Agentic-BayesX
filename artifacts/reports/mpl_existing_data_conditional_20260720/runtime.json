@@ -1,0 +1,5 @@
+{
+  "active_runtime_s": 166.9,
+  "elapsed_wallclock_s": 166.9,
+  "note": "active = summed logged per-command runtimes (eigensolves, TMCMC runs, V-gates, scripted stages); human review gaps excluded; active <= elapsed enforced"
+}

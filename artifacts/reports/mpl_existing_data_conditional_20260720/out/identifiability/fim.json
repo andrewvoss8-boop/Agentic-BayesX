@@ -1,0 +1,1350 @@
+{
+  "evaluated_at_realized_discrepancy_floor": true,
+  "definition": "J^T Sigma^-1 J; J from first-order eigenvalue sensitivity of matched training features; Sigma = (tau_fold/100 * f)^2 per feature; theta = log multipliers at theta=0",
+  "eigenvalues": {
+    "fold_hold_interface": [
+      37697.1464151349,
+      12301.753031061779,
+      1187.0904055862104,
+      13.353227042544443,
+      0.06615141867788539,
+      0.021372419951447088
+    ],
+    "fold_hold_shield_mid": [
+      35787.555604635316,
+      14049.281442310126,
+      1418.3460975645708,
+      16.988315582810145,
+      0.07771975855797984,
+      0.01981081436425447
+    ],
+    "fold_hold_top_left": [
+      40077.01157668842,
+      11061.125255552835,
+      924.349611357306,
+      1.6740495544608696,
+      0.01528393821884126,
+      0.004745909678492615
+    ],
+    "fold_hold_box": [
+      44491.086812081994,
+      13859.245120875159,
+      2023.976122550075,
+      21.219433088815276,
+      0.08562899523991632,
+      0.02389929183180781
+    ],
+    "fold_hold_valve": [
+      62834.43570047601,
+      20831.38591707759,
+      2300.494094877923,
+      21.458166012274244,
+      0.10705672833528182,
+      0.0324596781495682
+    ]
+  },
+  "n_combinations_above_prior_precision": {
+    "fold_hold_interface": 3,
+    "fold_hold_shield_mid": 3,
+    "fold_hold_top_left": 3,
+    "fold_hold_box": 3,
+    "fold_hold_valve": 3
+  },
+  "per_fold": {
+    "fold_hold_interface": {
+      "n_features": 33,
+      "n_combinations_above_prior_precision": 3,
+      "eigenvalues": [
+        37697.1464151349,
+        12301.753031061779,
+        1187.0904055862104,
+        13.353227042544443,
+        0.06615141867788539,
+        0.021372419951447088
+      ],
+      "combinations": [
+        {
+          "eigenvalue": 37697.1464151349,
+          "clears_prior_precision": true,
+          "mix": {
+            "K_shield_bend": -0.927,
+            "K_shield_mem": -0.0032,
+            "K_beam_wall": -0.2203,
+            "K_beam_rest": -0.2998,
+            "K_plate_bend": -0.0003,
+            "K_bush_joints": -0.048
+          }
+        },
+        {
+          "eigenvalue": 12301.753031061779,
+          "clears_prior_precision": true,
+          "mix": {
+            "K_shield_bend": -0.3717,
+            "K_shield_mem": 0.0009,
+            "K_beam_wall": 0.4295,
+            "K_beam_rest": 0.8133,
+            "K_plate_bend": 0.0016,
+            "K_bush_joints": 0.1263
+          }
+        },
+        {
+          "eigenvalue": 1187.0904055862104,
+          "clears_prior_precision": true,
+          "mix": {
+            "K_shield_bend": 0.0509,
+            "K_shield_mem": -0.0007,
+            "K_beam_wall": -0.8736,
+            "K_beam_rest": 0.484,
+            "K_plate_bend": -0.0011,
+            "K_bush_joints": 0.0036
+          }
+        },
+        {
+          "eigenvalue": 13.353227042544443,
+          "clears_prior_precision": false,
+          "mix": {
+            "K_shield_bend": -0.0022,
+            "K_shield_mem": -0.0235,
+            "K_beam_wall": 0.0623,
+            "K_beam_rest": 0.12,
+            "K_plate_bend": -0.01,
+            "K_bush_joints": -0.9905
+          }
+        },
+        {
+          "eigenvalue": 0.06615141867788539,
+          "clears_prior_precision": false,
+          "mix": {
+            "K_shield_bend": -0.002,
+            "K_shield_mem": 0.6819,
+            "K_beam_wall": 0.0006,
+            "K_beam_rest": 0.0007,
+            "K_plate_bend": -0.7314,
+            "K_bush_joints": -0.0086
+          }
+        },
+        {
+          "eigenvalue": 0.021372419951447088,
+          "clears_prior_precision": false,
+          "mix": {
+            "K_shield_bend": -0.0017,
+            "K_shield_mem": 0.7311,
+            "K_beam_wall": -0.0009,
+            "K_beam_rest": 0.0013,
+            "K_plate_bend": 0.6819,
+            "K_bush_joints": -0.0241
+          }
+        }
+      ],
+      "prior_precision": 69.44444444444444,
+      "tau_percent": 0.875767407190904,
+      "feature_mode_map": [
+        {
+          "path": "shield__interface",
+          "feature_hz": 34.4,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "shield__interface",
+          "feature_hz": 68.8,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "shield__shield",
+          "feature_hz": 13.6,
+          "matched_mode_hz": 13.511
+        },
+        {
+          "path": "shield__shield",
+          "feature_hz": 37.2,
+          "matched_mode_hz": 37.222
+        },
+        {
+          "path": "shield__shield",
+          "feature_hz": 66.8,
+          "matched_mode_hz": 66.837
+        },
+        {
+          "path": "shield__engine",
+          "feature_hz": 36.8,
+          "matched_mode_hz": 37.222
+        },
+        {
+          "path": "shield__engine",
+          "feature_hz": 68.8,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "shield__engine",
+          "feature_hz": 80.4,
+          "matched_mode_hz": 79.815
+        },
+        {
+          "path": "shield__top_left",
+          "feature_hz": 34.4,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "shield__top_left",
+          "feature_hz": 48.4,
+          "matched_mode_hz": 49.136
+        },
+        {
+          "path": "shield__top_left",
+          "feature_hz": 68.4,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "top_left__interface",
+          "feature_hz": 34.0,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "top_left__interface",
+          "feature_hz": 69.6,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "top_left__shield",
+          "feature_hz": 34.4,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "top_left__shield",
+          "feature_hz": 48.4,
+          "matched_mode_hz": 49.136
+        },
+        {
+          "path": "top_left__shield",
+          "feature_hz": 68.4,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "top_left__engine",
+          "feature_hz": 34.4,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "top_left__engine",
+          "feature_hz": 70.0,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "top_left__engine",
+          "feature_hz": 79.2,
+          "matched_mode_hz": 79.815
+        },
+        {
+          "path": "top_left__top_left",
+          "feature_hz": 34.0,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "top_left__top_left",
+          "feature_hz": 46.8,
+          "matched_mode_hz": 47.274
+        },
+        {
+          "path": "top_left__top_left",
+          "feature_hz": 53.2,
+          "matched_mode_hz": 53.317
+        },
+        {
+          "path": "top_left__top_left",
+          "feature_hz": 69.2,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "top_left__top_left",
+          "feature_hz": 88.4,
+          "matched_mode_hz": 88.948
+        },
+        {
+          "path": "box_left__engine",
+          "feature_hz": 13.6,
+          "matched_mode_hz": 13.511
+        },
+        {
+          "path": "box_left__engine",
+          "feature_hz": 36.8,
+          "matched_mode_hz": 37.222
+        },
+        {
+          "path": "box_left__engine",
+          "feature_hz": 45.6,
+          "matched_mode_hz": 45.334
+        },
+        {
+          "path": "box_left__engine",
+          "feature_hz": 79.2,
+          "matched_mode_hz": 79.815
+        },
+        {
+          "path": "box_right__engine",
+          "feature_hz": 13.6,
+          "matched_mode_hz": 13.511
+        },
+        {
+          "path": "box_right__engine",
+          "feature_hz": 36.8,
+          "matched_mode_hz": 37.222
+        },
+        {
+          "path": "box_right__engine",
+          "feature_hz": 45.6,
+          "matched_mode_hz": 45.334
+        },
+        {
+          "path": "box_right__engine",
+          "feature_hz": 79.2,
+          "matched_mode_hz": 79.815
+        },
+        {
+          "path": "valve__engine",
+          "feature_hz": 80.0,
+          "matched_mode_hz": 79.815
+        }
+      ]
+    },
+    "fold_hold_shield_mid": {
+      "n_features": 29,
+      "n_combinations_above_prior_precision": 3,
+      "eigenvalues": [
+        35787.555604635316,
+        14049.281442310126,
+        1418.3460975645708,
+        16.988315582810145,
+        0.07771975855797984,
+        0.01981081436425447
+      ],
+      "combinations": [
+        {
+          "eigenvalue": 35787.555604635316,
+          "clears_prior_precision": true,
+          "mix": {
+            "K_shield_bend": -0.8324,
+            "K_shield_mem": -0.0034,
+            "K_beam_wall": -0.3165,
+            "K_beam_rest": -0.4491,
+            "K_plate_bend": -0.0006,
+            "K_bush_joints": -0.0716
+          }
+        },
+        {
+          "eigenvalue": 14049.281442310126,
+          "clears_prior_precision": true,
+          "mix": {
+            "K_shield_bend": -0.5479,
+            "K_shield_mem": 0.0002,
+            "K_beam_wall": 0.3477,
+            "K_beam_rest": 0.7524,
+            "K_plate_bend": 0.0015,
+            "K_bush_joints": 0.1134
+          }
+        },
+        {
+          "eigenvalue": 1418.3460975645708,
+          "clears_prior_precision": true,
+          "mix": {
+            "K_shield_bend": 0.0828,
+            "K_shield_mem": -0.0007,
+            "K_beam_wall": -0.8803,
+            "K_beam_rest": 0.4672,
+            "K_plate_bend": -0.0014,
+            "K_bush_joints": -0.0012
+          }
+        },
+        {
+          "eigenvalue": 16.988315582810145,
+          "clears_prior_precision": false,
+          "mix": {
+            "K_shield_bend": -0.0026,
+            "K_shield_mem": -0.0241,
+            "K_beam_wall": 0.0638,
+            "K_beam_rest": 0.1179,
+            "K_plate_bend": -0.0111,
+            "K_bush_joints": -0.9906
+          }
+        },
+        {
+          "eigenvalue": 0.07771975855797984,
+          "clears_prior_precision": false,
+          "mix": {
+            "K_shield_bend": -0.002,
+            "K_shield_mem": 0.6056,
+            "K_beam_wall": 0.0008,
+            "K_beam_rest": 0.0004,
+            "K_plate_bend": -0.7958,
+            "K_bush_joints": -0.0057
+          }
+        },
+        {
+          "eigenvalue": 0.01981081436425447,
+          "clears_prior_precision": false,
+          "mix": {
+            "K_shield_bend": -0.0019,
+            "K_shield_mem": 0.7954,
+            "K_beam_wall": -0.0009,
+            "K_beam_rest": 0.0016,
+            "K_plate_bend": 0.6055,
+            "K_bush_joints": -0.026
+          }
+        }
+      ],
+      "prior_precision": 69.44444444444444,
+      "tau_percent": 0.7846672866633909,
+      "feature_mode_map": [
+        {
+          "path": "interface__interface",
+          "feature_hz": 69.6,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "interface__engine",
+          "feature_hz": 34.0,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "interface__engine",
+          "feature_hz": 79.6,
+          "matched_mode_hz": 79.815
+        },
+        {
+          "path": "interface__shield",
+          "feature_hz": 34.4,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "interface__shield",
+          "feature_hz": 68.8,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "interface__top_left",
+          "feature_hz": 34.0,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "interface__top_left",
+          "feature_hz": 69.6,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "top_left__interface",
+          "feature_hz": 34.0,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "top_left__interface",
+          "feature_hz": 69.6,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "top_left__shield",
+          "feature_hz": 34.4,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "top_left__shield",
+          "feature_hz": 48.4,
+          "matched_mode_hz": 49.136
+        },
+        {
+          "path": "top_left__shield",
+          "feature_hz": 68.4,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "top_left__engine",
+          "feature_hz": 34.4,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "top_left__engine",
+          "feature_hz": 70.0,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "top_left__engine",
+          "feature_hz": 79.2,
+          "matched_mode_hz": 79.815
+        },
+        {
+          "path": "top_left__top_left",
+          "feature_hz": 34.0,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "top_left__top_left",
+          "feature_hz": 46.8,
+          "matched_mode_hz": 47.274
+        },
+        {
+          "path": "top_left__top_left",
+          "feature_hz": 53.2,
+          "matched_mode_hz": 53.317
+        },
+        {
+          "path": "top_left__top_left",
+          "feature_hz": 69.2,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "top_left__top_left",
+          "feature_hz": 88.4,
+          "matched_mode_hz": 88.948
+        },
+        {
+          "path": "box_left__engine",
+          "feature_hz": 13.6,
+          "matched_mode_hz": 13.511
+        },
+        {
+          "path": "box_left__engine",
+          "feature_hz": 36.8,
+          "matched_mode_hz": 37.222
+        },
+        {
+          "path": "box_left__engine",
+          "feature_hz": 45.6,
+          "matched_mode_hz": 45.334
+        },
+        {
+          "path": "box_left__engine",
+          "feature_hz": 79.2,
+          "matched_mode_hz": 79.815
+        },
+        {
+          "path": "box_right__engine",
+          "feature_hz": 13.6,
+          "matched_mode_hz": 13.511
+        },
+        {
+          "path": "box_right__engine",
+          "feature_hz": 36.8,
+          "matched_mode_hz": 37.222
+        },
+        {
+          "path": "box_right__engine",
+          "feature_hz": 45.6,
+          "matched_mode_hz": 45.334
+        },
+        {
+          "path": "box_right__engine",
+          "feature_hz": 79.2,
+          "matched_mode_hz": 79.815
+        },
+        {
+          "path": "valve__engine",
+          "feature_hz": 80.0,
+          "matched_mode_hz": 79.815
+        }
+      ]
+    },
+    "fold_hold_top_left": {
+      "n_features": 27,
+      "n_combinations_above_prior_precision": 3,
+      "eigenvalues": [
+        40077.01157668842,
+        11061.125255552835,
+        924.349611357306,
+        1.6740495544608696,
+        0.01528393821884126,
+        0.004745909678492615
+      ],
+      "combinations": [
+        {
+          "eigenvalue": 40077.01157668842,
+          "clears_prior_precision": true,
+          "mix": {
+            "K_shield_bend": -0.9529,
+            "K_shield_mem": -0.0031,
+            "K_beam_wall": -0.1939,
+            "K_beam_rest": -0.2303,
+            "K_plate_bend": -0.0003,
+            "K_bush_joints": -0.0369
+          }
+        },
+        {
+          "eigenvalue": 11061.125255552835,
+          "clears_prior_precision": true,
+          "mix": {
+            "K_shield_bend": -0.3012,
+            "K_shield_mem": 0.0011,
+            "K_beam_wall": 0.5139,
+            "K_beam_rest": 0.794,
+            "K_plate_bend": 0.0021,
+            "K_bush_joints": 0.1218
+          }
+        },
+        {
+          "eigenvalue": 924.349611357306,
+          "clears_prior_precision": true,
+          "mix": {
+            "K_shield_bend": 0.0358,
+            "K_shield_mem": -0.0003,
+            "K_beam_wall": -0.8318,
+            "K_beam_rest": 0.5537,
+            "K_plate_bend": 0.0001,
+            "K_bush_joints": -0.0112
+          }
+        },
+        {
+          "eigenvalue": 1.6740495544608696,
+          "clears_prior_precision": false,
+          "mix": {
+            "K_shield_bend": -0.0022,
+            "K_shield_mem": 0.0915,
+            "K_beam_wall": 0.0784,
+            "K_beam_rest": 0.0983,
+            "K_plate_bend": -0.158,
+            "K_bush_joints": -0.9751
+          }
+        },
+        {
+          "eigenvalue": 0.01528393821884126,
+          "clears_prior_precision": false,
+          "mix": {
+            "K_shield_bend": 0.0024,
+            "K_shield_mem": -0.9866,
+            "K_beam_wall": 0.007,
+            "K_beam_rest": 0.0084,
+            "K_plate_bend": -0.1486,
+            "K_bush_joints": -0.0671
+          }
+        },
+        {
+          "eigenvalue": 0.004745909678492615,
+          "clears_prior_precision": false,
+          "mix": {
+            "K_shield_bend": -0.0003,
+            "K_shield_mem": 0.1354,
+            "K_beam_wall": -0.0127,
+            "K_beam_rest": -0.0154,
+            "K_plate_bend": -0.9762,
+            "K_bush_joints": 0.1683
+          }
+        }
+      ],
+      "prior_precision": 69.44444444444444,
+      "tau_percent": 0.807137615921561,
+      "feature_mode_map": [
+        {
+          "path": "interface__interface",
+          "feature_hz": 69.6,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "interface__engine",
+          "feature_hz": 34.0,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "interface__engine",
+          "feature_hz": 79.6,
+          "matched_mode_hz": 79.815
+        },
+        {
+          "path": "interface__shield",
+          "feature_hz": 34.4,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "interface__shield",
+          "feature_hz": 68.8,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "interface__top_left",
+          "feature_hz": 34.0,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "interface__top_left",
+          "feature_hz": 69.6,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "shield__interface",
+          "feature_hz": 34.4,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "shield__interface",
+          "feature_hz": 68.8,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "shield__shield",
+          "feature_hz": 13.6,
+          "matched_mode_hz": 13.511
+        },
+        {
+          "path": "shield__shield",
+          "feature_hz": 37.2,
+          "matched_mode_hz": 37.222
+        },
+        {
+          "path": "shield__shield",
+          "feature_hz": 66.8,
+          "matched_mode_hz": 66.837
+        },
+        {
+          "path": "shield__engine",
+          "feature_hz": 36.8,
+          "matched_mode_hz": 37.222
+        },
+        {
+          "path": "shield__engine",
+          "feature_hz": 68.8,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "shield__engine",
+          "feature_hz": 80.4,
+          "matched_mode_hz": 79.815
+        },
+        {
+          "path": "shield__top_left",
+          "feature_hz": 34.4,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "shield__top_left",
+          "feature_hz": 48.4,
+          "matched_mode_hz": 49.136
+        },
+        {
+          "path": "shield__top_left",
+          "feature_hz": 68.4,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "box_left__engine",
+          "feature_hz": 13.6,
+          "matched_mode_hz": 13.511
+        },
+        {
+          "path": "box_left__engine",
+          "feature_hz": 36.8,
+          "matched_mode_hz": 37.222
+        },
+        {
+          "path": "box_left__engine",
+          "feature_hz": 45.6,
+          "matched_mode_hz": 45.334
+        },
+        {
+          "path": "box_left__engine",
+          "feature_hz": 79.2,
+          "matched_mode_hz": 79.815
+        },
+        {
+          "path": "box_right__engine",
+          "feature_hz": 13.6,
+          "matched_mode_hz": 13.511
+        },
+        {
+          "path": "box_right__engine",
+          "feature_hz": 36.8,
+          "matched_mode_hz": 37.222
+        },
+        {
+          "path": "box_right__engine",
+          "feature_hz": 45.6,
+          "matched_mode_hz": 45.334
+        },
+        {
+          "path": "box_right__engine",
+          "feature_hz": 79.2,
+          "matched_mode_hz": 79.815
+        },
+        {
+          "path": "valve__engine",
+          "feature_hz": 80.0,
+          "matched_mode_hz": 79.815
+        }
+      ]
+    },
+    "fold_hold_box": {
+      "n_features": 32,
+      "n_combinations_above_prior_precision": 3,
+      "eigenvalues": [
+        44491.086812081994,
+        13859.245120875159,
+        2023.976122550075,
+        21.219433088815276,
+        0.08562899523991632,
+        0.02389929183180781
+      ],
+      "combinations": [
+        {
+          "eigenvalue": 44491.086812081994,
+          "clears_prior_precision": true,
+          "mix": {
+            "K_shield_bend": -0.7421,
+            "K_shield_mem": -0.0035,
+            "K_beam_wall": -0.3908,
+            "K_beam_rest": -0.5378,
+            "K_plate_bend": -0.0005,
+            "K_bush_joints": -0.0857
+          }
+        },
+        {
+          "eigenvalue": 13859.245120875159,
+          "clears_prior_precision": true,
+          "mix": {
+            "K_shield_bend": -0.6517,
+            "K_shield_mem": -0.0003,
+            "K_beam_wall": 0.2314,
+            "K_beam_rest": 0.7153,
+            "K_plate_bend": 0.0013,
+            "K_bush_joints": 0.1001
+          }
+        },
+        {
+          "eigenvalue": 2023.976122550075,
+          "clears_prior_precision": true,
+          "mix": {
+            "K_shield_bend": 0.1564,
+            "K_shield_mem": -0.0007,
+            "K_beam_wall": -0.8885,
+            "K_beam_rest": 0.4313,
+            "K_plate_bend": -0.0012,
+            "K_bush_joints": -0.0099
+          }
+        },
+        {
+          "eigenvalue": 21.219433088815276,
+          "clears_prior_precision": false,
+          "mix": {
+            "K_shield_bend": -0.0031,
+            "K_shield_mem": -0.0225,
+            "K_beam_wall": 0.0661,
+            "K_beam_rest": 0.1144,
+            "K_plate_bend": -0.0111,
+            "K_bush_joints": -0.9909
+          }
+        },
+        {
+          "eigenvalue": 0.08562899523991632,
+          "clears_prior_precision": false,
+          "mix": {
+            "K_shield_bend": -0.0022,
+            "K_shield_mem": 0.6509,
+            "K_beam_wall": 0.0004,
+            "K_beam_rest": 0.0003,
+            "K_plate_bend": -0.7591,
+            "K_bush_joints": -0.0062
+          }
+        },
+        {
+          "eigenvalue": 0.02389929183180781,
+          "clears_prior_precision": false,
+          "mix": {
+            "K_shield_bend": -0.0017,
+            "K_shield_mem": 0.7588,
+            "K_beam_wall": -0.0008,
+            "K_beam_rest": 0.0013,
+            "K_plate_bend": 0.6508,
+            "K_bush_joints": -0.0244
+          }
+        }
+      ],
+      "prior_precision": 69.44444444444444,
+      "tau_percent": 0.7171801071,
+      "feature_mode_map": [
+        {
+          "path": "interface__interface",
+          "feature_hz": 69.6,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "interface__engine",
+          "feature_hz": 34.0,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "interface__engine",
+          "feature_hz": 79.6,
+          "matched_mode_hz": 79.815
+        },
+        {
+          "path": "interface__shield",
+          "feature_hz": 34.4,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "interface__shield",
+          "feature_hz": 68.8,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "interface__top_left",
+          "feature_hz": 34.0,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "interface__top_left",
+          "feature_hz": 69.6,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "shield__interface",
+          "feature_hz": 34.4,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "shield__interface",
+          "feature_hz": 68.8,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "shield__shield",
+          "feature_hz": 13.6,
+          "matched_mode_hz": 13.511
+        },
+        {
+          "path": "shield__shield",
+          "feature_hz": 37.2,
+          "matched_mode_hz": 37.222
+        },
+        {
+          "path": "shield__shield",
+          "feature_hz": 66.8,
+          "matched_mode_hz": 66.837
+        },
+        {
+          "path": "shield__engine",
+          "feature_hz": 36.8,
+          "matched_mode_hz": 37.222
+        },
+        {
+          "path": "shield__engine",
+          "feature_hz": 68.8,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "shield__engine",
+          "feature_hz": 80.4,
+          "matched_mode_hz": 79.815
+        },
+        {
+          "path": "shield__top_left",
+          "feature_hz": 34.4,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "shield__top_left",
+          "feature_hz": 48.4,
+          "matched_mode_hz": 49.136
+        },
+        {
+          "path": "shield__top_left",
+          "feature_hz": 68.4,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "top_left__interface",
+          "feature_hz": 34.0,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "top_left__interface",
+          "feature_hz": 69.6,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "top_left__shield",
+          "feature_hz": 34.4,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "top_left__shield",
+          "feature_hz": 48.4,
+          "matched_mode_hz": 49.136
+        },
+        {
+          "path": "top_left__shield",
+          "feature_hz": 68.4,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "top_left__engine",
+          "feature_hz": 34.4,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "top_left__engine",
+          "feature_hz": 70.0,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "top_left__engine",
+          "feature_hz": 79.2,
+          "matched_mode_hz": 79.815
+        },
+        {
+          "path": "top_left__top_left",
+          "feature_hz": 34.0,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "top_left__top_left",
+          "feature_hz": 46.8,
+          "matched_mode_hz": 47.274
+        },
+        {
+          "path": "top_left__top_left",
+          "feature_hz": 53.2,
+          "matched_mode_hz": 53.317
+        },
+        {
+          "path": "top_left__top_left",
+          "feature_hz": 69.2,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "top_left__top_left",
+          "feature_hz": 88.4,
+          "matched_mode_hz": 88.948
+        },
+        {
+          "path": "valve__engine",
+          "feature_hz": 80.0,
+          "matched_mode_hz": 79.815
+        }
+      ]
+    },
+    "fold_hold_valve": {
+      "n_features": 39,
+      "n_combinations_above_prior_precision": 3,
+      "eigenvalues": [
+        62834.43570047601,
+        20831.38591707759,
+        2300.494094877923,
+        21.458166012274244,
+        0.10705672833528182,
+        0.0324596781495682
+      ],
+      "combinations": [
+        {
+          "eigenvalue": 62834.43570047601,
+          "clears_prior_precision": true,
+          "mix": {
+            "K_shield_bend": -0.8955,
+            "K_shield_mem": -0.0033,
+            "K_beam_wall": -0.2672,
+            "K_beam_rest": -0.3515,
+            "K_plate_bend": -0.0004,
+            "K_bush_joints": -0.0563
+          }
+        },
+        {
+          "eigenvalue": 20831.38591707759,
+          "clears_prior_precision": true,
+          "mix": {
+            "K_shield_bend": -0.4394,
+            "K_shield_mem": 0.0007,
+            "K_beam_wall": 0.4021,
+            "K_beam_rest": 0.7944,
+            "K_plate_bend": 0.0014,
+            "K_bush_joints": 0.1193
+          }
+        },
+        {
+          "eigenvalue": 2300.494094877923,
+          "clears_prior_precision": true,
+          "mix": {
+            "K_shield_bend": 0.0715,
+            "K_shield_mem": -0.0007,
+            "K_beam_wall": -0.8733,
+            "K_beam_rest": 0.4819,
+            "K_plate_bend": -0.0008,
+            "K_bush_joints": -0.0019
+          }
+        },
+        {
+          "eigenvalue": 21.458166012274244,
+          "clears_prior_precision": false,
+          "mix": {
+            "K_shield_bend": -0.0021,
+            "K_shield_mem": -0.0201,
+            "K_beam_wall": 0.0653,
+            "K_beam_rest": 0.1146,
+            "K_plate_bend": -0.0131,
+            "K_bush_joints": -0.991
+          }
+        },
+        {
+          "eigenvalue": 0.10705672833528182,
+          "clears_prior_precision": false,
+          "mix": {
+            "K_shield_bend": -0.002,
+            "K_shield_mem": 0.6751,
+            "K_beam_wall": 0.0,
+            "K_beam_rest": 0.0001,
+            "K_plate_bend": -0.7377,
+            "K_bush_joints": -0.0039
+          }
+        },
+        {
+          "eigenvalue": 0.0324596781495682,
+          "clears_prior_precision": false,
+          "mix": {
+            "K_shield_bend": -0.0018,
+            "K_shield_mem": 0.7375,
+            "K_beam_wall": -0.0007,
+            "K_beam_rest": 0.0011,
+            "K_plate_bend": 0.675,
+            "K_bush_joints": -0.0237
+          }
+        }
+      ],
+      "prior_precision": 69.44444444444444,
+      "tau_percent": 0.7171801071,
+      "feature_mode_map": [
+        {
+          "path": "interface__interface",
+          "feature_hz": 69.6,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "interface__engine",
+          "feature_hz": 34.0,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "interface__engine",
+          "feature_hz": 79.6,
+          "matched_mode_hz": 79.815
+        },
+        {
+          "path": "interface__shield",
+          "feature_hz": 34.4,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "interface__shield",
+          "feature_hz": 68.8,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "interface__top_left",
+          "feature_hz": 34.0,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "interface__top_left",
+          "feature_hz": 69.6,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "shield__interface",
+          "feature_hz": 34.4,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "shield__interface",
+          "feature_hz": 68.8,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "shield__shield",
+          "feature_hz": 13.6,
+          "matched_mode_hz": 13.511
+        },
+        {
+          "path": "shield__shield",
+          "feature_hz": 37.2,
+          "matched_mode_hz": 37.222
+        },
+        {
+          "path": "shield__shield",
+          "feature_hz": 66.8,
+          "matched_mode_hz": 66.837
+        },
+        {
+          "path": "shield__engine",
+          "feature_hz": 36.8,
+          "matched_mode_hz": 37.222
+        },
+        {
+          "path": "shield__engine",
+          "feature_hz": 68.8,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "shield__engine",
+          "feature_hz": 80.4,
+          "matched_mode_hz": 79.815
+        },
+        {
+          "path": "shield__top_left",
+          "feature_hz": 34.4,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "shield__top_left",
+          "feature_hz": 48.4,
+          "matched_mode_hz": 49.136
+        },
+        {
+          "path": "shield__top_left",
+          "feature_hz": 68.4,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "top_left__interface",
+          "feature_hz": 34.0,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "top_left__interface",
+          "feature_hz": 69.6,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "top_left__shield",
+          "feature_hz": 34.4,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "top_left__shield",
+          "feature_hz": 48.4,
+          "matched_mode_hz": 49.136
+        },
+        {
+          "path": "top_left__shield",
+          "feature_hz": 68.4,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "top_left__engine",
+          "feature_hz": 34.4,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "top_left__engine",
+          "feature_hz": 70.0,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "top_left__engine",
+          "feature_hz": 79.2,
+          "matched_mode_hz": 79.815
+        },
+        {
+          "path": "top_left__top_left",
+          "feature_hz": 34.0,
+          "matched_mode_hz": 34.207
+        },
+        {
+          "path": "top_left__top_left",
+          "feature_hz": 46.8,
+          "matched_mode_hz": 47.274
+        },
+        {
+          "path": "top_left__top_left",
+          "feature_hz": 53.2,
+          "matched_mode_hz": 53.317
+        },
+        {
+          "path": "top_left__top_left",
+          "feature_hz": 69.2,
+          "matched_mode_hz": 69.299
+        },
+        {
+          "path": "top_left__top_left",
+          "feature_hz": 88.4,
+          "matched_mode_hz": 88.948
+        },
+        {
+          "path": "box_left__engine",
+          "feature_hz": 13.6,
+          "matched_mode_hz": 13.511
+        },
+        {
+          "path": "box_left__engine",
+          "feature_hz": 36.8,
+          "matched_mode_hz": 37.222
+        },
+        {
+          "path": "box_left__engine",
+          "feature_hz": 45.6,
+          "matched_mode_hz": 45.334
+        },
+        {
+          "path": "box_left__engine",
+          "feature_hz": 79.2,
+          "matched_mode_hz": 79.815
+        },
+        {
+          "path": "box_right__engine",
+          "feature_hz": 13.6,
+          "matched_mode_hz": 13.511
+        },
+        {
+          "path": "box_right__engine",
+          "feature_hz": 36.8,
+          "matched_mode_hz": 37.222
+        },
+        {
+          "path": "box_right__engine",
+          "feature_hz": 45.6,
+          "matched_mode_hz": 45.334
+        },
+        {
+          "path": "box_right__engine",
+          "feature_hz": 79.2,
+          "matched_mode_hz": 79.815
+        }
+      ]
+    }
+  },
+  "finite_perturbation_classification": {
+    "K_shield_bend": {
+      "max_rel_freq_shift_x1p2": 0.0942947140727221,
+      "max_in_band_rel_shift": 0.0942947140727221,
+      "floor_rel": 0.007171801071,
+      "classification": "in_load_path_above_floor",
+      "max_strain_energy_fraction_in_band": 0.9946896931209793
+    },
+    "K_shield_mem": {
+      "max_rel_freq_shift_x1p2": 0.0015608652391259172,
+      "max_in_band_rel_shift": 0.0006698640458251707,
+      "floor_rel": 0.007171801071,
+      "classification": "in_load_path_below_discrepancy_floor",
+      "max_strain_energy_fraction_in_band": 0.006717433230661704
+    },
+    "K_beam_wall": {
+      "max_rel_freq_shift_x1p2": 0.035461824947356266,
+      "max_in_band_rel_shift": 0.035461824947356266,
+      "floor_rel": 0.007171801071,
+      "classification": "in_load_path_above_floor",
+      "max_strain_energy_fraction_in_band": 0.32092170863582553
+    },
+    "K_beam_rest": {
+      "max_rel_freq_shift_x1p2": 0.06844393294549886,
+      "max_in_band_rel_shift": 0.06252653420394387,
+      "floor_rel": 0.007171801071,
+      "classification": "in_load_path_above_floor",
+      "max_strain_energy_fraction_in_band": 0.7092163840819917
+    },
+    "K_plate_bend": {
+      "max_rel_freq_shift_x1p2": 0.00022485431649779596,
+      "max_in_band_rel_shift": 0.00022485431649779596,
+      "floor_rel": 0.007171801071,
+      "classification": "in_load_path_below_discrepancy_floor",
+      "max_strain_energy_fraction_in_band": 0.0022492372324239944
+    },
+    "K_bush_joints": {
+      "max_rel_freq_shift_x1p2": 0.015579154753777887,
+      "max_in_band_rel_shift": 0.011311623023589228,
+      "floor_rel": 0.007171801071,
+      "classification": "in_load_path_above_floor",
+      "max_strain_energy_fraction_in_band": 0.11650136121568343
+    }
+  },
+  "note": "broad/multimodal raw-parameter posteriors with stable transfer features are an under-identification finding, not a sampler bug"
+}

@@ -1,0 +1,72 @@
+{
+  "run_id": "mpl_existing_data_conditional_20260720",
+  "controlling_decision": "existing data only; no new MPL acquisition; overall YELLOW ceiling by construction",
+  "raw_records_sha256": {
+    "acoustic unloaded top.csv": "14e63b88860452ac15d3e4130aa89aba0f40e82f9510a73b000a922d87abc36a",
+    "center beam pull.csv": "d3500e3fd4430d4792fd03f0475efe6b1e0b565a8dfb2ba9653027ed2bbaf984",
+    "center beam tappers.csv": "f3eee5751006da510bed63221e51e08e9c09f5f397b396fbbd8ffb28ea8b062e",
+    "shield acoustic.csv": "d01c828e2df806e3dd6ff2ee7b8bf4a83d187134259750078173a9c938014844",
+    "shield tap.csv": "f7d0beb1120431dadbb47f75a0be2d76f8ca6afb4998128dfb77b33404d63c8a",
+    "solo beam 12 inch span (repeatability).csv": "83c7914c562f286b5faa0d5ca06c81eae4a498178e1683a4e37f52b0a6cd7980",
+    "solo beam 12 inch span.csv": "6513369b0d258a5cbcb9b7a83d3c24f333bd6ddd88a2a2e0e54f926517f30082",
+    "top left avi foot tap and acoustic.csv": "b5120ac3914549411113d3f808a14044f1d76ed1c6c9bfd64fbf002f8b1e3586",
+    "top left beam acoustic.csv": "96fd038415f5fa6bff1c6b369c5eab5cfaa06f78d0c658bf81ebb48b99b412d7",
+    "top left beam tap.csv": "da1db5ee86b1def33dd073d01efee6338a55d45d25a621daa4386eed0baee9ef",
+    "top right avi foot tap and acoustic.csv": "6f08d16a69e4b2ed874d5d5a64e9d7a3b7c4efff973cb12e45b03da067355384",
+    "unloaded top.csv": "8f88f60122c3bfafca213d533a3af16fa1e145ab65ffeddfacf0a78756dfc473",
+    "valve tap (engine mount) and acoustic.csv": "13f59954bc1c369db95b6dce9455d3c7925b35b4f4c5b7e15dcd77535da59b73"
+  },
+  "raw_records_verified_against": "predecessor precheck_config.expected_raw_sha256",
+  "predecessor_precheck_locks_now": {
+    "precheck.py": "3a128e1e550dd11b205aca367b7f0920d3ebc7ccd86ec7e48e0348200199dffb",
+    "precheck_config.json": "d74a1db0fb0c38c98051de6fc57b15e205d189e7e67c9b4f86493c28ca07d12d"
+  },
+  "frozen_sources_now": {
+    "model/meta.json": "f4418bc675fa0ee84632f497105cf85e3e9720b570c33a710d2137ea99c9f999",
+    "model/arrays.npz": "4805c79e0229eab837dd6e8f0ef7388911f998524a57dc52febe9a8f620cdc88",
+    "run_mapping.md": "e96f6ffd29f73ff05ddf8bf43f225dc06c0d09efcfca2d6b23f0f8529466d5ca",
+    "features.json": "b49b7ac9891ee155cdedfd19371cd26ce4c23327ea95244be16b5c528ac93eb7"
+  },
+  "model_group_matrices_sha256": {
+    "groups/K_att_ebox.npz": "8bb35eacdb754b742ce283e6191b12bfedbd6b71dc55fdd6c53ac121f52afb15",
+    "groups/K_att_ebox_rot.npz": "efa5f62aa92c3a13b514bda4cbd3ec2f0557822b2a14b60607dba448e9de642a",
+    "groups/K_att_valve.npz": "689f33be777571a3313b3f08610a450d2fc795195b234646c0077f10bf8615d1",
+    "groups/K_att_wbox.npz": "b86f73780571252774de578138720fd4cd05731c2490e8247af8eb3d8f674ce1",
+    "groups/K_beam_rest.npz": "77a04d5500e636b9a26f1d04cc853cc860a67651183a8052225db0ab8c1395c0",
+    "groups/K_beam_wall.npz": "65eed41fd8756511154a2d13e74da3308102c30263f4a5242748a884df0596fc",
+    "groups/K_bush_joints.npz": "567bb3b8ded726cffa68f886aee739f079347dd8f6514ad519bbcc355bd426f1",
+    "groups/K_feet_springs.npz": "7d2e188c5e5fd9f7d4473d7f56987396913ac8957e00ed8579a38460c478f828",
+    "groups/K_plate_bend.npz": "ec612b2f5d4651c3c1fb1839b16af6eba0b30d513081348d9548ce1bb43f0ced",
+    "groups/K_plate_mem.npz": "55c4655fdf0fd7e2f781faa33b2ef14ea57e8f22539bc088d2e1d8b8c9ee5579",
+    "groups/K_shield_att.npz": "bb5eb190dddf63e1d63e16c4e42acb074c5cb73fb1e2175d372bbe1748dc7413",
+    "groups/K_shield_bend.npz": "0853c178bd72e1eecb2cfddfbe78e083ca7bd3d7c2f4a414d68161feb73f39b8",
+    "groups/K_shield_mem.npz": "79e1e6de910728fb7ced0839d2c95257508fa0c28a229f58215631e5287657b0",
+    "groups/K_valve_mount.npz": "37322b18f6ce122b1bbe386de6ab9b1be328f844b64cb3f9e4649e1a38cf9ba4",
+    "groups/K_valveframe.npz": "402340253e74a511345060f24b427c78b212a5d36587059bf2db33fb5a85f07d",
+    "groups/M_m_beam_rest.npz": "fe0c33f207cec91b8096d8e01a4eccb7af2aa0844be3f3447574b61e0ff73105",
+    "groups/M_m_beam_wall.npz": "d0a56a985488d56a3ab5e6cb13aeb8d4b6441d3bdadf0a18a2f1837e236ba71e",
+    "groups/M_m_ebox.npz": "a24e8d0350545133eefd5dc578b5f339662df2c2e92cac642148f20b2b35e7ad",
+    "groups/M_m_plate.npz": "4b6645baf00d7d1c4517aa83684c66e976afe838c85c5d035455fe39fd1a609f",
+    "groups/M_m_psu.npz": "866bd91e50edbecc9ba1e06947a92bbbf6a3a7776fa800e0f65763b390ea9dd8",
+    "groups/M_m_shield.npz": "f7ce733061b7b98ba2205f9057a040b97129ad133f7f261d8ceb33d819dc91b4",
+    "groups/M_m_valve.npz": "6c1f44416b41a0a20765cf51668fe509f8b71e8926cf02e9517cc5f30a9294d1",
+    "groups/M_m_valveframe.npz": "65579bddbc6a83f30301f94e721965b5a990d868d47d592c519f017bb6aa4bec",
+    "groups/M_m_valvemass.npz": "7300e56b7d6cf69e5083132d47a79f0de3de9fb4498f60831275ef667df9bd16",
+    "groups/M_m_wbox.npz": "4e57fa7450eb1fb8e4d5ef6c85c83993324e6af3658d81ef8e152c802ccb4c65",
+    "model/T_rbe2.npz": "831c451aa95750171b4daebbf884b6eda1672a88710bc068838203c14d74776f"
+  },
+  "reused_code_sha256": {
+    "predecessor/code/make_figure.py": "3ecea9f11a77bbd3b2df8df6d1ca56d35f0f67c4f846813f99c30c42830ff8e3",
+    "predecessor/code/package_stage0.py": "0ce0658419cdae14b70f1dabadeb0e57217bb32c9bfec7e6ec20cf51aeb3624b",
+    "predecessor/code/stage0.py": "0c7f0a9dab50cd1f31116328a9d5419fa4d41dd0bd362f30620f77b4049115b2",
+    "predecessor/code/validate_workspace.py": "bb2a759ea13cb6f6fc4d46d556b7fdb260c0f4b82a74450e98f01c983f06f503",
+    "predecessor/precheck.py": "3a128e1e550dd11b205aca367b7f0920d3ebc7ccd86ec7e48e0348200199dffb",
+    "predecessor/precheck_config.json": "d74a1db0fb0c38c98051de6fc57b15e205d189e7e67c9b4f86493c28ca07d12d"
+  },
+  "condition_registry_source": "artifacts/reports/mpl_agentic_remodel_bayes_20260720/condition_registry.json",
+  "condition_registry_source_sha256": "a7b9d5414a4d764e7a3525a9f01d4c555d0e20153218c27c27075fd9959b2e57",
+  "copied_no_raw_data_into_workspace": true,
+  "sources_modified": [],
+  "integrity_ok": true,
+  "errors": []
+}

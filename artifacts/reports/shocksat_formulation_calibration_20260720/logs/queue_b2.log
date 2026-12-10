@@ -1,0 +1,8 @@
+V4: sub-520 max rel 2.32e-05 (bar 1e-6), full-range 2.32e-05
+basis: r=194, solve 1318s (V4 above)
+Traceback (most recent call last):
+  File "/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/code/calibrate.py", line 387, in <module>
+    {"basis": cmd_basis, "project": cmd_project, "v3": cmd_v3,
+  File "/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/code/calibrate.py", line 133, in cmd_basis
+    raise RuntimeError(f"V4 FAIL on scoring-relevant modes: {v4_sub:.2e} > 1e-6 "
+RuntimeError: V4 FAIL on scoring-relevant modes: 2.32e-05 > 1e-6 (artifacts SAVED for diagnosis; investigate theta/model mismatch)

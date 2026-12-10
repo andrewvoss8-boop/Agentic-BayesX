@@ -1,0 +1,140 @@
+{
+  "raw_file_count": 13,
+  "input_measured_count": 0,
+  "max_channels_per_file": 2,
+  "independent_structure_build_count": 1,
+  "independent_acoustic_run_count_per_location": 1,
+  "note": "Columns count includes time plus one response. Tap hits and Welch frames are within-run repeats, not independent builds/tests.",
+  "records": [
+    {
+      "file": "acoustic unloaded top.csv",
+      "sha256": "14e63b88860452ac15d3e4130aa89aba0f40e82f9510a73b000a922d87abc36a",
+      "n_samples": 790272,
+      "sample_rate_hz": 10000.0000000011,
+      "duration_s": 79.0271,
+      "max_abs_ms2": 0.678060233592987,
+      "columns": 2,
+      "header": "s,m/s2"
+    },
+    {
+      "file": "center beam pull.csv",
+      "sha256": "d3500e3fd4430d4792fd03f0475efe6b1e0b565a8dfb2ba9653027ed2bbaf984",
+      "n_samples": 370421,
+      "sample_rate_hz": 10000.0000000011,
+      "duration_s": 37.042,
+      "max_abs_ms2": 11.2684421539307,
+      "columns": 2,
+      "header": "s,m/s2"
+    },
+    {
+      "file": "center beam tappers.csv",
+      "sha256": "f3eee5751006da510bed63221e51e08e9c09f5f397b396fbbd8ffb28ea8b062e",
+      "n_samples": 1079029,
+      "sample_rate_hz": 10000.0000000011,
+      "duration_s": 107.9028,
+      "max_abs_ms2": 112.783905029297,
+      "columns": 2,
+      "header": "s,m/s2"
+    },
+    {
+      "file": "shield acoustic.csv",
+      "sha256": "d01c828e2df806e3dd6ff2ee7b8bf4a83d187134259750078173a9c938014844",
+      "n_samples": 753397,
+      "sample_rate_hz": 10000.0000000011,
+      "duration_s": 75.3396,
+      "max_abs_ms2": 0.651449799537659,
+      "columns": 2,
+      "header": "s,m/s2"
+    },
+    {
+      "file": "shield tap.csv",
+      "sha256": "f7d0beb1120431dadbb47f75a0be2d76f8ca6afb4998128dfb77b33404d63c8a",
+      "n_samples": 872949,
+      "sample_rate_hz": 10000.0000000011,
+      "duration_s": 87.2948,
+      "max_abs_ms2": 190.345611572266,
+      "columns": 2,
+      "header": "s,m/s2"
+    },
+    {
+      "file": "solo beam 12 inch span (repeatability).csv",
+      "sha256": "83c7914c562f286b5faa0d5ca06c81eae4a498178e1683a4e37f52b0a6cd7980",
+      "n_samples": 737653,
+      "sample_rate_hz": 10000.0000000011,
+      "duration_s": 73.7652,
+      "max_abs_ms2": 10.7393779754639,
+      "columns": 2,
+      "header": "s,m/s2"
+    },
+    {
+      "file": "solo beam 12 inch span.csv",
+      "sha256": "6513369b0d258a5cbcb9b7a83d3c24f333bd6ddd88a2a2e0e54f926517f30082",
+      "n_samples": 393333,
+      "sample_rate_hz": 10000.0000000011,
+      "duration_s": 39.3332,
+      "max_abs_ms2": 23.0727977752686,
+      "columns": 2,
+      "header": "s,m/s2"
+    },
+    {
+      "file": "top left avi foot tap and acoustic.csv",
+      "sha256": "b5120ac3914549411113d3f808a14044f1d76ed1c6c9bfd64fbf002f8b1e3586",
+      "n_samples": 731253,
+      "sample_rate_hz": 10000.0000000011,
+      "duration_s": 73.1252,
+      "max_abs_ms2": 42.1790733337402,
+      "columns": 2,
+      "header": "s,m/s2"
+    },
+    {
+      "file": "top left beam acoustic.csv",
+      "sha256": "96fd038415f5fa6bff1c6b369c5eab5cfaa06f78d0c658bf81ebb48b99b412d7",
+      "n_samples": 471541,
+      "sample_rate_hz": 10000.0000000011,
+      "duration_s": 47.154,
+      "max_abs_ms2": 0.245781391859055,
+      "columns": 2,
+      "header": "s,m/s2"
+    },
+    {
+      "file": "top left beam tap.csv",
+      "sha256": "da1db5ee86b1def33dd073d01efee6338a55d45d25a621daa4386eed0baee9ef",
+      "n_samples": 958453,
+      "sample_rate_hz": 10000.0000000011,
+      "duration_s": 95.8452,
+      "max_abs_ms2": 259.941955566406,
+      "columns": 2,
+      "header": "s,m/s2"
+    },
+    {
+      "file": "top right avi foot tap and acoustic.csv",
+      "sha256": "6f08d16a69e4b2ed874d5d5a64e9d7a3b7c4efff973cb12e45b03da067355384",
+      "n_samples": 649973,
+      "sample_rate_hz": 10000.0000000011,
+      "duration_s": 64.9972,
+      "max_abs_ms2": 40.8050994873047,
+      "columns": 2,
+      "header": "s,m/s2"
+    },
+    {
+      "file": "unloaded top.csv",
+      "sha256": "8f88f60122c3bfafca213d533a3af16fa1e145ab65ffeddfacf0a78756dfc473",
+      "n_samples": 1144327,
+      "sample_rate_hz": 10000.0000000011,
+      "duration_s": 114.4326,
+      "max_abs_ms2": 916.013122558594,
+      "columns": 2,
+      "header": "s,m/s2"
+    },
+    {
+      "file": "valve tap (engine mount) and acoustic.csv",
+      "sha256": "13f59954bc1c369db95b6dce9455d3c7925b35b4f4c5b7e15dcd77535da59b73",
+      "n_samples": 860789,
+      "sample_rate_hz": 10000.0000000011,
+      "duration_s": 86.0788,
+      "max_abs_ms2": 15.7861490249634,
+      "columns": 2,
+      "header": "s,m/s2"
+    }
+  ]
+}

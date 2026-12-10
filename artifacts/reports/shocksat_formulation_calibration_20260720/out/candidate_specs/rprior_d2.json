@@ -1,0 +1,64 @@
+{
+ "cid": "rprior_d2",
+ "track": "random_prior",
+ "round": 0,
+ "seed": 20260722,
+ "ops": [
+  {
+   "op": "formulation",
+   "pids": [
+    601
+   ],
+   "name": "rp2_601",
+   "br_scale": 0.7301777872647056,
+   "ts_t": 4.793676915359285
+  },
+  {
+   "op": "formulation",
+   "pids": [
+    401
+   ],
+   "name": "rp2_401",
+   "br_scale": 0.9990710855595752,
+   "ts_t": 2.542387183409155
+  },
+  {
+   "op": "formulation",
+   "pids": [
+    302
+   ],
+   "name": "rp2_302",
+   "br_scale": 0.8943689534975956,
+   "ts_t": 4.0984497539699705
+  },
+  {
+   "op": "formulation",
+   "pids": [
+    501
+   ],
+   "name": "rp2_501",
+   "br_scale": 1.072674053471494,
+   "ts_t": 3.447011959172427
+  },
+  {
+   "op": "formulation",
+   "pids": [
+    301
+   ],
+   "name": "rp2_301",
+   "br_scale": 1.2964357403873799,
+   "ts_t": 1.8533043634533444
+  },
+  {
+   "op": "formulation",
+   "pids": [
+    701
+   ],
+   "name": "rp2_701",
+   "br_scale": 0.8771589177322296,
+   "ts_t": 3.960792035670221
+  }
+ ],
+ "rationale": "control (iii): parameters drawn from the priors",
+ "cls": "element_formulation"
+}

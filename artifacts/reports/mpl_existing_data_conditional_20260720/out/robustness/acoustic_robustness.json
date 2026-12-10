@@ -1,0 +1,644 @@
+{
+  "quantity": "repeated-source pseudo-transmissibility centered log shape (NOT transmissibility/FRF)",
+  "per_fold_loss_ln_amp_rms": {
+    "fold_hold_interface": {
+      "B0": {
+        "1.5dB": {
+          "mean": 1.75926,
+          "q95": 1.83317
+        },
+        "3dB": {
+          "mean": 1.77282,
+          "q95": 1.91373
+        },
+        "6dB": {
+          "mean": 1.82471,
+          "q95": 2.07893
+        }
+      },
+      "B1": {
+        "1.5dB": {
+          "mean": 1.77344,
+          "q95": 1.84999
+        },
+        "3dB": {
+          "mean": 1.78584,
+          "q95": 1.9258
+        },
+        "6dB": {
+          "mean": 1.8376,
+          "q95": 2.09608
+        }
+      },
+      "B2": {
+        "1.5dB": {
+          "mean": 1.75165,
+          "q95": 1.82526
+        },
+        "3dB": {
+          "mean": 1.76566,
+          "q95": 1.90537
+        },
+        "6dB": {
+          "mean": 1.8166,
+          "q95": 2.06485
+        }
+      },
+      "M1_feet_boundary": {
+        "1.5dB": {
+          "mean": 1.77372,
+          "q95": 1.85071
+        },
+        "3dB": {
+          "mean": 1.78607,
+          "q95": 1.92615
+        },
+        "6dB": {
+          "mean": 1.83788,
+          "q95": 2.09932
+        }
+      },
+      "M2_shield_connectivity": {
+        "1.5dB": {
+          "mean": 1.78367,
+          "q95": 1.85976
+        },
+        "3dB": {
+          "mean": 1.79595,
+          "q95": 1.93458
+        },
+        "6dB": {
+          "mean": 1.84757,
+          "q95": 2.11275
+        }
+      },
+      "N1_shield_t_half": {
+        "1.5dB": {
+          "mean": 1.54907,
+          "q95": 1.61617
+        },
+        "3dB": {
+          "mean": 1.56386,
+          "q95": 1.68399
+        },
+        "6dB": {
+          "mean": 1.62877,
+          "q95": 1.8914
+        }
+      },
+      "N2_missing_white_box": {
+        "1.5dB": {
+          "mean": 1.77384,
+          "q95": 1.84954
+        },
+        "3dB": {
+          "mean": 1.78625,
+          "q95": 1.92545
+        },
+        "6dB": {
+          "mean": 1.83806,
+          "q95": 2.09991
+        }
+      },
+      "N3_missing_valve_assembly": {
+        "1.5dB": {
+          "mean": 1.76604,
+          "q95": 1.84064
+        },
+        "3dB": {
+          "mean": 1.77883,
+          "q95": 1.92114
+        },
+        "6dB": {
+          "mean": 1.8308,
+          "q95": 2.0923
+        }
+      }
+    },
+    "fold_hold_shield_mid": {
+      "B0": {
+        "1.5dB": {
+          "mean": 0.96197,
+          "q95": 1.02854
+        },
+        "3dB": {
+          "mean": 0.97765,
+          "q95": 1.10954
+        },
+        "6dB": {
+          "mean": 1.08397,
+          "q95": 1.34049
+        }
+      },
+      "B1": {
+        "1.5dB": {
+          "mean": 1.0639,
+          "q95": 1.12733
+        },
+        "3dB": {
+          "mean": 1.07814,
+          "q95": 1.19811
+        },
+        "6dB": {
+          "mean": 1.17579,
+          "q95": 1.42509
+        }
+      },
+      "B2": {
+        "1.5dB": {
+          "mean": 0.99051,
+          "q95": 1.0584
+        },
+        "3dB": {
+          "mean": 1.00612,
+          "q95": 1.13747
+        },
+        "6dB": {
+          "mean": 1.10938,
+          "q95": 1.3486
+        }
+      },
+      "M1_feet_boundary": {
+        "1.5dB": {
+          "mean": 1.03795,
+          "q95": 1.10199
+        },
+        "3dB": {
+          "mean": 1.05266,
+          "q95": 1.17361
+        },
+        "6dB": {
+          "mean": 1.15248,
+          "q95": 1.40066
+        }
+      },
+      "M2_shield_connectivity": {
+        "1.5dB": {
+          "mean": 1.09369,
+          "q95": 1.15908
+        },
+        "3dB": {
+          "mean": 1.10708,
+          "q95": 1.22878
+        },
+        "6dB": {
+          "mean": 1.20255,
+          "q95": 1.4646
+        }
+      },
+      "N1_shield_t_half": {
+        "1.5dB": {
+          "mean": 0.70209,
+          "q95": 0.76323
+        },
+        "3dB": {
+          "mean": 0.73648,
+          "q95": 0.85813
+        },
+        "6dB": {
+          "mean": 0.8609,
+          "q95": 1.11671
+        }
+      },
+      "N2_missing_white_box": {
+        "1.5dB": {
+          "mean": 1.04167,
+          "q95": 1.10488
+        },
+        "3dB": {
+          "mean": 1.05635,
+          "q95": 1.17841
+        },
+        "6dB": {
+          "mean": 1.15578,
+          "q95": 1.40149
+        }
+      },
+      "N3_missing_valve_assembly": {
+        "1.5dB": {
+          "mean": 0.99819,
+          "q95": 1.06636
+        },
+        "3dB": {
+          "mean": 1.01328,
+          "q95": 1.14703
+        },
+        "6dB": {
+          "mean": 1.11612,
+          "q95": 1.36044
+        }
+      }
+    },
+    "fold_hold_top_left": {
+      "B0": {
+        "1.5dB": {
+          "mean": 1.59605,
+          "q95": 1.67081
+        },
+        "3dB": {
+          "mean": 1.61168,
+          "q95": 1.75539
+        },
+        "6dB": {
+          "mean": 1.66822,
+          "q95": 1.90864
+        }
+      },
+      "B1": {
+        "1.5dB": {
+          "mean": 1.53999,
+          "q95": 1.61101
+        },
+        "3dB": {
+          "mean": 1.55698,
+          "q95": 1.70436
+        },
+        "6dB": {
+          "mean": 1.61395,
+          "q95": 1.84672
+        }
+      },
+      "B2": {
+        "1.5dB": {
+          "mean": 1.54451,
+          "q95": 1.61472
+        },
+        "3dB": {
+          "mean": 1.56143,
+          "q95": 1.70909
+        },
+        "6dB": {
+          "mean": 1.61788,
+          "q95": 1.85465
+        }
+      },
+      "M1_feet_boundary": {
+        "1.5dB": {
+          "mean": 1.5407,
+          "q95": 1.60948
+        },
+        "3dB": {
+          "mean": 1.55696,
+          "q95": 1.7035
+        },
+        "6dB": {
+          "mean": 1.61407,
+          "q95": 1.86049
+        }
+      },
+      "M2_shield_connectivity": {
+        "1.5dB": {
+          "mean": 1.49241,
+          "q95": 1.56487
+        },
+        "3dB": {
+          "mean": 1.51281,
+          "q95": 1.6464
+        },
+        "6dB": {
+          "mean": 1.56842,
+          "q95": 1.82543
+        }
+      },
+      "N1_shield_t_half": {
+        "1.5dB": {
+          "mean": 1.46607,
+          "q95": 1.53045
+        },
+        "3dB": {
+          "mean": 1.48317,
+          "q95": 1.58896
+        },
+        "6dB": {
+          "mean": 1.55227,
+          "q95": 1.81006
+        }
+      },
+      "N2_missing_white_box": {
+        "1.5dB": {
+          "mean": 1.54019,
+          "q95": 1.61141
+        },
+        "3dB": {
+          "mean": 1.55705,
+          "q95": 1.70515
+        },
+        "6dB": {
+          "mean": 1.61387,
+          "q95": 1.84921
+        }
+      },
+      "N3_missing_valve_assembly": {
+        "1.5dB": {
+          "mean": 1.57002,
+          "q95": 1.63692
+        },
+        "3dB": {
+          "mean": 1.58584,
+          "q95": 1.7243
+        },
+        "6dB": {
+          "mean": 1.64204,
+          "q95": 1.88839
+        }
+      }
+    },
+    "fold_hold_box": {
+      "B0": {
+        "1.5dB": {
+          "mean": 1.51869,
+          "q95": 1.57103
+        },
+        "3dB": {
+          "mean": 1.52906,
+          "q95": 1.61508
+        },
+        "6dB": {
+          "mean": 1.58977,
+          "q95": 1.78086
+        }
+      },
+      "B1": {
+        "1.5dB": {
+          "mean": 1.53146,
+          "q95": 1.58452
+        },
+        "3dB": {
+          "mean": 1.54145,
+          "q95": 1.6271
+        },
+        "6dB": {
+          "mean": 1.60255,
+          "q95": 1.80132
+        }
+      },
+      "B2": {
+        "1.5dB": {
+          "mean": 1.57965,
+          "q95": 1.63028
+        },
+        "3dB": {
+          "mean": 1.58952,
+          "q95": 1.67471
+        },
+        "6dB": {
+          "mean": 1.64862,
+          "q95": 1.84335
+        }
+      },
+      "M1_feet_boundary": {
+        "1.5dB": {
+          "mean": 1.53185,
+          "q95": 1.58471
+        },
+        "3dB": {
+          "mean": 1.54185,
+          "q95": 1.62765
+        },
+        "6dB": {
+          "mean": 1.60288,
+          "q95": 1.79933
+        }
+      },
+      "M2_shield_connectivity": {
+        "1.5dB": {
+          "mean": 1.53037,
+          "q95": 1.58184
+        },
+        "3dB": {
+          "mean": 1.54046,
+          "q95": 1.62631
+        },
+        "6dB": {
+          "mean": 1.60141,
+          "q95": 1.79373
+        }
+      },
+      "N1_shield_t_half": {
+        "1.5dB": {
+          "mean": 1.07528,
+          "q95": 1.11985
+        },
+        "3dB": {
+          "mean": 1.09639,
+          "q95": 1.17974
+        },
+        "6dB": {
+          "mean": 1.17863,
+          "q95": 1.33466
+        }
+      },
+      "N2_missing_white_box": {
+        "1.5dB": {
+          "mean": 1.53153,
+          "q95": 1.58455
+        },
+        "3dB": {
+          "mean": 1.54152,
+          "q95": 1.62723
+        },
+        "6dB": {
+          "mean": 1.60262,
+          "q95": 1.80078
+        }
+      },
+      "N3_missing_valve_assembly": {
+        "1.5dB": {
+          "mean": 1.48159,
+          "q95": 1.53519
+        },
+        "3dB": {
+          "mean": 1.49252,
+          "q95": 1.58233
+        },
+        "6dB": {
+          "mean": 1.55367,
+          "q95": 1.74696
+        }
+      }
+    },
+    "fold_hold_valve": {
+      "B0": {
+        "1.5dB": {
+          "mean": 1.45509,
+          "q95": 1.51687
+        },
+        "3dB": {
+          "mean": 1.47434,
+          "q95": 1.6077
+        },
+        "6dB": {
+          "mean": 1.5336,
+          "q95": 1.77139
+        }
+      },
+      "B1": {
+        "1.5dB": {
+          "mean": 1.69698,
+          "q95": 1.76321
+        },
+        "3dB": {
+          "mean": 1.71302,
+          "q95": 1.84474
+        },
+        "6dB": {
+          "mean": 1.76176,
+          "q95": 2.03301
+        }
+      },
+      "B2": {
+        "1.5dB": {
+          "mean": 1.70065,
+          "q95": 1.76842
+        },
+        "3dB": {
+          "mean": 1.71634,
+          "q95": 1.84906
+        },
+        "6dB": {
+          "mean": 1.76459,
+          "q95": 2.03731
+        }
+      },
+      "M1_feet_boundary": {
+        "1.5dB": {
+          "mean": 1.47089,
+          "q95": 1.5411
+        },
+        "3dB": {
+          "mean": 1.49053,
+          "q95": 1.63559
+        },
+        "6dB": {
+          "mean": 1.54561,
+          "q95": 1.79823
+        }
+      },
+      "M2_shield_connectivity": {
+        "1.5dB": {
+          "mean": 1.73143,
+          "q95": 1.79845
+        },
+        "3dB": {
+          "mean": 1.74651,
+          "q95": 1.87847
+        },
+        "6dB": {
+          "mean": 1.79537,
+          "q95": 2.07632
+        }
+      },
+      "N1_shield_t_half": {
+        "1.5dB": {
+          "mean": 1.76632,
+          "q95": 1.83241
+        },
+        "3dB": {
+          "mean": 1.78518,
+          "q95": 1.90341
+        },
+        "6dB": {
+          "mean": 1.83449,
+          "q95": 2.12331
+        }
+      },
+      "N2_missing_white_box": {
+        "1.5dB": {
+          "mean": 1.71029,
+          "q95": 1.7767
+        },
+        "3dB": {
+          "mean": 1.72615,
+          "q95": 1.85722
+        },
+        "6dB": {
+          "mean": 1.77441,
+          "q95": 2.0468
+        }
+      },
+      "N3_missing_valve_assembly": {
+        "1.5dB": {
+          "mean": 0.43041,
+          "q95": 0.49523
+        },
+        "3dB": {
+          "mean": 0.48539,
+          "q95": 0.60424
+        },
+        "6dB": {
+          "mean": 0.66032,
+          "q95": 0.8724
+        }
+      }
+    }
+  },
+  "pairwise_6db_flip_fraction": {
+    "fold_hold_interface": {
+      "B0__vs__B1": 0.365,
+      "B0__vs__B2": 0.2275,
+      "B0__vs__M1_feet_boundary": 0.3275,
+      "B0__vs__M2_shield_connectivity": 0.285,
+      "B1__vs__B2": 0.3025,
+      "B1__vs__M1_feet_boundary": 0.435,
+      "B1__vs__M2_shield_connectivity": 0.0025,
+      "B2__vs__M1_feet_boundary": 0.2475,
+      "B2__vs__M2_shield_connectivity": 0.19,
+      "M1_feet_boundary__vs__M2_shield_connectivity": 0.0
+    },
+    "fold_hold_shield_mid": {
+      "B0__vs__B1": 0.1125,
+      "B0__vs__B2": 0.13,
+      "B0__vs__M1_feet_boundary": 0.1775,
+      "B0__vs__M2_shield_connectivity": 0.0675,
+      "B1__vs__B2": 0.18,
+      "B1__vs__M1_feet_boundary": 0.0025,
+      "B1__vs__M2_shield_connectivity": 0.0075,
+      "B2__vs__M1_feet_boundary": 0.29,
+      "B2__vs__M2_shield_connectivity": 0.1375,
+      "M1_feet_boundary__vs__M2_shield_connectivity": 0.005
+    },
+    "fold_hold_top_left": {
+      "B0__vs__B1": 0.0,
+      "B0__vs__B2": 0.0025,
+      "B0__vs__M1_feet_boundary": 0.0075,
+      "B0__vs__M2_shield_connectivity": 0.1525,
+      "B1__vs__B2": 0.1625,
+      "B1__vs__M1_feet_boundary": 0.5125,
+      "B1__vs__M2_shield_connectivity": 0.265,
+      "B2__vs__M1_feet_boundary": 0.52,
+      "B2__vs__M2_shield_connectivity": 0.2325,
+      "M1_feet_boundary__vs__M2_shield_connectivity": 0.3125
+    },
+    "fold_hold_box": {
+      "B0__vs__B1": 0.1875,
+      "B0__vs__B2": 0.0,
+      "B0__vs__M1_feet_boundary": 0.14,
+      "B0__vs__M2_shield_connectivity": 0.13,
+      "B1__vs__B2": 0.0,
+      "B1__vs__M1_feet_boundary": 0.39,
+      "B1__vs__M2_shield_connectivity": 0.3625,
+      "B2__vs__M1_feet_boundary": 0.0,
+      "B2__vs__M2_shield_connectivity": 0.0,
+      "M1_feet_boundary__vs__M2_shield_connectivity": 0.285
+    },
+    "fold_hold_valve": {
+      "B0__vs__B1": 0.0,
+      "B0__vs__B2": 0.0,
+      "B0__vs__M1_feet_boundary": 0.355,
+      "B0__vs__M2_shield_connectivity": 0.0,
+      "B1__vs__B2": 0.3375,
+      "B1__vs__M1_feet_boundary": 0.0,
+      "B1__vs__M2_shield_connectivity": 0.0025,
+      "B2__vs__M1_feet_boundary": 0.0,
+      "B2__vs__M2_shield_connectivity": 0.01,
+      "M1_feet_boundary__vs__M2_shield_connectivity": 0.0
+    }
+  },
+  "forcing_color_sd_db": [
+    1.5,
+    3.0,
+    6.0
+  ],
+  "required_arm_db": 6.0,
+  "role": "supports or contradicts the tap-feature ordering; cannot rescue a failed tap result"
+}

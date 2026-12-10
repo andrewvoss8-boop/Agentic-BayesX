@@ -1,0 +1,33 @@
+{
+ "V1_affine_pid302": {
+  "max_rel_err": 6.836746119779865e-16,
+  "bar": 1e-09,
+  "pass": true
+ },
+ "V1_affine_pid601": {
+  "max_rel_err": 6.191797054767236e-16,
+  "bar": 1e-09,
+  "pass": true
+ },
+ "V2_menu_identity": {
+  "keys_equal": true,
+  "max_abs_diff": 0.0,
+  "bar": 0.0,
+  "pass": true
+ },
+ "ts": "2026-07-20T10:05:01",
+ "V4_basis_sanity": {
+  "max_rel_freq_err_sub520": 2.3244412482470445e-05,
+  "bar": 0.0001,
+  "max_rel_freq_err_full": 2.3244412482470445e-05,
+  "n_sub520": 167,
+  "pass": true,
+  "rule": "decisions_log D2 (search-device sanity vs incumbent; basis exact-by-construction; scores never use it)",
+  "n": 194
+ },
+ "V3_jax_forward_identity": {
+  "max_abs_log10H_err": 6.31095176117924e-11,
+  "bar": 1e-08,
+  "pass": true
+ }
+}

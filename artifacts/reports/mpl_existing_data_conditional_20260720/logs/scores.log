@@ -1,0 +1,15 @@
+[scores] fold_hold_interface done (169s)
+[scores] fold_hold_shield_mid done (364s)
+[scores] fold_hold_top_left done (568s)
+[scores] fold_hold_box done (767s)
+[scores] fold_hold_valve done (982s)
+Traceback (most recent call last):
+  File "/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/mpl_existing_data_conditional_20260720/code/scores.py", line 363, in <module>
+    raise SystemExit(main())
+  File "/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/mpl_existing_data_conditional_20260720/code/scores.py", line 231, in main
+    sw[fold] = weights_from(lz2, fold, PHYSICAL)
+  File "/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/mpl_existing_data_conditional_20260720/code/scores.py", line 207, in weights_from
+    z = np.array([lz[m][fold]["mean"] for m in models])
+  File "/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/mpl_existing_data_conditional_20260720/code/scores.py", line 207, in <listcomp>
+    z = np.array([lz[m][fold]["mean"] for m in models])
+KeyError: 'fold_hold_interface'

@@ -1,0 +1,62 @@
+{
+ "cid": "calib_m_xpos_990x",
+ "track": "calibrated",
+ "round": 0,
+ "cls": "element_formulation",
+ "ops": [
+  {
+   "op": "formulation",
+   "pids": [
+    601
+   ],
+   "name": "cal601",
+   "br_scale": 1.2071022576959385,
+   "ts_t": 4.9999658266600315
+  },
+  {
+   "op": "formulation",
+   "pids": [
+    401
+   ],
+   "name": "cal401",
+   "br_scale": 0.70677289836719,
+   "ts_t": 4.9999743992724905
+  },
+  {
+   "op": "formulation",
+   "pids": [
+    302
+   ],
+   "name": "cal302",
+   "br_scale": 0.9176345922078227,
+   "ts_t": 4.9999743992724905
+  },
+  {
+   "op": "formulation",
+   "pids": [
+    501
+   ],
+   "name": "cal501",
+   "br_scale": 1.2788645503493454,
+   "ts_t": 0.8333589340608426
+  },
+  {
+   "op": "formulation",
+   "pids": [
+    301
+   ],
+   "name": "cal301",
+   "br_scale": 1.3999999986,
+   "ts_t": 4.9999743992724905
+  },
+  {
+   "op": "formulation",
+   "pids": [
+    701
+   ],
+   "name": "cal701",
+   "br_scale": 1.0765254909215913,
+   "ts_t": 4.999966837634013
+  }
+ ]
+}

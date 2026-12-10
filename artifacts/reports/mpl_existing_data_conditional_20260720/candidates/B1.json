@@ -1,0 +1,21 @@
+{
+  "candidate_id": "B1",
+  "version": "1.0.0",
+  "role": "property-update control (required)",
+  "finalist_eligible": true,
+  "fix_feet": true,
+  "updatable_by_common_property_vector": true,
+  "common_property_parameters": [
+    "K_shield_bend",
+    "K_shield_mem",
+    "K_beam_wall",
+    "K_beam_rest",
+    "K_plate_bend",
+    "K_bush_joints"
+  ],
+  "class_defining_fixed_scalars": {},
+  "class_defining_overlaps_common": [],
+  "effective_scalar_rule": "effective = class_defining_value(default 1.0) * exp(theta_g) for common params; class-defining-only params are fixed",
+  "reversible": true,
+  "base": "artifacts/reports/mpl_stand_fem_rebuild_20260611/out/model (nominal_scalars)"
+}

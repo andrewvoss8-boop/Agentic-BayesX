@@ -1,0 +1,126 @@
+{
+  "overall": "GREEN",
+  "validated_object_count": 20,
+  "results": [
+    {
+      "artifact": "out/candidates/b0_nominal.json",
+      "schema": "candidate.schema.json",
+      "status": "GREEN",
+      "errors": []
+    },
+    {
+      "artifact": "out/candidates/b2_d43_demo.json",
+      "schema": "candidate.schema.json",
+      "status": "GREEN",
+      "errors": []
+    },
+    {
+      "artifact": "out/candidates/p_boundary_feet_springs.json",
+      "schema": "candidate.schema.json",
+      "status": "GREEN",
+      "errors": []
+    },
+    {
+      "artifact": "out/candidates/p_geometry_shield_t_half.json",
+      "schema": "candidate.schema.json",
+      "status": "GREEN",
+      "errors": []
+    },
+    {
+      "artifact": "out/candidates/p_missing_valve_assembly.json",
+      "schema": "candidate.schema.json",
+      "status": "GREEN",
+      "errors": []
+    },
+    {
+      "artifact": "out/candidates/p_missing_white_box.json",
+      "schema": "candidate.schema.json",
+      "status": "GREEN",
+      "errors": []
+    },
+    {
+      "artifact": "condition_registry.json[0]",
+      "schema": "condition.schema.json",
+      "status": "GREEN",
+      "errors": []
+    },
+    {
+      "artifact": "condition_registry.json[1]",
+      "schema": "condition.schema.json",
+      "status": "GREEN",
+      "errors": []
+    },
+    {
+      "artifact": "condition_registry.json[2]",
+      "schema": "condition.schema.json",
+      "status": "GREEN",
+      "errors": []
+    },
+    {
+      "artifact": "condition_registry.json[3]",
+      "schema": "condition.schema.json",
+      "status": "GREEN",
+      "errors": []
+    },
+    {
+      "artifact": "condition_registry.json[4]",
+      "schema": "condition.schema.json",
+      "status": "GREEN",
+      "errors": []
+    },
+    {
+      "artifact": "condition_registry.json[5]",
+      "schema": "condition.schema.json",
+      "status": "GREEN",
+      "errors": []
+    },
+    {
+      "artifact": "condition_registry.json[6]",
+      "schema": "condition.schema.json",
+      "status": "GREEN",
+      "errors": []
+    },
+    {
+      "artifact": "condition_registry.json[7]",
+      "schema": "condition.schema.json",
+      "status": "GREEN",
+      "errors": []
+    },
+    {
+      "artifact": "condition_registry.json[8]",
+      "schema": "condition.schema.json",
+      "status": "GREEN",
+      "errors": []
+    },
+    {
+      "artifact": "condition_registry.json[9]",
+      "schema": "condition.schema.json",
+      "status": "GREEN",
+      "errors": []
+    },
+    {
+      "artifact": "condition_registry.json[10]",
+      "schema": "condition.schema.json",
+      "status": "GREEN",
+      "errors": []
+    },
+    {
+      "artifact": "condition_registry.json[11]",
+      "schema": "condition.schema.json",
+      "status": "GREEN",
+      "errors": []
+    },
+    {
+      "artifact": "condition_registry.json[12]",
+      "schema": "condition.schema.json",
+      "status": "GREEN",
+      "errors": []
+    },
+    {
+      "artifact": "RUN_STATE.json",
+      "schema": "run_state.schema.json",
+      "status": "GREEN",
+      "errors": []
+    }
+  ]
+}

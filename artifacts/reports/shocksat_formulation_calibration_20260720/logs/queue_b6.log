@@ -1,0 +1,44 @@
+basis exists (resume-skip)
+proj exists (resume-skip)
+V3 max |dlog10H| = 6.31e-11 (bar 1e-8) pass=True
+resume-skip /Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/calib/fold_m_xpos_990x/phi.json
+resume-skip /Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/calib/fold_m_zpos_990z/phi.json
+resume-skip /Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/calib/fold_m_ypos_990y/phi.json
+resume-skip /Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/calib/fold_m_zpos_900z/phi.json
+/Users/avoss/Library/Python/3.9/lib/python/site-packages/jax/_src/lax/lax.py:2785: ComplexWarning: Casting complex values to real discards the imaginary part
+  x_bar = _convert_element_type(x_bar, x.aval.dtype, x.aval.weak_type)
+/Users/avoss/Library/Python/3.9/lib/python/site-packages/jax/_src/lax/lax.py:2785: ComplexWarning: Casting complex values to real discards the imaginary part
+  x_bar = _convert_element_type(x_bar, x.aval.dtype, x.aval.weak_type)
+{
+ "label": "fold_m_xpos_990x_formulation_posterior",
+ "sampler": "numpyro NUTS dense-mass",
+ "n_chains": 4,
+ "num_warmup": 1000,
+ "num_samples": 1000,
+ "target_accept": 0.9,
+ "max_rhat": 24.51435151862262,
+ "min_ess": 2.0039808467776496,
+ "divergence_frac": 0.001,
+ "converged": false,
+ "dims": 12,
+ "seed": 20260720,
+ "wall_s": 14539.8,
+ "ts": "2026-07-20T20:43:10",
+ "float64": true
+}
+Traceback (most recent call last):
+  File "/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/code/run_stages2.py", line 305, in <module>
+    {"calib_score": cmd_calib_score, "calib_refit": cmd_calib_refit,
+  File "/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/code/run_stages2.py", line 48, in cmd_calib_score
+    spec, phi = _phi_spec(fold)
+  File "/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/code/run_stages2.py", line 36, in _phi_spec
+    "br_scale": float(np.clip(br, 0.7, 1.4)), "ts_t": float(np.clip(ts, TS0, 5.0))})
+  File "/Users/avoss/Library/Python/3.9/lib/python/site-packages/numpy/core/fromnumeric.py", line 2169, in clip
+    return _wrapfunc(a, 'clip', a_min, a_max, out=out, **kwargs)
+  File "/Users/avoss/Library/Python/3.9/lib/python/site-packages/numpy/core/fromnumeric.py", line 56, in _wrapfunc
+    return _wrapit(obj, method, *args, **kwds)
+  File "/Users/avoss/Library/Python/3.9/lib/python/site-packages/numpy/core/fromnumeric.py", line 45, in _wrapit
+    result = getattr(asarray(obj), method)(*args, **kwds)
+  File "/Users/avoss/Library/Python/3.9/lib/python/site-packages/numpy/core/_methods.py", line 99, in _clip
+    return um.clip(a, min, max, out=out, **kwargs)
+numpy.core._exceptions.UFuncTypeError: ufunc 'clip' did not contain a loop with signature matching types (dtype('<U1'), dtype('float64'), dtype('float64')) -> None

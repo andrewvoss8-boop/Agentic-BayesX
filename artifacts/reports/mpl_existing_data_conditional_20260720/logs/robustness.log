@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/mpl_existing_data_conditional_20260720/code/robustness.py", line 288, in <module>
+    raise SystemExit(main())
+  File "/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/mpl_existing_data_conditional_20260720/code/robustness.py", line 147, in main
+    base = (acoustic_loss[fold][a]["6dB"]["mean"] <= acoustic_loss[fold][b]["6dB"]["mean"])
+KeyError: '6dB'

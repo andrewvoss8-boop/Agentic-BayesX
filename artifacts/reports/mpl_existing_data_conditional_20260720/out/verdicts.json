@@ -1,0 +1,217 @@
+{
+  "run_id": "mpl_existing_data_conditional_20260720",
+  "overall_scientific_status": "YELLOW",
+  "headline": "plausibility_set",
+  "conditional_preference": {
+    "B0": {
+      "folds_beating_B1_by_2se": 3,
+      "per_fold": {
+        "fold_hold_interface": {
+          "mean_diff": -0.23468,
+          "se": 0.0011,
+          "beats_2se": false
+        },
+        "fold_hold_shield_mid": {
+          "mean_diff": 0.49034,
+          "se": 0.00773,
+          "beats_2se": true
+        },
+        "fold_hold_top_left": {
+          "mean_diff": 0.50415,
+          "se": 0.00246,
+          "beats_2se": true
+        },
+        "fold_hold_box": {
+          "mean_diff": -1.2759,
+          "se": 0.00575,
+          "beats_2se": false
+        },
+        "fold_hold_valve": {
+          "mean_diff": 1.11336,
+          "se": 0.00029,
+          "beats_2se": true
+        }
+      },
+      "coverage_rule_ok": false,
+      "replication_seed_ok": false,
+      "acoustic_6db_reversed_families": 1,
+      "conditionally_preferred": false
+    },
+    "B2": {
+      "folds_beating_B1_by_2se": 2,
+      "per_fold": {
+        "fold_hold_interface": {
+          "mean_diff": -0.17203,
+          "se": 0.0011,
+          "beats_2se": false
+        },
+        "fold_hold_shield_mid": {
+          "mean_diff": -0.35767,
+          "se": 0.01078,
+          "beats_2se": false
+        },
+        "fold_hold_top_left": {
+          "mean_diff": 0.84515,
+          "se": 0.00564,
+          "beats_2se": true
+        },
+        "fold_hold_box": {
+          "mean_diff": 1.39535,
+          "se": 0.01129,
+          "beats_2se": true
+        },
+        "fold_hold_valve": {
+          "mean_diff": -0.28488,
+          "se": 7e-05,
+          "beats_2se": false
+        }
+      },
+      "coverage_rule_ok": false,
+      "replication_seed_ok": false,
+      "acoustic_6db_reversed_families": 2,
+      "conditionally_preferred": false
+    },
+    "M1_feet_boundary": {
+      "folds_beating_B1_by_2se": 2,
+      "per_fold": {
+        "fold_hold_interface": {
+          "mean_diff": 0.02079,
+          "se": 0.00024,
+          "beats_2se": true
+        },
+        "fold_hold_shield_mid": {
+          "mean_diff": -0.0839,
+          "se": 0.00104,
+          "beats_2se": false
+        },
+        "fold_hold_top_left": {
+          "mean_diff": 0.36897,
+          "se": 0.00355,
+          "beats_2se": true
+        },
+        "fold_hold_box": {
+          "mean_diff": -0.14718,
+          "se": 0.00069,
+          "beats_2se": false
+        },
+        "fold_hold_valve": {
+          "mean_diff": -0.28488,
+          "se": 7e-05,
+          "beats_2se": false
+        }
+      },
+      "coverage_rule_ok": false,
+      "replication_seed_ok": false,
+      "acoustic_6db_reversed_families": 2,
+      "conditionally_preferred": false
+    },
+    "M2_shield_connectivity": {
+      "folds_beating_B1_by_2se": 2,
+      "per_fold": {
+        "fold_hold_interface": {
+          "mean_diff": -0.04218,
+          "se": 0.00024,
+          "beats_2se": false
+        },
+        "fold_hold_shield_mid": {
+          "mean_diff": 0.18829,
+          "se": 0.00499,
+          "beats_2se": true
+        },
+        "fold_hold_top_left": {
+          "mean_diff": 0.8914,
+          "se": 0.00854,
+          "beats_2se": true
+        },
+        "fold_hold_box": {
+          "mean_diff": -0.22962,
+          "se": 0.00566,
+          "beats_2se": false
+        },
+        "fold_hold_valve": {
+          "mean_diff": 0.0,
+          "se": 0.0,
+          "beats_2se": false
+        }
+      },
+      "coverage_rule_ok": false,
+      "replication_seed_ok": false,
+      "acoustic_6db_reversed_families": 2,
+      "conditionally_preferred": false
+    }
+  },
+  "plausibility_set": [
+    "B2"
+  ],
+  "plausibility_set_rule": "within 2 paired bootstrap SE of the best mean held-out loss",
+  "property_update_value_B1_over_B0": {
+    "folds_beating_2se": 2,
+    "per_fold": {
+      "fold_hold_interface": {
+        "mean_diff": 0.23468,
+        "se": 0.0011,
+        "beats_2se": true
+      },
+      "fold_hold_shield_mid": {
+        "mean_diff": -0.49034,
+        "se": 0.00773,
+        "beats_2se": false
+      },
+      "fold_hold_top_left": {
+        "mean_diff": -0.50415,
+        "se": 0.00246,
+        "beats_2se": false
+      },
+      "fold_hold_box": {
+        "mean_diff": 1.2759,
+        "se": 0.00575,
+        "beats_2se": true
+      },
+      "fold_hold_valve": {
+        "mean_diff": -1.11336,
+        "se": 0.00029,
+        "beats_2se": false
+      }
+    },
+    "coverage_ok": true,
+    "adds_conditional_value": false
+  },
+  "B2_distinguishable_from_B1": {
+    "folds_beating_2se": 2,
+    "per_fold": {
+      "fold_hold_interface": {
+        "mean_diff": -0.17203,
+        "se": 0.0011,
+        "beats_2se": false
+      },
+      "fold_hold_shield_mid": {
+        "mean_diff": -0.35767,
+        "se": 0.01078,
+        "beats_2se": false
+      },
+      "fold_hold_top_left": {
+        "mean_diff": 0.84515,
+        "se": 0.00564,
+        "beats_2se": true
+      },
+      "fold_hold_box": {
+        "mean_diff": 1.39535,
+        "se": 0.01129,
+        "beats_2se": true
+      },
+      "fold_hold_valve": {
+        "mean_diff": -0.28488,
+        "se": 7e-05,
+        "beats_2se": false
+      }
+    },
+    "distinguishable": false
+  },
+  "negative_controls_excluded": [
+    "N1_shield_t_half",
+    "N2_missing_white_box",
+    "N3_missing_valve_assembly"
+  ],
+  "sampler_established": false,
+  "language": "The existing records support this plausibility set; they do not resolve a unique model beyond empirical and forcing uncertainty."
+}

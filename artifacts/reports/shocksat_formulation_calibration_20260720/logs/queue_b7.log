@@ -1,0 +1,36 @@
+basis exists (resume-skip)
+proj exists (resume-skip)
+V3 max |dlog10H| = 6.31e-11 (bar 1e-8) pass=True
+resume-skip /Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/calib/fold_m_xpos_990x/phi.json
+resume-skip /Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/calib/fold_m_zpos_990z/phi.json
+resume-skip /Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/calib/fold_m_ypos_990y/phi.json
+resume-skip /Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/calib/fold_m_zpos_900z/phi.json
+[calib/m_xpos_990x] exact sub200 +0.2850 (951s)
+[calib/m_zpos_990z] exact sub200 +0.5787 (1006s)
+[calib/m_ypos_990y] exact sub200 +0.0786 (1153s)
+[calib/m_zpos_900z] exact sub200 -0.3273 (1307s)
+[calib_refit/m_xpos_990x] +0.2800 (16252s)
+[calib_refit/m_zpos_990z] -0.1863 (20132s)
+/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_modelform_pilot_20260716/code/finalists.py:50: RuntimeWarning: overflow encountered in exp
+  th = np.exp(lt)
+[calib_refit/m_ypos_990y] +0.0755 (15616s)
+[calib_refit/m_zpos_900z] +0.0600 (36332s)
+spec written: rprior_d0
+spec written: rprior_d1
+spec written: rprior_d2
+spec written: rprior_d3
+spec written: rprior_d4
+spec written: rprior_d5
+[3/8] rprior_d0
+[rprior_d0] random_prior/element_formulation: exact sub200 +0.1600 (spot 1.11e-07%, 1040s)
+5 pending
+[4/8] rprior_d1
+[rprior_d1] random_prior/element_formulation: exact sub200 +0.1530 (spot 6.82e-08%, 12778s)
+4 pending
+[5/8] rprior_d2
+[rprior_d2] random_prior/element_formulation: exact sub200 +0.0900 (spot 1.18e-07%, 6730s)
+3 pending
+[6/8] rprior_d3
+[rprior_d3] random_prior/element_formulation: exact sub200 +0.1449 (spot 1.02e-07%, 1319s)
+2 pending
+[7/8] rprior_d4

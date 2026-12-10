@@ -1,0 +1,174 @@
+== INIT: hash + verify all frozen inputs against predecessor locks ==
+INIT OK: 13 raw records verified, predecessor locks intact, 26 model matrices + 6 code artifacts hashed.
+== FREEZE: regenerate frozen candidate specs (reproducible; menu frozen) ==
+wrote 8 candidate specs to /Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/mpl_existing_data_conditional_20260720/candidates
+== verify checker is unmodified (SHA-locked) ==
+check.py: OK
+check_config.json: OK
+== FEATURES: observed tap features + empirical discrepancy floors ==
+{
+  "global_q95_fresh": 0.71171,
+  "inherited_floor": 0.7171801071,
+  "observed_counts": {
+    "interface__interface": 1,
+    "interface__engine": 2,
+    "interface__shield": 3,
+    "interface__top_left": 2,
+    "shield__interface": 3,
+    "shield__shield": 3,
+    "shield__engine": 15,
+    "shield__top_left": 4,
+    "top_left__interface": 3,
+    "top_left__shield": 4,
+    "top_left__engine": 14,
+    "top_left__top_left": 3,
+    "box_left__engine": 8,
+    "box_right__engine": 6,
+    "valve__engine": 11
+  },
+  "tau_fold": {
+    "fold_hold_interface": 0.875767,
+    "fold_hold_shield_mid": 0.784667,
+    "fold_hold_top_left": 0.807138,
+    "fold_hold_box": 0.71718,
+    "fold_hold_valve": 0.71718
+  }
+}
+== MENU: V-gates + nominal/basis solves (reuses checkpoints) ==
+[menu] nominal solve B0
+[menu] B0: 153 modes <= 300.0 Hz
+[menu] nominal solve B2
+[menu] B2: 153 modes <= 300.0 Hz
+[menu] nominal solve M1_feet_boundary
+[menu] M1_feet_boundary: 153 modes <= 300.0 Hz
+[menu] nominal solve M2_shield_connectivity
+[menu] M2_shield_connectivity: 153 modes <= 300.0 Hz
+[menu] nominal solve N1_shield_t_half
+[menu] N1_shield_t_half: 153 modes <= 300.0 Hz
+[menu] nominal solve N2_missing_white_box
+[menu] N2_missing_white_box: 148 modes <= 300.0 Hz
+[menu] nominal solve N3_missing_valve_assembly
+[menu] N3_missing_valve_assembly: 149 modes <= 300.0 Hz
+{
+  "all_green": true,
+  "gate_status": {
+    "V1_identity_B0": "GREEN",
+    "V1_identity_B2": "GREEN",
+    "V1_identity_M1_feet_boundary": "GREEN",
+    "V1_identity_N1_shield_t_half": "GREEN",
+    "V1_identity_N2_missing_white_box": "GREEN",
+    "V1_identity_N3_missing_valve_assembly": "GREEN",
+    "V1_identity_M2_reversibility": "GREEN",
+    "V2_rigid_body": "GREEN",
+    "V3_positive_finite_B0": "GREEN",
+    "V3_positive_finite_B2": "GREEN",
+    "V3_positive_finite_M1_feet_boundary": "GREEN",
+    "V3_positive_finite_M2_shield_connectivity": "GREEN",
+    "V3_positive_finite_N1_shield_t_half": "GREEN",
+    "V3_positive_finite_N2_missing_white_box": "GREEN",
+    "V3_positive_finite_N3_missing_valve_assembly": "GREEN",
+    "V4a_reduced_identity_B0": "GREEN",
+    "V4b_perturbation_B0": "GREEN",
+    "V4a_reduced_identity_B2": "GREEN",
+    "V4b_perturbation_B2": "GREEN",
+    "V4a_reduced_identity_M1_feet_boundary": "GREEN",
+    "V4b_perturbation_M1_feet_boundary": "GREEN",
+    "V4a_reduced_identity_M2_shield_connectivity": "GREEN",
+    "V4b_perturbation_M2_shield_connectivity": "GREEN",
+    "V4a_reduced_identity_N1_shield_t_half": "GREEN",
+    "V4b_perturbation_N1_shield_t_half": "GREEN",
+    "V4a_reduced_identity_N2_missing_white_box": "GREEN",
+    "V4b_perturbation_N2_missing_white_box": "GREEN",
+    "V4a_reduced_identity_N3_missing_valve_assembly": "GREEN",
+    "V4b_perturbation_N3_missing_valve_assembly": "GREEN",
+    "V5_resolution_B0": "GREEN",
+    "element_patch_known_answer": "GREEN"
+  }
+}
+== UPDATE: known-answer + TMCMC sweep (reuses checkpoints; ~1 h if recomputing) ==
+[tmcmc] all runs complete
+== diagnostics ==
+{
+  "numerically_established": false,
+  "n_runs": 42,
+  "ordering_stable": false
+}
+== EXACT + scoring (budget-ledgered full-order confirmations) ==
+[scores] fold_hold_interface done (3s)
+[scores] fold_hold_shield_mid done (23s)
+[scores] fold_hold_top_left done (43s)
+[scores] fold_hold_box done (51s)
+[scores] fold_hold_valve done (69s)
+[scores] core scoring done (84s)
+[scores] finalists=['B2'] eigensolves=50 (84s)
+== identifiability (strain energy written by MENU; FIM here) ==
+{
+  "n_above": {
+    "fold_hold_interface": 3,
+    "fold_hold_shield_mid": 3,
+    "fold_hold_top_left": 3,
+    "fold_hold_box": 3,
+    "fold_hold_valve": 3
+  },
+  "classes": {
+    "K_shield_bend": "in_load_path_above_floor",
+    "K_shield_mem": "in_load_path_below_discrepancy_floor",
+    "K_beam_wall": "in_load_path_above_floor",
+    "K_beam_rest": "in_load_path_above_floor",
+    "K_plate_bend": "in_load_path_below_discrepancy_floor",
+    "K_bush_joints": "in_load_path_above_floor"
+  }
+}
+== ROBUSTNESS: acoustic 1.5/3/6 dB + sensitivity axes ==
+[robust] acoustic done
+[robust] sensitivity done
+== figures (Tufte checklist; see tufte_lint.txt) ==
+[figs] fig01 done
+[figs] fig02 done
+[figs] fig03 done
+[figs] fig04 done
+[figs] fig05 done
+[figs] fig06 done
+[figs] fig07 done
+[figs] fig08 done
+[figs] fig09 done
+[figs] fig10 done
+== finalize: verdicts/registry/runtime/manifest/figure QA ==
+{
+  "headline": "plausibility_set",
+  "finalists": [
+    "B2"
+  ],
+  "B1_over_B0": false,
+  "sampler_established": false,
+  "figure_qa_all_pass": true
+}
+== CHECKER (immutable; exits nonzero only on RED) ==
+{
+  "overall": "YELLOW",
+  "counts": {
+    "GREEN": 16,
+    "YELLOW": 2,
+    "RED": 0
+  },
+  "science_complete": true
+}
+  [GREEN] inputs.raw_records: 13 raw records match predecessor locks
+  [GREEN] inputs.predecessor_locks: predecessor PRECHECK/config/registry intact
+  [GREEN] inputs.frozen_model: frozen model meta/arrays intact
+  [GREEN] inputs.registry_copy: condition_registry copied without change
+  [GREEN] freeze.artifacts: all freeze artifacts present
+  [GREEN] freeze.candidate_specs: all candidate specs present
+  [GREEN] freeze.menu_integrity: menu frozen, controls excluded, common vector correct
+  [GREEN] science.artifacts: all required science artifacts present
+  [GREEN] science.floor: every fold tau >= empirical minimum
+  [GREEN] science.query_log: zero adaptive/vault queries
+  [GREEN] science.recompute_paired: paired-bootstrap arithmetic reproduced (n_beat={'B0': 3, 'B2': 2, 'M1_feet_boundary': 2, 'M2_shield_connectivity': 2, 'N1_shield_t_half': 5, 'N2_missing_white_box': 1, 'N3_missing_valve_assembly': 2})
+  [YELLOW] science.verdict_tier: scientific status 'YELLOW' (honest, within YELLOW ceiling)
+  [YELLOW] science.sampler: generalized posterior not numerically established (honest); prior ensemble retained
+  [GREEN] science.identifiability: strain-energy + FIM at realized floor present
+  [GREEN] science.data_removal: data-removal widening consistent (worst ratio 0.5167)
+  [GREEN] science.exact_gap: exact confirmation present; gap inflated into predictive uncertainty
+  [GREEN] science.language_ceiling: no claim above YELLOW ceiling; disclaimers present
+  [GREEN] science.figures_runtime: figures QA + runtime accounting valid
+REPLAY_EXIT=0

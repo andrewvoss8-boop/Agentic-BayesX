@@ -1,0 +1,21 @@
+{
+ "attempts": [
+  {
+   "label": "fold_m_xpos_990x_formulation_posterior",
+   "sampler": "numpyro NUTS dense-mass",
+   "n_chains": 4,
+   "num_warmup": 1000,
+   "num_samples": 1000,
+   "target_accept": 0.9,
+   "max_rhat": 24.51435151862262,
+   "min_ess": 2.0039808467776496,
+   "divergence_frac": 0.001,
+   "converged": false,
+   "dims": 12,
+   "seed": 20260720,
+   "wall_s": 14539.8,
+   "ts": "2026-07-20T20:43:10",
+   "float64": true
+  }
+ ]
+}

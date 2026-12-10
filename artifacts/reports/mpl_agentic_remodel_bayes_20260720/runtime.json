@@ -1,0 +1,18 @@
+{
+  "active_runtime_s": 484.2223563194275,
+  "elapsed_wallclock_s": 5802.090895,
+  "active_runtime_components": {
+    "first_serial_audit_six_eigensolves_and_aborted_unwritten_postprocess_s": 407.0,
+    "completed_stage0_and_replay_runs_s": 73.22235631942749,
+    "precheck_plot_lint_package_approx_s": 4.0
+  },
+  "completed_stage0_runtime_samples_s": [
+    39.532294273376465,
+    16.223814964294434,
+    17.466247081756592
+  ],
+  "accounting_note": "The active total is the exact sum of the displayed components. The first component is the last sampled process elapsed time before the postprocess-only restart; completed Stage-0 run times are parsed from logs/stage0.log. Small orchestration commands are explicitly approximate because the command runner did not preserve their individual timings.",
+  "machine": "Mac CPU, 16 GB memory",
+  "blas_threads": 1,
+  "float_precision": "float64"
+}

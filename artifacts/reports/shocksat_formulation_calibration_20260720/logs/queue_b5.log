@@ -1,0 +1,17 @@
+basis exists (resume-skip)
+proj exists (resume-skip)
+V3 max |dlog10H| = 6.31e-11 (bar 1e-8) pass=True
+/Users/avoss/Library/Python/3.9/lib/python/site-packages/jax/_src/lax/lax.py:2785: ComplexWarning: Casting complex values to real discards the imaginary part
+  x_bar = _convert_element_type(x_bar, x.aval.dtype, x.aval.weak_type)
+/Users/avoss/Library/Python/3.9/lib/python/site-packages/jax/_src/lax/lax.py:2785: ComplexWarning: Casting complex values to real discards the imaginary part
+  x_bar = _convert_element_type(x_bar, x.aval.dtype, x.aval.weak_type)
+[m_xpos_990x] MAP br=['1.207', '0.707', '0.918', '1.279', '1.400', '1.077'] ts=['5.00', '5.00', '5.00', '0.83', '5.00', '5.00'] nlp 63928.5 (4s)
+/Users/avoss/Library/Python/3.9/lib/python/site-packages/jax/_src/lax/lax.py:2785: ComplexWarning: Casting complex values to real discards the imaginary part
+  x_bar = _convert_element_type(x_bar, x.aval.dtype, x.aval.weak_type)
+[m_zpos_990z] MAP br=['1.400', '0.749', '0.700', '1.400', '0.700', '1.400'] ts=['5.00', '0.83', '0.83', '5.00', '0.83', '5.00'] nlp 68402.9 (4s)
+resume-skip /Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/calib/fold_m_ypos_990y/phi.json
+resume-skip /Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/calib/fold_m_zpos_900z/phi.json
+/Users/avoss/Library/Python/3.9/lib/python/site-packages/jax/_src/lax/lax.py:2785: ComplexWarning: Casting complex values to real discards the imaginary part
+  x_bar = _convert_element_type(x_bar, x.aval.dtype, x.aval.weak_type)
+/Users/avoss/Library/Python/3.9/lib/python/site-packages/jax/_src/lax/lax.py:2785: ComplexWarning: Casting complex values to real discards the imaginary part
+  x_bar = _convert_element_type(x_bar, x.aval.dtype, x.aval.weak_type)

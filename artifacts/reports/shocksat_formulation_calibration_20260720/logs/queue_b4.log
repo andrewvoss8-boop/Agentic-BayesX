@@ -1,0 +1,13 @@
+basis exists (resume-skip)
+proj exists (resume-skip)
+V3 max |dlog10H| = 6.31e-11 (bar 1e-8) pass=True
+/Users/avoss/Library/Python/3.9/lib/python/site-packages/jax/_src/lax/lax.py:2785: ComplexWarning: Casting complex values to real discards the imaginary part
+  x_bar = _convert_element_type(x_bar, x.aval.dtype, x.aval.weak_type)
+/Users/avoss/Library/Python/3.9/lib/python/site-packages/jax/_src/lax/lax.py:2785: ComplexWarning: Casting complex values to real discards the imaginary part
+  x_bar = _convert_element_type(x_bar, x.aval.dtype, x.aval.weak_type)
+[m_xpos_990x] MAP br=['5.254', '1.211', '0.754', '1.173', '0.617', '0.353'] ts=['0.84', '4.93', '4.97', '5.00', '5.00', '3.02'] nlp 62204.6 (15s)
+/Users/avoss/Library/Python/3.9/lib/python/site-packages/jax/_src/lax/lax.py:2785: ComplexWarning: Casting complex values to real discards the imaginary part
+  x_bar = _convert_element_type(x_bar, x.aval.dtype, x.aval.weak_type)
+[m_zpos_990z] MAP br=['4.135', '0.843', '1.002', '1.587', '1.039', '0.793'] ts=['4.93', '4.92', '4.93', '2.94', '2.89', '2.75'] nlp 67517.3 (14s)
+[m_ypos_990y] MAP br=['2.025', '20.717', '1.105', '0.995', '1.555', '1.020'] ts=['5.00', '5.00', '5.00', '0.83', '5.00', '3.89'] nlp 61736.1 (18s)
+[m_zpos_900z] MAP br=['3.919', '0.381', '1.005', '1.011', '0.982', '1.169'] ts=['2.91', '3.95', '1.72', '2.79', '3.33', '0.83'] nlp 57724.2 (15s)

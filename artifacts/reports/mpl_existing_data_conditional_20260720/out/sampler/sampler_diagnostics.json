@@ -1,0 +1,2922 @@
+{
+  "sampler": "Transitional MCMC (TMCMC), gradient-free population sampler on the loss-tempered generalized posterior; deliberately not the No-U-Turn Sampler (non-differentiable exact feature loss); never labeled as such",
+  "population_seeds": 3,
+  "seeds": [
+    101,
+    102,
+    103
+  ],
+  "n_particles": 150,
+  "move_steps_per_level": 5,
+  "proposal": "0.2^2 x weighted particle covariance (per level)",
+  "numerically_established": false,
+  "d7_disclosure": "acceptance band applied at the FINAL tempering level (see decisions_log D7); rule-as-registered (every level) outcome reported per run",
+  "ordering_stability": {
+    "fold_hold_interface": {
+      "orders_per_seed": [
+        [
+          "B2",
+          "B1",
+          "M1_feet_boundary",
+          "M2_shield_connectivity"
+        ],
+        [
+          "B2",
+          "M1_feet_boundary",
+          "B1",
+          "M2_shield_connectivity"
+        ],
+        [
+          "B2",
+          "M1_feet_boundary",
+          "B1",
+          "M2_shield_connectivity"
+        ]
+      ],
+      "logZ_seed_spread": {
+        "B1": 0.1969563727411554,
+        "B2": 0.3140631027094827,
+        "M1_feet_boundary": 0.1997819085752397,
+        "M2_shield_connectivity": 0.2694727177126026
+      },
+      "stable": false
+    },
+    "fold_hold_shield_mid": {
+      "orders_per_seed": [
+        [
+          "B2",
+          "M2_shield_connectivity",
+          "M1_feet_boundary",
+          "B1"
+        ],
+        [
+          "B2",
+          "M1_feet_boundary",
+          "M2_shield_connectivity",
+          "B1"
+        ],
+        [
+          "B2",
+          "M2_shield_connectivity",
+          "M1_feet_boundary",
+          "B1"
+        ]
+      ],
+      "logZ_seed_spread": {
+        "B1": 2.3137493748973696,
+        "B2": 1.9892819964904618,
+        "M1_feet_boundary": 2.305380768723083,
+        "M2_shield_connectivity": 1.8525841045225064
+      },
+      "stable": false
+    },
+    "fold_hold_top_left": {
+      "orders_per_seed": [
+        [
+          "B2",
+          "M2_shield_connectivity",
+          "B1",
+          "M1_feet_boundary"
+        ],
+        [
+          "B2",
+          "M2_shield_connectivity",
+          "B1",
+          "M1_feet_boundary"
+        ],
+        [
+          "B2",
+          "M1_feet_boundary",
+          "B1",
+          "M2_shield_connectivity"
+        ]
+      ],
+      "logZ_seed_spread": {
+        "B1": 1.8479695361099502,
+        "B2": 1.8100299665081039,
+        "M1_feet_boundary": 1.388945373421734,
+        "M2_shield_connectivity": 2.029465818269813
+      },
+      "stable": true
+    },
+    "fold_hold_box": {
+      "orders_per_seed": [
+        [
+          "B1",
+          "M1_feet_boundary",
+          "M2_shield_connectivity",
+          "B2"
+        ],
+        [
+          "M1_feet_boundary",
+          "B1",
+          "M2_shield_connectivity",
+          "B2"
+        ],
+        [
+          "M1_feet_boundary",
+          "B1",
+          "M2_shield_connectivity",
+          "B2"
+        ]
+      ],
+      "logZ_seed_spread": {
+        "B1": 1.5228065069031302,
+        "B2": 1.8215517104239396,
+        "M1_feet_boundary": 1.2098452834458158,
+        "M2_shield_connectivity": 1.6648893983447124
+      },
+      "stable": true
+    },
+    "fold_hold_valve": {
+      "orders_per_seed": [
+        [
+          "B2",
+          "M2_shield_connectivity",
+          "M1_feet_boundary",
+          "B1"
+        ],
+        [
+          "B2",
+          "M2_shield_connectivity",
+          "M1_feet_boundary",
+          "B1"
+        ],
+        [
+          "B2",
+          "M1_feet_boundary",
+          "M2_shield_connectivity",
+          "B1"
+        ]
+      ],
+      "logZ_seed_spread": {
+        "B1": 1.856294031879699,
+        "B2": 1.2230134755955717,
+        "M1_feet_boundary": 1.6403710321558478,
+        "M2_shield_connectivity": 2.164548527912565
+      },
+      "stable": false
+    }
+  },
+  "per_class_fold": {
+    "B1__fold_hold_interface": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        0.2465,
+        1.2043,
+        2.1841,
+        2.0868,
+        1.1151,
+        0.8109
+      ],
+      "final_level_acceptance": [
+        0.5547,
+        0.604,
+        0.6333
+      ],
+      "acceptance_all_levels": [
+        [
+          0.7733,
+          0.6173,
+          0.5547
+        ],
+        [
+          0.74,
+          0.6547,
+          0.604
+        ],
+        [
+          0.7747,
+          0.656,
+          0.6333
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -30.8437,
+        -30.909,
+        -31.0407
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        117.4
+      ],
+      "beta_ladder": [
+        0.0,
+        0.301746,
+        0.680292,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        2400,
+        2400,
+        2400
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": false,
+        "c_finite_evidence": true
+      }
+    },
+    "B1__fold_hold_shield_mid": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        0.84,
+        1.3417,
+        1.0463,
+        1.2417,
+        5.0231,
+        3.4315
+      ],
+      "final_level_acceptance": [
+        0.5813,
+        0.54,
+        0.5213
+      ],
+      "acceptance_all_levels": [
+        [
+          0.7853,
+          0.6867,
+          0.612,
+          0.5813
+        ],
+        [
+          0.7653,
+          0.6867,
+          0.6027,
+          0.54
+        ],
+        [
+          0.7853,
+          0.6413,
+          0.5933,
+          0.5213
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -35.4287,
+        -36.0468,
+        -37.7424
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        84.2
+      ],
+      "beta_ladder": [
+        0.0,
+        0.148325,
+        0.316027,
+        0.55333,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3150,
+        3150
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "B1__fold_hold_top_left": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        5.3348,
+        0.4042,
+        1.4597,
+        2.3818,
+        4.3258,
+        1.7994
+      ],
+      "final_level_acceptance": [
+        0.4733,
+        0.5173,
+        0.476
+      ],
+      "acceptance_all_levels": [
+        [
+          0.8013,
+          0.6933,
+          0.5733,
+          0.4733
+        ],
+        [
+          0.7587,
+          0.6813,
+          0.58,
+          0.5173
+        ],
+        [
+          0.8,
+          0.692,
+          0.5893,
+          0.476
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -34.7335,
+        -35.8086,
+        -36.5815
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        108.3
+      ],
+      "beta_ladder": [
+        0.0,
+        0.156386,
+        0.343363,
+        0.640464,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3150,
+        3150
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "B1__fold_hold_box": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        1.4316,
+        4.2351,
+        1.3742,
+        1.834,
+        4.5901,
+        2.6857
+      ],
+      "final_level_acceptance": [
+        0.524,
+        0.612,
+        0.4787
+      ],
+      "acceptance_all_levels": [
+        [
+          0.7853,
+          0.6893,
+          0.5667,
+          0.524
+        ],
+        [
+          0.7373,
+          0.6987,
+          0.628,
+          0.612
+        ],
+        [
+          0.7867,
+          0.6507,
+          0.5453,
+          0.4787
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -46.5469,
+        -46.9628,
+        -48.0697
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        139.0
+      ],
+      "beta_ladder": [
+        0.0,
+        0.162065,
+        0.379087,
+        0.799168,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3150,
+        3150
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": false,
+        "c_finite_evidence": true
+      }
+    },
+    "B1__fold_hold_valve": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        2.0185,
+        4.572,
+        0.8405,
+        1.8918,
+        5.0445,
+        4.6512
+      ],
+      "final_level_acceptance": [
+        0.4013,
+        0.364,
+        0.448
+      ],
+      "acceptance_all_levels": [
+        [
+          0.7853,
+          0.6867,
+          0.5293,
+          0.4013
+        ],
+        [
+          0.7387,
+          0.6427,
+          0.5253,
+          0.4027,
+          0.364
+        ],
+        [
+          0.7707,
+          0.62,
+          0.544,
+          0.448
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -50.7355,
+        -50.8136,
+        -52.5918
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        78.5
+      ],
+      "beta_ladder": [
+        0.0,
+        0.141593,
+        0.302254,
+        0.55856,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3900,
+        3150
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "B1__all_families": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        3.7783,
+        1.8724,
+        1.1585,
+        1.4184,
+        3.4834,
+        3.8238
+      ],
+      "final_level_acceptance": [
+        0.456,
+        0.5067,
+        0.432
+      ],
+      "acceptance_all_levels": [
+        [
+          0.7893,
+          0.7067,
+          0.564,
+          0.456
+        ],
+        [
+          0.7573,
+          0.6773,
+          0.6067,
+          0.5067
+        ],
+        [
+          0.7987,
+          0.644,
+          0.516,
+          0.432
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -46.2984,
+        -46.89,
+        -48.4337
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        87.8
+      ],
+      "beta_ladder": [
+        0.0,
+        0.153936,
+        0.340096,
+        0.606773,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3150,
+        3150
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "B2__fold_hold_interface": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        0.6416,
+        0.6257,
+        0.7954,
+        0.4454,
+        0.3187,
+        1.0492
+      ],
+      "final_level_acceptance": [
+        0.5667,
+        0.584,
+        0.5733
+      ],
+      "acceptance_all_levels": [
+        [
+          0.7467,
+          0.5867,
+          0.5667
+        ],
+        [
+          0.7213,
+          0.612,
+          0.584
+        ],
+        [
+          0.7747,
+          0.5987,
+          0.5733
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -30.4618,
+        -30.1477,
+        -30.182
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        144.6
+      ],
+      "beta_ladder": [
+        0.0,
+        0.34769,
+        0.860768,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        2400,
+        2400,
+        2400
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "B2__fold_hold_shield_mid": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        0.7004,
+        4.677,
+        2.3503,
+        2.179,
+        3.0998,
+        2.9277
+      ],
+      "final_level_acceptance": [
+        0.6213,
+        0.704,
+        0.644
+      ],
+      "acceptance_all_levels": [
+        [
+          0.7907,
+          0.6973,
+          0.6547,
+          0.6213
+        ],
+        [
+          0.748,
+          0.7293,
+          0.7333,
+          0.704
+        ],
+        [
+          0.7893,
+          0.704,
+          0.6907,
+          0.644
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -33.1032,
+        -32.6873,
+        -34.6766
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        99.7
+      ],
+      "beta_ladder": [
+        0.0,
+        0.143473,
+        0.308222,
+        0.601026,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3150,
+        3150
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": false,
+        "c_finite_evidence": true
+      }
+    },
+    "B2__fold_hold_top_left": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        0.3238,
+        4.8908,
+        2.1617,
+        2.9551,
+        4.3481,
+        2.9879
+      ],
+      "final_level_acceptance": [
+        0.516,
+        0.6627,
+        0.5213
+      ],
+      "acceptance_all_levels": [
+        [
+          0.784,
+          0.7027,
+          0.5827,
+          0.516
+        ],
+        [
+          0.7573,
+          0.7053,
+          0.7107,
+          0.6627
+        ],
+        [
+          0.776,
+          0.6587,
+          0.5747,
+          0.5213
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -34.0364,
+        -34.0386,
+        -35.8465
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        125.3
+      ],
+      "beta_ladder": [
+        0.0,
+        0.168745,
+        0.369957,
+        0.717744,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3150,
+        3150
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": false,
+        "c_finite_evidence": true
+      }
+    },
+    "B2__fold_hold_box": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        4.0412,
+        4.6822,
+        1.4204,
+        2.4257,
+        4.8647,
+        2.1413
+      ],
+      "final_level_acceptance": [
+        0.5907,
+        0.5893,
+        0.5973
+      ],
+      "acceptance_all_levels": [
+        [
+          0.7973,
+          0.6893,
+          0.6253,
+          0.5907
+        ],
+        [
+          0.7693,
+          0.704,
+          0.6587,
+          0.5893
+        ],
+        [
+          0.828,
+          0.66,
+          0.6347,
+          0.5973
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -47.1065,
+        -47.8731,
+        -48.9281
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        120.0
+      ],
+      "beta_ladder": [
+        0.0,
+        0.159127,
+        0.367163,
+        0.698233,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3150,
+        3150
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "B2__fold_hold_valve": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        1.3386,
+        4.503,
+        1.8389,
+        0.3777,
+        3.6668,
+        3.9162
+      ],
+      "final_level_acceptance": [
+        0.596,
+        0.7013,
+        0.6573
+      ],
+      "acceptance_all_levels": [
+        [
+          0.7613,
+          0.6827,
+          0.632,
+          0.596
+        ],
+        [
+          0.756,
+          0.7133,
+          0.7307,
+          0.7013
+        ],
+        [
+          0.82,
+          0.7107,
+          0.6773,
+          0.6253,
+          0.6573
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -48.1044,
+        -47.3156,
+        -48.5386
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        98.6
+      ],
+      "beta_ladder": [
+        0.0,
+        0.140338,
+        0.301174,
+        0.600683,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3150,
+        3900
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": false,
+        "c_finite_evidence": true
+      }
+    },
+    "B2__all_families": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        0.222,
+        4.0856,
+        2.0926,
+        1.62,
+        4.8931,
+        3.4499
+      ],
+      "final_level_acceptance": [
+        0.548,
+        0.612,
+        0.572
+      ],
+      "acceptance_all_levels": [
+        [
+          0.796,
+          0.7173,
+          0.5507,
+          0.548
+        ],
+        [
+          0.76,
+          0.7027,
+          0.6627,
+          0.612
+        ],
+        [
+          0.784,
+          0.656,
+          0.6253,
+          0.572
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -44.6886,
+        -44.445,
+        -46.7328
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        113.0
+      ],
+      "beta_ladder": [
+        0.0,
+        0.157044,
+        0.337988,
+        0.660275,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3150,
+        3150
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": false,
+        "c_finite_evidence": true
+      }
+    },
+    "M1_feet_boundary__fold_hold_interface": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        0.1435,
+        1.0975,
+        1.8423,
+        0.9252,
+        0.9305,
+        0.511
+      ],
+      "final_level_acceptance": [
+        0.5933,
+        0.5973,
+        0.6053
+      ],
+      "acceptance_all_levels": [
+        [
+          0.7613,
+          0.6373,
+          0.5933
+        ],
+        [
+          0.732,
+          0.672,
+          0.5973
+        ],
+        [
+          0.7867,
+          0.6587,
+          0.6053
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -30.8463,
+        -30.7519,
+        -30.9517
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        122.5
+      ],
+      "beta_ladder": [
+        0.0,
+        0.319096,
+        0.726375,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        2400,
+        2400,
+        2400
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": false,
+        "c_finite_evidence": true
+      }
+    },
+    "M1_feet_boundary__fold_hold_shield_mid": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        3.5912,
+        2.3462,
+        1.0023,
+        0.9919,
+        5.3602,
+        3.3839
+      ],
+      "final_level_acceptance": [
+        0.5373,
+        0.5653,
+        0.4827
+      ],
+      "acceptance_all_levels": [
+        [
+          0.788,
+          0.704,
+          0.5973,
+          0.5373
+        ],
+        [
+          0.7627,
+          0.696,
+          0.5987,
+          0.5653
+        ],
+        [
+          0.7827,
+          0.6493,
+          0.5533,
+          0.4827
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -35.3784,
+        -35.6762,
+        -37.6838
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        83.9
+      ],
+      "beta_ladder": [
+        0.0,
+        0.149111,
+        0.316234,
+        0.560996,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3150,
+        3150
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "M1_feet_boundary__fold_hold_top_left": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        3.4564,
+        1.9148,
+        1.2235,
+        2.0127,
+        3.5595,
+        1.6677
+      ],
+      "final_level_acceptance": [
+        0.5013,
+        0.4747,
+        0.4493
+      ],
+      "acceptance_all_levels": [
+        [
+          0.7933,
+          0.7,
+          0.5453,
+          0.5013
+        ],
+        [
+          0.752,
+          0.6693,
+          0.5507,
+          0.4747
+        ],
+        [
+          0.808,
+          0.6627,
+          0.5467,
+          0.4493
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -35.0564,
+        -35.8961,
+        -36.4453
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        116.7
+      ],
+      "beta_ladder": [
+        0.0,
+        0.162957,
+        0.359019,
+        0.675504,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3150,
+        3150
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "M1_feet_boundary__fold_hold_box": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        0.9907,
+        4.113,
+        1.1681,
+        1.3483,
+        4.8618,
+        2.9248
+      ],
+      "final_level_acceptance": [
+        0.5533,
+        0.5853,
+        0.532
+      ],
+      "acceptance_all_levels": [
+        [
+          0.7853,
+          0.6853,
+          0.5787,
+          0.5533
+        ],
+        [
+          0.76,
+          0.716,
+          0.624,
+          0.5853
+        ],
+        [
+          0.7547,
+          0.6467,
+          0.5347,
+          0.532
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -46.567,
+        -46.9216,
+        -47.7768
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        132.9
+      ],
+      "beta_ladder": [
+        0.0,
+        0.164947,
+        0.377658,
+        0.778875,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3150,
+        3150
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "M1_feet_boundary__fold_hold_valve": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        1.9892,
+        5.1738,
+        0.2137,
+        0.3711,
+        5.0755,
+        3.4761
+      ],
+      "final_level_acceptance": [
+        0.4093,
+        0.4053,
+        0.404
+      ],
+      "acceptance_all_levels": [
+        [
+          0.7693,
+          0.6733,
+          0.516,
+          0.388,
+          0.4093
+        ],
+        [
+          0.7213,
+          0.6413,
+          0.54,
+          0.3973,
+          0.4053
+        ],
+        [
+          0.756,
+          0.6293,
+          0.528,
+          0.468,
+          0.404
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -50.614,
+        -50.5161,
+        -52.1564
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        150.0
+      ],
+      "beta_ladder": [
+        0.0,
+        0.144356,
+        0.307955,
+        0.589976,
+        0.998493,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3900,
+        3900,
+        3900
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "M1_feet_boundary__all_families": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        4.9814,
+        3.3747,
+        0.6922,
+        2.1494,
+        2.4637,
+        1.8068
+      ],
+      "final_level_acceptance": [
+        0.432,
+        0.4973,
+        0.404
+      ],
+      "acceptance_all_levels": [
+        [
+          0.796,
+          0.6827,
+          0.556,
+          0.432
+        ],
+        [
+          0.7533,
+          0.6387,
+          0.5853,
+          0.4973
+        ],
+        [
+          0.7907,
+          0.656,
+          0.504,
+          0.404
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -46.2603,
+        -47.064,
+        -48.5536
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        91.1
+      ],
+      "beta_ladder": [
+        0.0,
+        0.160898,
+        0.353021,
+        0.622412,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3150,
+        3150
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "M2_shield_connectivity__fold_hold_interface": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        0.3901,
+        1.7937,
+        0.9935,
+        1.854,
+        1.156,
+        0.7118
+      ],
+      "final_level_acceptance": [
+        0.5587,
+        0.5987,
+        0.6133
+      ],
+      "acceptance_all_levels": [
+        [
+          0.7693,
+          0.6387,
+          0.5587
+        ],
+        [
+          0.7307,
+          0.652,
+          0.5987
+        ],
+        [
+          0.7973,
+          0.6667,
+          0.6133
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -30.9521,
+        -31.0333,
+        -31.2215
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        103.4
+      ],
+      "beta_ladder": [
+        0.0,
+        0.289371,
+        0.663413,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        2400,
+        2400,
+        2400
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": false,
+        "c_finite_evidence": true
+      }
+    },
+    "M2_shield_connectivity__fold_hold_shield_mid": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        0.2461,
+        1.0596,
+        0.4975,
+        1.7828,
+        4.5024,
+        3.3784
+      ],
+      "final_level_acceptance": [
+        0.604,
+        0.5053,
+        0.6547
+      ],
+      "acceptance_all_levels": [
+        [
+          0.788,
+          0.7133,
+          0.636,
+          0.604
+        ],
+        [
+          0.7493,
+          0.664,
+          0.6,
+          0.5053
+        ],
+        [
+          0.7947,
+          0.6893,
+          0.6187,
+          0.6227,
+          0.6547
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -34.9836,
+        -35.776,
+        -36.8362
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        88.7
+      ],
+      "beta_ladder": [
+        0.0,
+        0.149965,
+        0.308551,
+        0.516743,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3150,
+        3900
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": false,
+        "c_finite_evidence": true
+      }
+    },
+    "M2_shield_connectivity__fold_hold_top_left": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        3.4727,
+        1.4326,
+        2.2059,
+        1.5691,
+        4.419,
+        2.9323
+      ],
+      "final_level_acceptance": [
+        0.524,
+        0.504,
+        0.4587
+      ],
+      "acceptance_all_levels": [
+        [
+          0.8027,
+          0.6907,
+          0.5653,
+          0.524
+        ],
+        [
+          0.7413,
+          0.656,
+          0.5693,
+          0.504
+        ],
+        [
+          0.7947,
+          0.6773,
+          0.576,
+          0.4587
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -34.6467,
+        -35.335,
+        -36.6762
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        94.9
+      ],
+      "beta_ladder": [
+        0.0,
+        0.154435,
+        0.341658,
+        0.600482,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3150,
+        3150
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "M2_shield_connectivity__fold_hold_box": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        0.0636,
+        4.6585,
+        0.2874,
+        1.7191,
+        3.4912,
+        3.4793
+      ],
+      "final_level_acceptance": [
+        0.5213,
+        0.624,
+        0.5147
+      ],
+      "acceptance_all_levels": [
+        [
+          0.772,
+          0.6867,
+          0.5467,
+          0.5213
+        ],
+        [
+          0.7533,
+          0.7,
+          0.6613,
+          0.624
+        ],
+        [
+          0.796,
+          0.644,
+          0.5693,
+          0.5147
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -46.9029,
+        -47.0884,
+        -48.5678
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        130.6
+      ],
+      "beta_ladder": [
+        0.0,
+        0.157648,
+        0.398857,
+        0.754718,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3150,
+        3150
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": false,
+        "c_finite_evidence": true
+      }
+    },
+    "M2_shield_connectivity__fold_hold_valve": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        3.3366,
+        3.137,
+        1.9043,
+        3.3024,
+        4.6665,
+        3.0013
+      ],
+      "final_level_acceptance": [
+        0.3867,
+        0.36,
+        0.4293
+      ],
+      "acceptance_all_levels": [
+        [
+          0.7627,
+          0.6693,
+          0.5627,
+          0.3867
+        ],
+        [
+          0.74,
+          0.6413,
+          0.5293,
+          0.36
+        ],
+        [
+          0.7827,
+          0.6253,
+          0.536,
+          0.4293
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -50.4026,
+        -50.4028,
+        -52.5672
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        78.7
+      ],
+      "beta_ladder": [
+        0.0,
+        0.13265,
+        0.277115,
+        0.530292,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3150,
+        3150
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "M2_shield_connectivity__all_families": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        0.1698,
+        3.4057,
+        0.8124,
+        1.9546,
+        4.6582,
+        4.3802
+      ],
+      "final_level_acceptance": [
+        0.4973,
+        0.4853,
+        0.4893
+      ],
+      "acceptance_all_levels": [
+        [
+          0.7693,
+          0.668,
+          0.524,
+          0.4973
+        ],
+        [
+          0.7373,
+          0.6187,
+          0.5427,
+          0.4853
+        ],
+        [
+          0.7587,
+          0.652,
+          0.5667,
+          0.5147,
+          0.4893
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -45.7315,
+        -46.7572,
+        -48.1423
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        80.3
+      ],
+      "beta_ladder": [
+        0.0,
+        0.149892,
+        0.329786,
+        0.555509,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3150,
+        3900
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "N1_shield_t_half__fold_hold_interface": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        1.3939,
+        0.9528,
+        1.7545,
+        1.0379,
+        2.422,
+        1.8582
+      ],
+      "final_level_acceptance": [
+        0.532,
+        0.6467,
+        0.604
+      ],
+      "acceptance_all_levels": [
+        [
+          0.7747,
+          0.668,
+          0.5253,
+          0.532
+        ],
+        [
+          0.7307,
+          0.68,
+          0.6773,
+          0.6467
+        ],
+        [
+          0.8067,
+          0.6707,
+          0.604
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -26.8009,
+        -25.9699,
+        -26.1831
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        149.9
+      ],
+      "beta_ladder": [
+        0.0,
+        0.237567,
+        0.568385,
+        0.98802,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3150,
+        2400
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": false,
+        "c_finite_evidence": true
+      }
+    },
+    "N1_shield_t_half__fold_hold_shield_mid": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        0.385,
+        3.6152,
+        0.5046,
+        0.969,
+        4.1789,
+        2.1491
+      ],
+      "final_level_acceptance": [
+        0.5653,
+        0.584,
+        0.636
+      ],
+      "acceptance_all_levels": [
+        [
+          0.7707,
+          0.7027,
+          0.608,
+          0.5653,
+          0.5653
+        ],
+        [
+          0.7507,
+          0.668,
+          0.6267,
+          0.572,
+          0.584
+        ],
+        [
+          0.8227,
+          0.704,
+          0.6613,
+          0.6427,
+          0.636
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -32.6971,
+        -32.8235,
+        -32.8715
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        138.0
+      ],
+      "beta_ladder": [
+        0.0,
+        0.150499,
+        0.314741,
+        0.506314,
+        0.846462,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3900,
+        3900,
+        3900
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": false,
+        "c_finite_evidence": true
+      }
+    },
+    "N1_shield_t_half__fold_hold_top_left": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        2.8257,
+        1.2866,
+        0.8995,
+        1.1849,
+        3.6726,
+        2.6852
+      ],
+      "final_level_acceptance": [
+        0.6747,
+        0.6867,
+        0.7107
+      ],
+      "acceptance_all_levels": [
+        [
+          0.788,
+          0.7173,
+          0.6653,
+          0.6827,
+          0.6747
+        ],
+        [
+          0.7653,
+          0.7147,
+          0.6973,
+          0.6987,
+          0.6867
+        ],
+        [
+          0.8187,
+          0.7,
+          0.708,
+          0.6933,
+          0.7107
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -27.4349,
+        -27.8992,
+        -28.5616
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        138.5
+      ],
+      "beta_ladder": [
+        0.0,
+        0.135885,
+        0.271195,
+        0.447357,
+        0.814462,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3900,
+        3900,
+        3900
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": false,
+        "c_finite_evidence": true
+      }
+    },
+    "N1_shield_t_half__fold_hold_box": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        1.0863,
+        0.9577,
+        1.4243,
+        1.8293,
+        4.7996,
+        2.3962
+      ],
+      "final_level_acceptance": [
+        0.6533,
+        0.6267,
+        0.6373
+      ],
+      "acceptance_all_levels": [
+        [
+          0.7893,
+          0.7253,
+          0.6893,
+          0.6853,
+          0.6533
+        ],
+        [
+          0.7573,
+          0.72,
+          0.7053,
+          0.6613,
+          0.6267
+        ],
+        [
+          0.8413,
+          0.7267,
+          0.6707,
+          0.6293,
+          0.6373
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -38.0119,
+        -38.5045,
+        -38.951
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        91.7
+      ],
+      "beta_ladder": [
+        0.0,
+        0.10963,
+        0.22989,
+        0.370037,
+        0.646424,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3900,
+        3900,
+        3900
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": false,
+        "c_finite_evidence": true
+      }
+    },
+    "N1_shield_t_half__fold_hold_valve": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        3.1505,
+        1.5606,
+        0.8818,
+        1.9259,
+        5.1887,
+        3.5915
+      ],
+      "final_level_acceptance": [
+        0.632,
+        0.5467,
+        0.5613
+      ],
+      "acceptance_all_levels": [
+        [
+          0.7893,
+          0.728,
+          0.6613,
+          0.6827,
+          0.632
+        ],
+        [
+          0.7493,
+          0.7187,
+          0.668,
+          0.66,
+          0.5467
+        ],
+        [
+          0.7933,
+          0.704,
+          0.6493,
+          0.632,
+          0.5613
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -38.7696,
+        -38.9957,
+        -40.1998
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        82.8
+      ],
+      "beta_ladder": [
+        0.0,
+        0.098283,
+        0.204862,
+        0.329426,
+        0.59586,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3900,
+        3900,
+        3900
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": false,
+        "c_finite_evidence": true
+      }
+    },
+    "N1_shield_t_half__all_families": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        3.5213,
+        1.8563,
+        0.5631,
+        1.2231,
+        3.5733,
+        1.5086
+      ],
+      "final_level_acceptance": [
+        0.652,
+        0.6627,
+        0.668
+      ],
+      "acceptance_all_levels": [
+        [
+          0.78,
+          0.7107,
+          0.6627,
+          0.6627,
+          0.652
+        ],
+        [
+          0.7413,
+          0.708,
+          0.7,
+          0.668,
+          0.6627
+        ],
+        [
+          0.82,
+          0.732,
+          0.708,
+          0.696,
+          0.668
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -37.5994,
+        -37.8782,
+        -38.0264
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        121.9
+      ],
+      "beta_ladder": [
+        0.0,
+        0.11855,
+        0.24677,
+        0.403423,
+        0.73299,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3900,
+        3900,
+        3900
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": false,
+        "c_finite_evidence": true
+      }
+    },
+    "N2_missing_white_box__fold_hold_interface": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        0.4124,
+        1.7798,
+        1.8447,
+        1.4634,
+        1.6195,
+        0.6676
+      ],
+      "final_level_acceptance": [
+        0.5653,
+        0.5853,
+        0.632
+      ],
+      "acceptance_all_levels": [
+        [
+          0.7547,
+          0.6307,
+          0.5653
+        ],
+        [
+          0.7213,
+          0.6333,
+          0.5853
+        ],
+        [
+          0.7933,
+          0.6813,
+          0.632
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -31.0121,
+        -31.0475,
+        -31.1301
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        120.4
+      ],
+      "beta_ladder": [
+        0.0,
+        0.308028,
+        0.697561,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        2400,
+        2400,
+        2400
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": false,
+        "c_finite_evidence": true
+      }
+    },
+    "N2_missing_white_box__fold_hold_shield_mid": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        3.9876,
+        0.7527,
+        0.6739,
+        1.5721,
+        4.5549,
+        4.2236
+      ],
+      "final_level_acceptance": [
+        0.5747,
+        0.5827,
+        0.516
+      ],
+      "acceptance_all_levels": [
+        [
+          0.7707,
+          0.7373,
+          0.6187,
+          0.5747
+        ],
+        [
+          0.7413,
+          0.6907,
+          0.588,
+          0.5827
+        ],
+        [
+          0.7813,
+          0.608,
+          0.532,
+          0.516
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -35.4104,
+        -35.9433,
+        -37.5458
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        80.6
+      ],
+      "beta_ladder": [
+        0.0,
+        0.150478,
+        0.306617,
+        0.526378,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3150,
+        3150
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "N2_missing_white_box__fold_hold_top_left": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        5.101,
+        3.3212,
+        1.0345,
+        2.128,
+        3.6634,
+        3.2665
+      ],
+      "final_level_acceptance": [
+        0.4533,
+        0.4787,
+        0.508
+      ],
+      "acceptance_all_levels": [
+        [
+          0.8067,
+          0.672,
+          0.5573,
+          0.4533
+        ],
+        [
+          0.76,
+          0.6907,
+          0.5893,
+          0.4787
+        ],
+        [
+          0.8307,
+          0.6613,
+          0.584,
+          0.508
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -35.0309,
+        -35.6543,
+        -36.6891
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        102.2
+      ],
+      "beta_ladder": [
+        0.0,
+        0.160133,
+        0.34643,
+        0.635417,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3150,
+        3150
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "N2_missing_white_box__fold_hold_box": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        0.733,
+        4.8177,
+        1.1064,
+        2.0522,
+        4.6937,
+        3.9316
+      ],
+      "final_level_acceptance": [
+        0.564,
+        0.568,
+        0.5267
+      ],
+      "acceptance_all_levels": [
+        [
+          0.796,
+          0.648,
+          0.5933,
+          0.564
+        ],
+        [
+          0.74,
+          0.7013,
+          0.6347,
+          0.568
+        ],
+        [
+          0.796,
+          0.632,
+          0.5227,
+          0.5267
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -47.2102,
+        -47.0717,
+        -48.2415
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        129.4
+      ],
+      "beta_ladder": [
+        0.0,
+        0.167772,
+        0.392219,
+        0.75532,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3150,
+        3150
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "N2_missing_white_box__fold_hold_valve": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        4.9773,
+        4.7884,
+        1.7673,
+        2.998,
+        3.4296,
+        3.3228
+      ],
+      "final_level_acceptance": [
+        0.4067,
+        0.3907,
+        0.4653
+      ],
+      "acceptance_all_levels": [
+        [
+          0.7733,
+          0.6387,
+          0.5347,
+          0.4013,
+          0.4067
+        ],
+        [
+          0.7307,
+          0.668,
+          0.572,
+          0.3907
+        ],
+        [
+          0.7787,
+          0.6293,
+          0.5427,
+          0.492,
+          0.4653
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -50.6513,
+        -50.8457,
+        -52.5553
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        141.9
+      ],
+      "beta_ladder": [
+        0.0,
+        0.144378,
+        0.297706,
+        0.53532,
+        0.900537,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3900,
+        3150,
+        3900
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "N2_missing_white_box__all_families": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        3.6023,
+        2.988,
+        1.748,
+        1.1389,
+        3.4095,
+        3.2037
+      ],
+      "final_level_acceptance": [
+        0.5387,
+        0.4893,
+        0.4533
+      ],
+      "acceptance_all_levels": [
+        [
+          0.776,
+          0.6653,
+          0.556,
+          0.5387
+        ],
+        [
+          0.752,
+          0.6293,
+          0.5733,
+          0.4893
+        ],
+        [
+          0.792,
+          0.6133,
+          0.5453,
+          0.4533
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -46.3351,
+        -46.7436,
+        -48.6243
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        87.2
+      ],
+      "beta_ladder": [
+        0.0,
+        0.156951,
+        0.332782,
+        0.584477,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3150,
+        3150,
+        3150
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "N3_missing_valve_assembly__fold_hold_interface": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        1.7692,
+        2.5709,
+        0.592,
+        1.1904,
+        2.1238,
+        2.2137
+      ],
+      "final_level_acceptance": [
+        0.5027,
+        0.46,
+        0.496
+      ],
+      "acceptance_all_levels": [
+        [
+          0.756,
+          0.624,
+          0.5027
+        ],
+        [
+          0.7147,
+          0.5773,
+          0.46
+        ],
+        [
+          0.776,
+          0.604,
+          0.496
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -42.3321,
+        -41.8222,
+        -42.5664
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        109.8
+      ],
+      "beta_ladder": [
+        0.0,
+        0.305015,
+        0.690627,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        2400,
+        2400,
+        2400
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "N3_missing_valve_assembly__fold_hold_shield_mid": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        4.2112,
+        3.034,
+        2.0442,
+        0.52,
+        4.2644,
+        4.8289
+      ],
+      "final_level_acceptance": [
+        0.3107,
+        0.4947,
+        0.5333
+      ],
+      "acceptance_all_levels": [
+        [
+          0.8,
+          0.664,
+          0.544,
+          0.3667,
+          0.3107
+        ],
+        [
+          0.7387,
+          0.7413,
+          0.6667,
+          0.5093,
+          0.4947
+        ],
+        [
+          0.8093,
+          0.708,
+          0.6813,
+          0.5333
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -50.0203,
+        -49.4573,
+        -51.2002
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        135.8
+      ],
+      "beta_ladder": [
+        0.0,
+        0.151422,
+        0.304723,
+        0.526201,
+        0.861393,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3900,
+        3900,
+        3150
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "N3_missing_valve_assembly__fold_hold_top_left": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        0.4136,
+        4.3356,
+        0.8722,
+        0.2031,
+        4.9693,
+        3.8148
+      ],
+      "final_level_acceptance": [
+        0.4293,
+        0.4067,
+        0.4213
+      ],
+      "acceptance_all_levels": [
+        [
+          0.808,
+          0.708,
+          0.604,
+          0.4453,
+          0.4293
+        ],
+        [
+          0.732,
+          0.6613,
+          0.6093,
+          0.4067
+        ],
+        [
+          0.816,
+          0.688,
+          0.5787,
+          0.44,
+          0.4213
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -47.6857,
+        -48.2123,
+        -48.9875
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        149.6
+      ],
+      "beta_ladder": [
+        0.0,
+        0.1561,
+        0.315785,
+        0.562204,
+        0.972067,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3900,
+        3150,
+        3900
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "N3_missing_valve_assembly__fold_hold_box": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        2.4126,
+        3.8093,
+        1.2379,
+        0.697,
+        4.7,
+        2.6149
+      ],
+      "final_level_acceptance": [
+        0.5307,
+        0.536,
+        0.548
+      ],
+      "acceptance_all_levels": [
+        [
+          0.756,
+          0.644,
+          0.568,
+          0.572,
+          0.5307
+        ],
+        [
+          0.7627,
+          0.7107,
+          0.6653,
+          0.5533,
+          0.536
+        ],
+        [
+          0.8027,
+          0.6973,
+          0.6973,
+          0.548
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -61.3488,
+        -60.9781,
+        -61.254
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        147.4
+      ],
+      "beta_ladder": [
+        0.0,
+        0.147597,
+        0.27862,
+        0.460722,
+        0.904226,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3900,
+        3900,
+        3150
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "N3_missing_valve_assembly__fold_hold_valve": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        0.3288,
+        3.7299,
+        1.095,
+        2.4883,
+        5.4591,
+        4.0121
+      ],
+      "final_level_acceptance": [
+        0.5093,
+        0.3547,
+        0.4707
+      ],
+      "acceptance_all_levels": [
+        [
+          0.804,
+          0.6813,
+          0.6573,
+          0.548,
+          0.5093
+        ],
+        [
+          0.7707,
+          0.6987,
+          0.596,
+          0.4133,
+          0.3547
+        ],
+        [
+          0.784,
+          0.6987,
+          0.6387,
+          0.5147,
+          0.4707
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -49.8247,
+        -50.1791,
+        -51.0221
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        117.5
+      ],
+      "beta_ladder": [
+        0.0,
+        0.12066,
+        0.240999,
+        0.419209,
+        0.727479,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3900,
+        3900,
+        3900
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    },
+    "N3_missing_valve_assembly__all_families": {
+      "established": false,
+      "median_spread_over_035_pooled_sd": [
+        0.496,
+        4.3023,
+        0.597,
+        3.3074,
+        5.2542,
+        3.7524
+      ],
+      "final_level_acceptance": [
+        0.584,
+        0.38,
+        0.4867
+      ],
+      "acceptance_all_levels": [
+        [
+          0.8,
+          0.6853,
+          0.6627,
+          0.596,
+          0.584
+        ],
+        [
+          0.7627,
+          0.7027,
+          0.5907,
+          0.4107,
+          0.38
+        ],
+        [
+          0.7853,
+          0.6933,
+          0.62,
+          0.5067,
+          0.4867
+        ]
+      ],
+      "rule_as_registered_every_level_would_pass": false,
+      "logZ_per_seed": [
+        -59.0217,
+        -59.0129,
+        -60.0744
+      ],
+      "resampling_ess": [
+        75.0,
+        75.0,
+        75.0,
+        75.0,
+        132.4
+      ],
+      "beta_ladder": [
+        0.0,
+        0.141768,
+        0.281668,
+        0.483857,
+        0.815172,
+        1.0
+      ],
+      "n_evals_per_seed": [
+        3900,
+        3900,
+        3900
+      ],
+      "criteria": {
+        "a_median_spread": false,
+        "b_final_acceptance": true,
+        "c_finite_evidence": true
+      }
+    }
+  }
+}

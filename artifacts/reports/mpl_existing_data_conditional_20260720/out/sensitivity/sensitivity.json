@@ -1,0 +1,230 @@
+{
+  "axes": [
+    "tau x1/x2/x4",
+    "prior log-SD 0.06/0.12/0.24",
+    "damping 1/3/5%",
+    "peak prominence/separation low/nominal/high",
+    "band 5-90 vs 5-35",
+    "grid 0.4 vs 0.2 Hz",
+    "acoustic 1.5/3/6 dB (out/robustness)",
+    "menu/equal-weight (out/scores/weights.json)"
+  ],
+  "results": {
+    "tau_x2": {
+      "max_posterior_median_shift_log_mult": {
+        "B1": 0.3019,
+        "B2": 0.2517,
+        "M1_feet_boundary": 0.3347,
+        "M2_shield_connectivity": 0.3308
+      },
+      "method": "importance reweighting on stored particle losses (documented approximation)"
+    },
+    "tau_x4": {
+      "max_posterior_median_shift_log_mult": {
+        "B1": 0.3653,
+        "B2": 0.3173,
+        "M1_feet_boundary": 0.3352,
+        "M2_shield_connectivity": 0.3306
+      },
+      "method": "importance reweighting on stored particle losses (documented approximation)"
+    },
+    "prior_sd_0.06": {
+      "max_posterior_median_shift_log_mult": {
+        "B1": 0.2123,
+        "B2": 0.1757,
+        "M1_feet_boundary": 0.199,
+        "M2_shield_connectivity": 0.3741
+      },
+      "method": "importance reweighting on stored particle losses (documented approximation)"
+    },
+    "prior_sd_0.24": {
+      "max_posterior_median_shift_log_mult": {
+        "B1": 0.4543,
+        "B2": 0.3462,
+        "M1_feet_boundary": 0.4688,
+        "M2_shield_connectivity": 0.4734
+      },
+      "method": "importance reweighting on stored particle losses (documented approximation)"
+    },
+    "damping_1pct": {
+      "B0": {
+        "mean_shift_percent": -0.55796,
+        "max_abs_shift_percent": 1.18982
+      },
+      "B1": {
+        "mean_shift_percent": -0.58468,
+        "max_abs_shift_percent": 1.67249
+      },
+      "B2": {
+        "mean_shift_percent": -0.64017,
+        "max_abs_shift_percent": 1.9561
+      },
+      "M1_feet_boundary": {
+        "mean_shift_percent": -0.44753,
+        "max_abs_shift_percent": 1.01438
+      },
+      "M2_shield_connectivity": {
+        "mean_shift_percent": -0.11979,
+        "max_abs_shift_percent": 1.01438
+      },
+      "N1_shield_t_half": {
+        "mean_shift_percent": -0.23295,
+        "max_abs_shift_percent": 2.00125
+      },
+      "N2_missing_white_box": {
+        "mean_shift_percent": -0.35915,
+        "max_abs_shift_percent": 1.09637
+      },
+      "N3_missing_valve_assembly": {
+        "mean_shift_percent": -0.49754,
+        "max_abs_shift_percent": 2.39418
+      }
+    },
+    "damping_5pct": {
+      "B0": {
+        "mean_shift_percent": -0.02542,
+        "max_abs_shift_percent": 0.68442
+      },
+      "B1": {
+        "mean_shift_percent": 0.21098,
+        "max_abs_shift_percent": 1.20071
+      },
+      "B2": {
+        "mean_shift_percent": 0.5324,
+        "max_abs_shift_percent": 1.90299
+      },
+      "M1_feet_boundary": {
+        "mean_shift_percent": 0.16889,
+        "max_abs_shift_percent": 1.03702
+      },
+      "M2_shield_connectivity": {
+        "mean_shift_percent": 0.34267,
+        "max_abs_shift_percent": 1.03702
+      },
+      "N1_shield_t_half": {
+        "mean_shift_percent": 0.30569,
+        "max_abs_shift_percent": 0.88196
+      },
+      "N2_missing_white_box": {
+        "mean_shift_percent": 0.27908,
+        "max_abs_shift_percent": 1.13531
+      },
+      "N3_missing_valve_assembly": {
+        "mean_shift_percent": -0.03229,
+        "max_abs_shift_percent": 0.65641
+      }
+    },
+    "peaks_low": {
+      "B0": {
+        "mean_shift_percent": -0.28017,
+        "max_abs_shift_percent": 0.90634
+      },
+      "B1": {
+        "mean_shift_percent": -0.49242,
+        "max_abs_shift_percent": 1.10885
+      },
+      "B2": {
+        "mean_shift_percent": -0.15172,
+        "max_abs_shift_percent": 0.33786
+      },
+      "M1_feet_boundary": {
+        "mean_shift_percent": -0.36805,
+        "max_abs_shift_percent": 0.93307
+      },
+      "M2_shield_connectivity": {
+        "mean_shift_percent": -0.30317,
+        "max_abs_shift_percent": 0.94395
+      },
+      "N1_shield_t_half": {
+        "mean_shift_percent": -0.23039,
+        "max_abs_shift_percent": 0.78055
+      },
+      "N2_missing_white_box": {
+        "mean_shift_percent": -0.41141,
+        "max_abs_shift_percent": 1.10885
+      },
+      "N3_missing_valve_assembly": {
+        "mean_shift_percent": -0.69757,
+        "max_abs_shift_percent": 1.99464
+      }
+    },
+    "peaks_high": {
+      "B0": {
+        "mean_shift_percent": -0.1549,
+        "max_abs_shift_percent": 0.56219
+      },
+      "B1": {
+        "mean_shift_percent": 0.27401,
+        "max_abs_shift_percent": 1.20071
+      },
+      "B2": {
+        "mean_shift_percent": 0.33551,
+        "max_abs_shift_percent": 1.64528
+      },
+      "M1_feet_boundary": {
+        "mean_shift_percent": 0.21021,
+        "max_abs_shift_percent": 1.11511
+      },
+      "M2_shield_connectivity": {
+        "mean_shift_percent": 0.33287,
+        "max_abs_shift_percent": 0.74053
+      },
+      "N1_shield_t_half": {
+        "mean_shift_percent": -0.00841,
+        "max_abs_shift_percent": 0.6365
+      },
+      "N2_missing_white_box": {
+        "mean_shift_percent": 0.29573,
+        "max_abs_shift_percent": 1.2134
+      },
+      "N3_missing_valve_assembly": {
+        "mean_shift_percent": 0.06428,
+        "max_abs_shift_percent": 0.35889
+      }
+    },
+    "band_5_35_mean_held_loss": {
+      "B0": 8.7662,
+      "B1": 8.17418,
+      "B2": 8.3767,
+      "M1_feet_boundary": 7.89084,
+      "M2_shield_connectivity": 7.96585,
+      "N1_shield_t_half": 7.51091,
+      "N2_missing_white_box": 8.03371,
+      "N3_missing_valve_assembly": 9.02461
+    },
+    "grid_0p2_refinement": {
+      "B0": {
+        "max_feature_shift_hz": 0.2,
+        "max_abs_loss_shift_percent": 0.01467
+      },
+      "B1": {
+        "max_feature_shift_hz": 0.2,
+        "max_abs_loss_shift_percent": 0.0817
+      },
+      "B2": {
+        "max_feature_shift_hz": 0.2,
+        "max_abs_loss_shift_percent": 0.14576
+      },
+      "M1_feet_boundary": {
+        "max_feature_shift_hz": 0.2,
+        "max_abs_loss_shift_percent": 0.11157
+      },
+      "M2_shield_connectivity": {
+        "max_feature_shift_hz": 0.2,
+        "max_abs_loss_shift_percent": 0.03289
+      },
+      "N1_shield_t_half": {
+        "max_feature_shift_hz": 0.2,
+        "max_abs_loss_shift_percent": 0.09618
+      },
+      "N2_missing_white_box": {
+        "max_feature_shift_hz": 0.2,
+        "max_abs_loss_shift_percent": 0.14185
+      },
+      "N3_missing_valve_assembly": {
+        "max_feature_shift_hz": 0.2,
+        "max_abs_loss_shift_percent": 0.13487
+      }
+    }
+  }
+}

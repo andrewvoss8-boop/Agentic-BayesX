@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "candidate.schema.json",
+  "title": "MPL remodeling candidate",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "candidate_id",
+    "track",
+    "round",
+    "candidate_kind",
+    "operator_family",
+    "hypothesis",
+    "diagnostic_basis",
+    "operations",
+    "continuous_parameters",
+    "expected_signature",
+    "validation_artifacts",
+    "source_hashes",
+    "budget"
+  ],
+  "properties": {
+    "candidate_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_.-]+$"},
+    "track": {"enum": ["baseline", "human", "agent", "random"]},
+    "round": {"type": "integer", "minimum": 0},
+    "candidate_kind": {"enum": ["property_only", "genuine_model_form", "combined"]},
+    "operator_family": {
+      "enum": ["none", "property", "connectivity", "geometry", "element_formulation", "mesh", "missing_hardware", "combined"]
+    },
+    "hypothesis": {"type": "string", "minLength": 20},
+    "diagnostic_basis": {"type": "string", "minLength": 10},
+    "operations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["operator", "targets", "values", "units", "physical_bounds", "source"],
+        "properties": {
+          "operator": {"type": "string", "minLength": 1},
+          "targets": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "values": {"type": "object"},
+          "units": {"type": "object"},
+          "physical_bounds": {"type": "object"},
+          "source": {"type": "string", "minLength": 3}
+        }
+      }
+    },
+    "continuous_parameters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "role", "units", "prior", "fixed_or_inferred"],
+        "properties": {
+          "name": {"type": "string"},
+          "role": {"enum": ["structural", "damping", "nuisance", "discrepancy"]},
+          "units": {"type": "string"},
+          "prior": {"type": "object"},
+          "fixed_or_inferred": {"enum": ["fixed", "inferred", "screen_only"]}
+        }
+      }
+    },
+    "expected_signature": {"type": "string", "minLength": 10},
+    "validation_artifacts": {"type": "array", "items": {"type": "string"}},
+    "source_hashes": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^[a-f0-9]{64}$"}},
+    "budget": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["dev_queries", "full_eigensolves", "optimizer_starts", "posterior_runs"],
+      "properties": {
+        "dev_queries": {"type": "integer", "minimum": 0},
+        "full_eigensolves": {"type": "integer", "minimum": 0},
+        "optimizer_starts": {"type": "integer", "minimum": 0},
+        "posterior_runs": {"type": "integer", "minimum": 0}
+      }
+    }
+  }
+}
+

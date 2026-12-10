@@ -1,0 +1,37 @@
+{
+ "note": "PRE-REGISTRATION of the F0 discriminating checks, written BEFORE any of them ran. Results appended by f0_analysis.py; this design block is fixed now.",
+ "discriminating_checks": [
+  {
+   "id": "a_control_region",
+   "design": "SAME edit as the winner (br_scale 1.2327736529833717, ts_t 5.0) applied to PID 203 (thin 0.122-in welded top-box wall, 1832 quads vs winner 3200; same AL, same scoring pipeline). Mechanism-dissimilar: no thick section, no bolted lands, no corner radius. READING RULE (fixed now): if the control gains >= 50% of the winner's delta vs A1 (+0.0711), the formulation knob is a GENERIC stiffening fudge -> pushes verdict toward UNPHYSICAL/EFFECTIVE-PROXY; if the control gains < 25%, locality supports a region-specific mechanism.",
+   "status": "DONE",
+   "result": {
+    "control_exact_sub200": 0.15398716986021485,
+    "control_delta_vs_A1": 0.0403,
+    "winner_delta_vs_A1": 0.0711,
+    "fraction": 0.567,
+    "reading": "GENERIC-FUDGE side of the pre-registered 50% rule"
+   }
+  },
+  {
+   "id": "b_construction_range",
+   "design": "Quantify whether br x1.233 / ts->Kirchhoff are within what the REAL construction supports, from the drawings/deck/photos now local in references/shocksat_hardware/: 601 = four 1.0-in machined gussets (2.31 lb each, FEM mass 9.24 lb vs measured 9.43); 401 = 0.125-in flat sheet bolted onto 4x angle-bracket legs (overlap fraction ~18%, doubling factor up to (2t)^3/t^3 = 8 where clamped -> smeared br up to ~+126% at full composite action; +23% needs only ~18% partial action); 302 = 1.5x1.5x0.125 angle with corner radius, whose t was ALREADY hand-raised to 0.13 by the deliverer to capture corner stiffness (pptx slide 58). Survey theta_MAP context: cross_beam x1.46, angle_brackets x1.30, plates x1.29.",
+   "status": "DONE",
+   "result": {
+    "reading": "PASS - +23% br within bolt-land/doubler/corner budget; ts->Kirchhoff moves 1-in gusset idealization toward 3-D block; deliverer precedent on 302",
+    "details": "out/f0_mechanism.md \u00a72-3"
+   }
+  },
+  {
+   "id": "c_residual_signature",
+   "design": "Do the winner's per-channel/per-region P1' improvements concentrate where the mechanism claims (tray/top load path: Top_Brackets/Cross_Beam/Top_Box Y-channels; 150-180 Hz pairing cluster), or diffusely everywhere? Computed by rescoring the two EXISTING enriched packages (A0_wide__enr, mr2_elem5__xenr) per channel - no new eigensolves. Pilot diagnosis context: Bottom_Box dominates raw residuals (0.76 dex, n=72); Top_Brackets Y elevated (0.73, n=8); Rectangular_Plates Y worst (0.90, n=4).",
+   "status": "DONE",
+   "result": {
+    "reading": "GRADED-NOT-LOCALIZED - mechanism regions improve 1.5-2x box average but gains are broad; 142-189 Hz cluster pairs 10-30 Hz low (model too soft)",
+    "details": "out/f0/check_c_residual_signature.json"
+   }
+  }
+ ],
+ "ts": "2026-07-20T09:59:57",
+ "results_appended_ts": "2026-07-20T12:12:10"
+}

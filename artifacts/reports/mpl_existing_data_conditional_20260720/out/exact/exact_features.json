@@ -1,0 +1,736 @@
+{
+  "B0": {
+    "fold_hold_interface": {
+      "interface__interface": [
+        69.6
+      ],
+      "interface__engine": [
+        34.0,
+        79.6
+      ],
+      "interface__shield": [
+        34.4,
+        68.8
+      ],
+      "interface__top_left": [
+        34.0,
+        69.6
+      ]
+    },
+    "fold_hold_shield_mid": {
+      "shield__interface": [
+        34.4,
+        68.8
+      ],
+      "shield__shield": [
+        13.6,
+        37.2,
+        66.8
+      ],
+      "shield__engine": [
+        36.8,
+        68.8,
+        80.4
+      ],
+      "shield__top_left": [
+        34.4,
+        48.4,
+        68.4
+      ]
+    },
+    "fold_hold_top_left": {
+      "top_left__interface": [
+        34.0,
+        69.6
+      ],
+      "top_left__shield": [
+        34.4,
+        48.4,
+        68.4
+      ],
+      "top_left__engine": [
+        34.4,
+        70.0,
+        79.2
+      ],
+      "top_left__top_left": [
+        34.0,
+        46.8,
+        53.2,
+        69.2,
+        88.4
+      ]
+    },
+    "fold_hold_box": {
+      "box_left__engine": [
+        13.6,
+        36.8,
+        45.6,
+        79.2
+      ],
+      "box_right__engine": [
+        13.6,
+        36.8,
+        45.6,
+        79.2
+      ]
+    },
+    "fold_hold_valve": {
+      "valve__engine": [
+        80.0
+      ]
+    }
+  },
+  "B1": {
+    "fold_hold_interface": {
+      "interface__interface": [
+        67.6
+      ],
+      "interface__engine": [
+        68.0,
+        79.6
+      ],
+      "interface__shield": [
+        33.6,
+        67.2,
+        84.8
+      ],
+      "interface__top_left": [
+        67.6
+      ]
+    },
+    "fold_hold_shield_mid": {
+      "shield__interface": [
+        15.2,
+        33.2,
+        42.0,
+        54.8,
+        61.2,
+        75.6
+      ],
+      "shield__shield": [
+        15.2,
+        41.6,
+        75.6
+      ],
+      "shield__engine": [
+        33.6,
+        41.6,
+        76.0
+      ],
+      "shield__top_left": [
+        15.2,
+        21.2,
+        33.2,
+        42.0,
+        46.4,
+        54.4,
+        60.4,
+        75.2,
+        86.8
+      ]
+    },
+    "fold_hold_top_left": {
+      "top_left__interface": [
+        33.6,
+        70.4
+      ],
+      "top_left__shield": [
+        13.6,
+        33.6,
+        45.2,
+        69.2
+      ],
+      "top_left__engine": [
+        33.6,
+        71.2,
+        78.4
+      ],
+      "top_left__top_left": [
+        33.2,
+        45.2,
+        70.0,
+        87.2
+      ]
+    },
+    "fold_hold_box": {
+      "box_left__engine": [
+        14.0,
+        37.6,
+        46.8,
+        70.8,
+        79.6
+      ],
+      "box_right__engine": [
+        14.0,
+        37.6,
+        46.8,
+        70.8,
+        79.6
+      ]
+    },
+    "fold_hold_valve": {
+      "valve__engine": [
+        78.4
+      ]
+    }
+  },
+  "B2": {
+    "fold_hold_interface": {
+      "interface__interface": [
+        54.8,
+        68.4
+      ],
+      "interface__engine": [
+        33.6,
+        78.4
+      ],
+      "interface__shield": [
+        34.0,
+        70.0
+      ],
+      "interface__top_left": [
+        33.6,
+        55.2,
+        68.4
+      ]
+    },
+    "fold_hold_shield_mid": {
+      "shield__interface": [
+        33.2,
+        70.8
+      ],
+      "shield__shield": [
+        13.6,
+        38.0,
+        71.2
+      ],
+      "shield__engine": [
+        38.0,
+        70.8
+      ],
+      "shield__top_left": [
+        13.6,
+        33.2,
+        45.2,
+        51.6,
+        70.4
+      ]
+    },
+    "fold_hold_top_left": {
+      "top_left__interface": [
+        33.2,
+        54.8,
+        70.4,
+        79.6
+      ],
+      "top_left__shield": [
+        33.2,
+        45.2,
+        51.2,
+        69.6
+      ],
+      "top_left__engine": [
+        33.2,
+        78.0
+      ],
+      "top_left__top_left": [
+        32.8,
+        44.8,
+        68.0,
+        85.6
+      ]
+    },
+    "fold_hold_box": {
+      "box_left__engine": [
+        13.6,
+        27.6,
+        37.6,
+        46.8,
+        56.8,
+        70.8,
+        79.6
+      ],
+      "box_right__engine": [
+        13.6,
+        27.6,
+        37.6,
+        46.8,
+        56.8,
+        70.8,
+        79.6
+      ]
+    },
+    "fold_hold_valve": {
+      "valve__engine": [
+        78.0
+      ]
+    }
+  },
+  "M1_feet_boundary": {
+    "fold_hold_interface": {
+      "interface__interface": [
+        67.6
+      ],
+      "interface__engine": [
+        68.0,
+        79.2
+      ],
+      "interface__shield": [
+        33.6,
+        67.2,
+        85.2
+      ],
+      "interface__top_left": [
+        67.6
+      ]
+    },
+    "fold_hold_shield_mid": {
+      "shield__interface": [
+        15.2,
+        32.8,
+        41.6,
+        54.4,
+        61.2,
+        75.2
+      ],
+      "shield__shield": [
+        15.2,
+        41.6,
+        75.2
+      ],
+      "shield__engine": [
+        33.2,
+        41.2,
+        75.6
+      ],
+      "shield__top_left": [
+        15.2,
+        21.2,
+        32.8,
+        41.6,
+        46.0,
+        54.0,
+        60.4,
+        74.8,
+        86.8
+      ]
+    },
+    "fold_hold_top_left": {
+      "top_left__interface": [
+        32.8,
+        69.2
+      ],
+      "top_left__shield": [
+        33.2,
+        46.8,
+        68.4
+      ],
+      "top_left__engine": [
+        32.8,
+        70.0,
+        78.4
+      ],
+      "top_left__top_left": [
+        32.8,
+        44.8,
+        68.8,
+        86.8
+      ]
+    },
+    "fold_hold_box": {
+      "box_left__engine": [
+        14.0,
+        37.6,
+        46.8,
+        70.4,
+        79.2
+      ],
+      "box_right__engine": [
+        14.0,
+        37.6,
+        46.8,
+        70.4,
+        79.2
+      ]
+    },
+    "fold_hold_valve": {
+      "valve__engine": [
+        78.0
+      ]
+    }
+  },
+  "M2_shield_connectivity": {
+    "fold_hold_interface": {
+      "interface__interface": [
+        67.2
+      ],
+      "interface__engine": [
+        68.0,
+        79.6
+      ],
+      "interface__shield": [
+        33.6,
+        66.8,
+        85.2
+      ],
+      "interface__top_left": [
+        67.2
+      ]
+    },
+    "fold_hold_shield_mid": {
+      "shield__interface": [
+        15.2,
+        33.2,
+        42.4,
+        55.2,
+        76.4
+      ],
+      "shield__shield": [
+        15.2,
+        42.0,
+        76.4
+      ],
+      "shield__engine": [
+        33.6,
+        76.8
+      ],
+      "shield__top_left": [
+        15.2,
+        21.2,
+        33.2,
+        42.4,
+        46.4,
+        54.4,
+        76.4,
+        86.8
+      ]
+    },
+    "fold_hold_top_left": {
+      "top_left__interface": [
+        33.2,
+        60.8,
+        71.6,
+        80.8
+      ],
+      "top_left__shield": [
+        15.2,
+        21.2,
+        33.6,
+        42.4,
+        46.4,
+        54.4,
+        76.0,
+        86.8
+      ],
+      "top_left__engine": [
+        33.6,
+        61.2,
+        78.8
+      ],
+      "top_left__top_left": [
+        33.2,
+        45.2,
+        60.4,
+        71.2,
+        86.0
+      ]
+    },
+    "fold_hold_box": {
+      "box_left__engine": [
+        13.6,
+        37.6,
+        46.8,
+        70.4,
+        79.2
+      ],
+      "box_right__engine": [
+        13.6,
+        37.6,
+        46.8,
+        70.4,
+        79.2
+      ]
+    },
+    "fold_hold_valve": {
+      "valve__engine": [
+        78.4
+      ]
+    }
+  },
+  "N1_shield_t_half": {
+    "fold_hold_interface": {
+      "interface__interface": [
+        65.2
+      ],
+      "interface__engine": [
+        35.6,
+        79.2
+      ],
+      "interface__shield": [
+        20.4,
+        36.4,
+        53.6,
+        66.0,
+        71.2,
+        83.6
+      ],
+      "interface__top_left": [
+        35.6,
+        65.6
+      ]
+    },
+    "fold_hold_shield_mid": {
+      "shield__interface": [
+        20.8,
+        53.6,
+        66.4,
+        71.2,
+        83.6
+      ],
+      "shield__shield": [
+        6.8,
+        10.0,
+        20.4,
+        37.6,
+        51.6,
+        72.0,
+        84.0
+      ],
+      "shield__engine": [
+        54.0,
+        66.0,
+        71.2,
+        77.6
+      ],
+      "shield__top_left": [
+        20.4,
+        24.0,
+        35.2,
+        52.0,
+        66.4,
+        71.2
+      ]
+    },
+    "fold_hold_top_left": {
+      "top_left__interface": [
+        34.8,
+        66.8,
+        80.4
+      ],
+      "top_left__shield": [
+        20.8,
+        24.0,
+        32.0,
+        52.4,
+        66.8,
+        72.4,
+        80.0
+      ],
+      "top_left__engine": [
+        35.2,
+        78.8
+      ],
+      "top_left__top_left": [
+        34.8,
+        46.0,
+        66.0,
+        87.2
+      ]
+    },
+    "fold_hold_box": {
+      "box_left__engine": [
+        32.4,
+        78.0
+      ],
+      "box_right__engine": [
+        32.4,
+        78.0
+      ]
+    },
+    "fold_hold_valve": {
+      "valve__engine": [
+        78.8
+      ]
+    }
+  },
+  "N2_missing_white_box": {
+    "fold_hold_interface": {
+      "interface__interface": [
+        67.6
+      ],
+      "interface__engine": [
+        68.4,
+        79.2
+      ],
+      "interface__shield": [
+        33.6,
+        67.2,
+        85.6
+      ],
+      "interface__top_left": [
+        67.6
+      ]
+    },
+    "fold_hold_shield_mid": {
+      "shield__interface": [
+        15.2,
+        33.2,
+        42.0,
+        54.8,
+        61.2,
+        75.6
+      ],
+      "shield__shield": [
+        15.2,
+        41.6,
+        75.6
+      ],
+      "shield__engine": [
+        33.6,
+        41.6,
+        76.0
+      ],
+      "shield__top_left": [
+        15.2,
+        21.2,
+        33.2,
+        42.0,
+        46.4,
+        54.4,
+        60.4,
+        75.2,
+        87.2
+      ]
+    },
+    "fold_hold_top_left": {
+      "top_left__interface": [
+        33.2,
+        70.0,
+        80.4
+      ],
+      "top_left__shield": [
+        33.6,
+        44.8,
+        68.8
+      ],
+      "top_left__engine": [
+        33.6,
+        70.8,
+        78.4
+      ],
+      "top_left__top_left": [
+        33.2,
+        45.2,
+        69.6,
+        87.2
+      ]
+    },
+    "fold_hold_box": {
+      "box_left__engine": [
+        14.0,
+        37.6,
+        46.8,
+        70.8,
+        79.2
+      ],
+      "box_right__engine": [
+        14.0,
+        37.6,
+        46.8,
+        70.8,
+        79.2
+      ]
+    },
+    "fold_hold_valve": {
+      "valve__engine": [
+        78.4
+      ]
+    }
+  },
+  "N3_missing_valve_assembly": {
+    "fold_hold_interface": {
+      "interface__interface": [
+        68.0
+      ],
+      "interface__engine": [
+        68.4,
+        79.6
+      ],
+      "interface__shield": [
+        33.6,
+        67.2
+      ],
+      "interface__top_left": [
+        33.2,
+        68.0
+      ]
+    },
+    "fold_hold_shield_mid": {
+      "shield__interface": [
+        14.0,
+        33.2,
+        69.2
+      ],
+      "shield__shield": [
+        14.0,
+        38.0,
+        69.2
+      ],
+      "shield__engine": [
+        37.6,
+        69.6,
+        80.4
+      ],
+      "shield__top_left": [
+        14.0,
+        33.6,
+        44.8,
+        50.4,
+        69.2
+      ]
+    },
+    "fold_hold_top_left": {
+      "top_left__interface": [
+        32.8,
+        67.6,
+        80.8
+      ],
+      "top_left__shield": [
+        12.8,
+        33.6,
+        67.2,
+        86.8
+      ],
+      "top_left__engine": [
+        32.8,
+        68.4,
+        79.2
+      ],
+      "top_left__top_left": [
+        32.8,
+        67.2,
+        86.4
+      ]
+    },
+    "fold_hold_box": {
+      "box_left__engine": [
+        13.2,
+        35.6,
+        43.6,
+        67.2,
+        76.8
+      ],
+      "box_right__engine": [
+        13.2,
+        35.6,
+        43.6,
+        67.2,
+        76.8
+      ]
+    },
+    "fold_hold_valve": {
+      "valve__engine": []
+    }
+  }
+}

@@ -1,0 +1,117 @@
+[stage0] data audit start[stage0] data audit start
+
+[stage0] data audit complete: 13 records[stage0] data audit complete: 13 records
+
+[stage0] solve start b0_nominal[stage0] solve start b0_nominal
+
+[stage0] solve complete b0_nominal: 56 modes <=110 Hz[stage0] solve complete b0_nominal: 56 modes <=110 Hz
+
+[stage0] solve start b2_d43_demo[stage0] solve start b2_d43_demo
+
+[stage0] solve complete b2_d43_demo: 56 modes <=110 Hz[stage0] solve complete b2_d43_demo: 56 modes <=110 Hz
+
+[stage0] solve start p_geometry_shield_t_half[stage0] solve start p_geometry_shield_t_half
+
+[stage0] solve complete p_geometry_shield_t_half: 113 modes <=110 Hz[stage0] solve complete p_geometry_shield_t_half: 113 modes <=110 Hz
+
+[stage0] solve start p_boundary_feet_springs[stage0] solve start p_boundary_feet_springs
+
+[stage0] solve complete p_boundary_feet_springs: 56 modes <=110 Hz[stage0] solve complete p_boundary_feet_springs: 56 modes <=110 Hz
+
+[stage0] solve start p_missing_white_box[stage0] solve start p_missing_white_box
+
+[stage0] solve complete p_missing_white_box: 53 modes <=110 Hz[stage0] solve complete p_missing_white_box: 53 modes <=110 Hz
+
+[stage0] solve start p_missing_valve_assembly[stage0] solve start p_missing_valve_assembly
+
+[stage0] solve complete p_missing_valve_assembly: 55 modes <=110 Hz[stage0] solve complete p_missing_valve_assembly: 55 modes <=110 Hz
+
+[stage0] acoustic validity calculation[stage0] acoustic validity calculation
+
+[stage0] data audit start
+[stage0] data audit complete: 13 records
+[stage0] reuse checkpoint b0_nominal
+[stage0] reuse checkpoint b2_d43_demo
+[stage0] reuse checkpoint p_geometry_shield_t_half
+[stage0] reuse checkpoint p_boundary_feet_springs
+[stage0] reuse checkpoint p_missing_white_box
+[stage0] reuse checkpoint p_missing_valve_assembly
+[stage0] acoustic validity calculation
+[stage0] transfer-feature validity calculation
+{
+  "status": "YELLOW",
+  "selected_observable_class": null,
+  "acoustic": {
+    "balanced_recovery": 0.81375,
+    "recovery_wilson_lower": 0.7976776983913666,
+    "null_recovery_q95": 0.25,
+    "b0_b2_signal_to_uncertainty": 0.26998644972571195,
+    "pair_fraction_above_threshold": 0.3333333333333333
+  },
+  "features": {
+    "balanced_recovery": 0.9466666666666667,
+    "recovery_wilson_lower": 0.9369421400314868,
+    "null_recovery_q95": 0.25,
+    "b0_b2_signal_to_uncertainty": 1.52130429476222,
+    "pair_fraction_above_threshold": 0.6
+  },
+  "runtime_s": 39.532294273376465
+}
+[stage0] data audit start
+[stage0] data audit complete: 13 records
+[stage0] reuse checkpoint b0_nominal
+[stage0] reuse checkpoint b2_d43_demo
+[stage0] reuse checkpoint p_geometry_shield_t_half
+[stage0] reuse checkpoint p_boundary_feet_springs
+[stage0] reuse checkpoint p_missing_white_box
+[stage0] reuse checkpoint p_missing_valve_assembly
+[stage0] acoustic validity calculation
+[stage0] transfer-feature validity calculation
+{
+  "status": "YELLOW",
+  "selected_observable_class": null,
+  "acoustic": {
+    "balanced_recovery": 0.81375,
+    "recovery_wilson_lower": 0.7976776983913666,
+    "null_recovery_q95": 0.25,
+    "b0_b2_signal_to_uncertainty": 0.26998644972571195,
+    "pair_fraction_above_threshold": 0.3333333333333333
+  },
+  "features": {
+    "balanced_recovery": 0.9466666666666667,
+    "recovery_wilson_lower": 0.9369421400314868,
+    "null_recovery_q95": 0.25,
+    "b0_b2_signal_to_uncertainty": 1.52130429476222,
+    "pair_fraction_above_threshold": 0.6
+  },
+  "runtime_s": 16.223814964294434
+}
+[stage0] data audit start
+[stage0] data audit complete: 13 records
+[stage0] reuse checkpoint b0_nominal
+[stage0] reuse checkpoint b2_d43_demo
+[stage0] reuse checkpoint p_geometry_shield_t_half
+[stage0] reuse checkpoint p_boundary_feet_springs
+[stage0] reuse checkpoint p_missing_white_box
+[stage0] reuse checkpoint p_missing_valve_assembly
+[stage0] acoustic validity calculation
+[stage0] transfer-feature validity calculation
+{
+  "status": "YELLOW",
+  "selected_observable_class": null,
+  "acoustic": {
+    "balanced_recovery": 0.81375,
+    "recovery_wilson_lower": 0.7976776983913666,
+    "null_recovery_q95": 0.25,
+    "b0_b2_signal_to_uncertainty": 0.26998644972571195,
+    "pair_fraction_above_threshold": 0.3333333333333333
+  },
+  "features": {
+    "balanced_recovery": 0.9466666666666667,
+    "recovery_wilson_lower": 0.9369421400314868,
+    "null_recovery_q95": 0.25,
+    "b0_b2_signal_to_uncertainty": 1.52130429476222,
+    "pair_fraction_above_threshold": 0.6
+  },
+  "runtime_s": 17.466247081756592
+}

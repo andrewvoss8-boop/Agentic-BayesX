@@ -1,0 +1,71 @@
+{
+ "overall": "RED",
+ "counts": {
+  "green": 1,
+  "yellow": 0,
+  "red": 11
+ },
+ "gates": [
+  {
+   "gate": "G01_prereg_and_selfsha",
+   "status": "GREEN",
+   "msg": "missing=[], self-sha MATCH"
+  },
+  {
+   "gate": "G02_f0_ordering",
+   "status": "RED",
+   "msg": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/f0_verdict.json'"
+  },
+  {
+   "gate": "G03_exact_basis_only",
+   "status": "RED",
+   "msg": "AssertionError: no score partials"
+  },
+  {
+   "gate": "G04_fold_provenance",
+   "status": "RED",
+   "msg": "AssertionError: no calibrated-arm partials"
+  },
+  {
+   "gate": "G05_finiteness",
+   "status": "RED",
+   "msg": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/verdicts.json'"
+  },
+  {
+   "gate": "G06_sampler_honesty",
+   "status": "RED",
+   "msg": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/nuts_diagnostics.json'"
+  },
+  {
+   "gate": "G07_controls_identity_vgates",
+   "status": "RED",
+   "msg": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/results_table.json'"
+  },
+  {
+   "gate": "G08_eig_and_runtime",
+   "status": "RED",
+   "msg": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/eigensolve_log.jsonl'"
+  },
+  {
+   "gate": "G09_no_vault",
+   "status": "RED",
+   "msg": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/logs/vault_opens.jsonl'"
+  },
+  {
+   "gate": "G10_figures",
+   "status": "RED",
+   "msg": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/tufte_lint.json'"
+  },
+  {
+   "gate": "G11_verdict_consistency",
+   "status": "RED",
+   "msg": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/out/verdicts.json'"
+  },
+  {
+   "gate": "G12_reused_code",
+   "status": "RED",
+   "msg": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/REUSED_code.sha256'"
+  }
+ ],
+ "note": "OVERALL certifies CONDUCT only. Science verdicts (F0-F4) live in out/verdicts.json and may be falsified/negative under a GREEN conduct light."
+}

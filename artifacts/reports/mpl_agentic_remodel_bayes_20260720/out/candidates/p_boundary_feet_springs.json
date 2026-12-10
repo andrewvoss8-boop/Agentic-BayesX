@@ -1,0 +1,44 @@
+{
+  "candidate_id": "p_boundary_feet_springs",
+  "track": "baseline",
+  "round": 0,
+  "candidate_kind": "genuine_model_form",
+  "operator_family": "connectivity",
+  "hypothesis": "Replacing fixed feet with finite six-DOF grounding springs tests sensitivity to boundary representation.",
+  "diagnostic_basis": "Frozen predecessor boundary-condition variant; validity stress perturbation only.",
+  "operations": [
+    {
+      "operator": "replace_spc_with_grounding_springs",
+      "targets": [
+        "four_stand_feet"
+      ],
+      "values": {
+        "K_feet_springs_scale": 1.0
+      },
+      "units": {
+        "scale": "dimensionless"
+      },
+      "physical_bounds": {
+        "nominal_spring": "1e8 lbf/in and in*lbf/rad"
+      },
+      "source": "frozen predecessor feet_springs variant"
+    }
+  ],
+  "continuous_parameters": [],
+  "expected_signature": "A distinct set of location-specific transfer features or acoustic spectral shapes in the 5-90 Hz admission band.",
+  "validation_artifacts": [
+    "checkpoints/stage0_p_boundary_feet_springs.npz",
+    "out/validity_gate.json"
+  ],
+  "source_hashes": {
+    "model_meta": "f4418bc675fa0ee84632f497105cf85e3e9720b570c33a710d2137ea99c9f999",
+    "precheck_config": "d74a1db0fb0c38c98051de6fc57b15e205d189e7e67c9b4f86493c28ca07d12d",
+    "checkpoint": "7ca5dc2b346d804c8c6d03b7d8851b7a14d43e57633ef9059583cb7ca8d6921b"
+  },
+  "budget": {
+    "dev_queries": 0,
+    "full_eigensolves": 1,
+    "optimizer_starts": 0,
+    "posterior_runs": 0
+  }
+}

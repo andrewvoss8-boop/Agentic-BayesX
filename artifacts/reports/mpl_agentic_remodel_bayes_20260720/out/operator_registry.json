@@ -1,0 +1,36 @@
+{
+  "scope": "Stage-0 validity menu only; no operator was admitted to a science search",
+  "operators": [
+    {
+      "operator": "split_mount_translation_rotation",
+      "family": "connectivity",
+      "candidate": "b2_d43_demo",
+      "status": "reused_frozen_control"
+    },
+    {
+      "operator": "change_shell_thickness",
+      "family": "geometry",
+      "candidate": "p_geometry_shield_t_half",
+      "status": "validity_stress_only"
+    },
+    {
+      "operator": "replace_spc_with_grounding_springs",
+      "family": "connectivity",
+      "candidate": "p_boundary_feet_springs",
+      "status": "validity_stress_only"
+    },
+    {
+      "operator": "remove_hardware_class:white_box",
+      "family": "missing_hardware",
+      "candidate": "p_missing_white_box",
+      "status": "validity_stress_only"
+    },
+    {
+      "operator": "remove_hardware_class:valve",
+      "family": "missing_hardware",
+      "candidate": "p_missing_valve_assembly",
+      "status": "validity_stress_only"
+    }
+  ],
+  "search_vgates": "NOT_EVALUATED_STAGE0_YELLOW_STOP"
+}

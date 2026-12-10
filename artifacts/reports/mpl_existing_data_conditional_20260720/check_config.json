@@ -1,0 +1,59 @@
+{
+  "run_id": "mpl_existing_data_conditional_20260720",
+  "schema_version": "1.0.0",
+  "overall_ceiling": "YELLOW",
+  "overall_can_be_green": false,
+  "discrepancy_floor_min_percent": 0.7171801071,
+  "expected_record_count": 13,
+  "n_resamples_min": 400,
+  "headline_seed": 20260720,
+  "replication_seeds": [20260721, 20260722],
+  "population_seeds_min": 3,
+  "outer_folds": ["fold_hold_interface", "fold_hold_shield_mid", "fold_hold_top_left", "fold_hold_box", "fold_hold_valve"],
+  "families": ["interface", "shield_mid", "top_left", "box", "valve"],
+  "common_property_parameters": ["K_shield_bend", "K_shield_mem", "K_beam_wall", "K_beam_rest", "K_plate_bend", "K_bush_joints"],
+  "physical_finalist_ids": ["B0", "B1", "B2", "M1_feet_boundary", "M2_shield_connectivity"],
+  "negative_control_ids": ["N1_shield_t_half", "N2_missing_white_box", "N3_missing_valve_assembly"],
+  "budgets": {"physical_classes_max": 6, "negative_controls_max": 3, "full_order_eigensolves_max": 120, "optimizer_starts_max": 6, "disk_min_gib": 2.0},
+  "conditional_preference_rule": {
+    "min_folds_beating_B1_by_2se": 4,
+    "min_predictive_coverage": 0.90,
+    "max_coverage_deficit_vs_B1": 0.05,
+    "acoustic_6db_max_reversed_families": 1,
+    "require_exact_ordering_preserved": true,
+    "require_sampler_diagnostics_established": true
+  },
+  "predecessor_locks": {
+    "PRECHECK.sha256": "a9a6c723d3d6077a8304d1aebf75f805dd4d11ef1069c0eabe1df1c640500578",
+    "precheck_config.json": "d74a1db0fb0c38c98051de6fc57b15e205d189e7e67c9b4f86493c28ca07d12d",
+    "condition_registry.json": "a7b9d5414a4d764e7a3525a9f01d4c555d0e20153218c27c27075fd9959b2e57"
+  },
+  "frozen_source_locks": {
+    "model/meta.json": "f4418bc675fa0ee84632f497105cf85e3e9720b570c33a710d2137ea99c9f999",
+    "model/arrays.npz": "4805c79e0229eab837dd6e8f0ef7388911f998524a57dc52febe9a8f620cdc88"
+  },
+  "required_freeze_artifacts": [
+    "priority_deliverables.md", "question_framing.md", "decisions_log.md", "assumptions_ledger.md",
+    "quantity_contracts.md", "inference_contract.md", "condition_registry.json", "data_split_manifest.json",
+    "model_menu.json", "source_manifest.json", "REUSED_code.sha256"
+  ],
+  "required_candidate_specs": ["B0", "B1", "B2", "M1_feet_boundary", "M2_shield_connectivity", "N1_shield_t_half", "N2_missing_white_box", "N3_missing_valve_assembly"],
+  "required_science_artifacts": [
+    "out/model_registry.json", "out/verdicts.json", "out/query_log.jsonl",
+    "out/features/observed_features.json", "out/features/discrepancy_floor.json",
+    "out/vgates/vgate_summary.json", "out/scores/fold_scores.json", "out/scores/paired_bootstrap.json",
+    "out/sampler/sampler_diagnostics.json", "out/sampler/known_answer_validation.json",
+    "out/identifiability/strain_energy.json", "out/identifiability/fim.json",
+    "out/exact/exact_reduced_gap.json", "out/sensitivity/sensitivity.json",
+    "out/robustness/acoustic_robustness.json", "out/data_removal_widening.json",
+    "figure_qa.json", "tufte_lint.txt", "runtime.json", "manifest.json", "packet.md", "findings.md"
+  ],
+  "forbidden_result_phrases": [
+    "validated", "externally validated", "calibrated frf", "calibrated accelerance",
+    "simultaneous transmissibility", "nuts active", "posterior probability that the model is true",
+    "probability the physical model is true", "predictive in any condition", "natural frequency match"
+  ],
+  "required_disclaimer_phrases": [
+    "yellow", "existing-data-only", "loss-tempered", "no external validation"
+  ]
+}

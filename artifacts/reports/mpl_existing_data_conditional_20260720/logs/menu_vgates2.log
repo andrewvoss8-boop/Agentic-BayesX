@@ -1,0 +1,50 @@
+[menu] nominal solve B0
+[menu] B0: 153 modes <= 300.0 Hz
+[menu] nominal solve B2
+[menu] B2: 153 modes <= 300.0 Hz
+[menu] nominal solve M1_feet_boundary
+[menu] M1_feet_boundary: 153 modes <= 300.0 Hz
+[menu] nominal solve M2_shield_connectivity
+[menu] M2_shield_connectivity: 153 modes <= 300.0 Hz
+[menu] nominal solve N1_shield_t_half
+[menu] N1_shield_t_half: 153 modes <= 300.0 Hz
+[menu] nominal solve N2_missing_white_box
+[menu] N2_missing_white_box: 148 modes <= 300.0 Hz
+[menu] nominal solve N3_missing_valve_assembly
+[menu] N3_missing_valve_assembly: 149 modes <= 300.0 Hz
+{
+  "all_green": true,
+  "gate_status": {
+    "V1_identity_B0": "GREEN",
+    "V1_identity_B2": "GREEN",
+    "V1_identity_M1_feet_boundary": "GREEN",
+    "V1_identity_N1_shield_t_half": "GREEN",
+    "V1_identity_N2_missing_white_box": "GREEN",
+    "V1_identity_N3_missing_valve_assembly": "GREEN",
+    "V1_identity_M2_reversibility": "GREEN",
+    "V2_rigid_body": "GREEN",
+    "V3_positive_finite_B0": "GREEN",
+    "V3_positive_finite_B2": "GREEN",
+    "V3_positive_finite_M1_feet_boundary": "GREEN",
+    "V3_positive_finite_M2_shield_connectivity": "GREEN",
+    "V3_positive_finite_N1_shield_t_half": "GREEN",
+    "V3_positive_finite_N2_missing_white_box": "GREEN",
+    "V3_positive_finite_N3_missing_valve_assembly": "GREEN",
+    "V4a_reduced_identity_B0": "GREEN",
+    "V4b_perturbation_B0": "GREEN",
+    "V4a_reduced_identity_B2": "GREEN",
+    "V4b_perturbation_B2": "GREEN",
+    "V4a_reduced_identity_M1_feet_boundary": "GREEN",
+    "V4b_perturbation_M1_feet_boundary": "GREEN",
+    "V4a_reduced_identity_M2_shield_connectivity": "GREEN",
+    "V4b_perturbation_M2_shield_connectivity": "GREEN",
+    "V4a_reduced_identity_N1_shield_t_half": "GREEN",
+    "V4b_perturbation_N1_shield_t_half": "GREEN",
+    "V4a_reduced_identity_N2_missing_white_box": "GREEN",
+    "V4b_perturbation_N2_missing_white_box": "GREEN",
+    "V4a_reduced_identity_N3_missing_valve_assembly": "GREEN",
+    "V4b_perturbation_N3_missing_valve_assembly": "GREEN",
+    "V5_resolution_B0": "GREEN",
+    "element_patch_known_answer": "GREEN"
+  }
+}

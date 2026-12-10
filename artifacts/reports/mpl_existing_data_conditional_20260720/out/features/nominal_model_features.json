@@ -1,0 +1,591 @@
+{
+  "B0": {
+    "interface__interface": [
+      69.6
+    ],
+    "interface__engine": [
+      34.0,
+      79.6
+    ],
+    "interface__shield": [
+      34.4,
+      68.8
+    ],
+    "interface__top_left": [
+      34.0,
+      69.6
+    ],
+    "shield__interface": [
+      34.4,
+      68.8
+    ],
+    "shield__shield": [
+      13.6,
+      37.2,
+      66.8
+    ],
+    "shield__engine": [
+      36.8,
+      68.8,
+      80.4
+    ],
+    "shield__top_left": [
+      34.4,
+      48.4,
+      68.4
+    ],
+    "top_left__interface": [
+      34.0,
+      69.6
+    ],
+    "top_left__shield": [
+      34.4,
+      48.4,
+      68.4
+    ],
+    "top_left__engine": [
+      34.4,
+      70.0,
+      79.2
+    ],
+    "top_left__top_left": [
+      34.0,
+      46.8,
+      53.2,
+      69.2,
+      88.4
+    ],
+    "box_left__engine": [
+      13.6,
+      36.8,
+      45.6,
+      79.2
+    ],
+    "box_right__engine": [
+      13.6,
+      36.8,
+      45.6,
+      79.2
+    ],
+    "valve__engine": [
+      80.0
+    ]
+  },
+  "B2": {
+    "interface__interface": [
+      69.6
+    ],
+    "interface__engine": [
+      34.0,
+      79.2
+    ],
+    "interface__shield": [
+      34.4,
+      69.2
+    ],
+    "interface__top_left": [
+      34.0,
+      69.6
+    ],
+    "shield__interface": [
+      34.4,
+      69.2
+    ],
+    "shield__shield": [
+      13.2,
+      37.2,
+      69.2
+    ],
+    "shield__engine": [
+      36.8,
+      69.2,
+      80.8
+    ],
+    "shield__top_left": [
+      34.4,
+      46.0,
+      68.8
+    ],
+    "top_left__interface": [
+      34.0,
+      69.6
+    ],
+    "top_left__shield": [
+      34.4,
+      46.0,
+      68.8
+    ],
+    "top_left__engine": [
+      34.0,
+      78.8
+    ],
+    "top_left__top_left": [
+      34.0,
+      46.8,
+      53.2,
+      67.2,
+      86.8
+    ],
+    "box_left__engine": [
+      13.2,
+      36.8,
+      45.6,
+      69.2,
+      80.4
+    ],
+    "box_right__engine": [
+      13.2,
+      36.8,
+      45.6,
+      69.2,
+      80.4
+    ],
+    "valve__engine": [
+      79.6
+    ]
+  },
+  "M1_feet_boundary": {
+    "interface__interface": [
+      69.6
+    ],
+    "interface__engine": [
+      34.0,
+      79.6
+    ],
+    "interface__shield": [
+      34.0,
+      68.8
+    ],
+    "interface__top_left": [
+      33.6,
+      69.6
+    ],
+    "shield__interface": [
+      34.0,
+      68.8
+    ],
+    "shield__shield": [
+      13.6,
+      37.2,
+      66.8
+    ],
+    "shield__engine": [
+      36.8,
+      68.8,
+      80.0
+    ],
+    "shield__top_left": [
+      13.6,
+      34.0,
+      48.4,
+      68.4
+    ],
+    "top_left__interface": [
+      33.6,
+      69.6
+    ],
+    "top_left__shield": [
+      13.6,
+      34.0,
+      48.4,
+      68.4
+    ],
+    "top_left__engine": [
+      34.0,
+      70.0,
+      79.2
+    ],
+    "top_left__top_left": [
+      33.6,
+      46.4,
+      69.2,
+      88.4
+    ],
+    "box_left__engine": [
+      13.6,
+      36.8,
+      45.6,
+      79.2
+    ],
+    "box_right__engine": [
+      13.6,
+      36.8,
+      45.6,
+      79.2
+    ],
+    "valve__engine": [
+      80.0
+    ]
+  },
+  "M2_shield_connectivity": {
+    "interface__interface": [
+      69.2
+    ],
+    "interface__engine": [
+      34.0,
+      79.6
+    ],
+    "interface__shield": [
+      34.4,
+      68.8
+    ],
+    "interface__top_left": [
+      34.0,
+      69.2
+    ],
+    "shield__interface": [
+      34.4,
+      68.8
+    ],
+    "shield__shield": [
+      13.2,
+      37.2,
+      66.4
+    ],
+    "shield__engine": [
+      36.8,
+      68.4,
+      80.0
+    ],
+    "shield__top_left": [
+      34.4,
+      48.0,
+      68.4
+    ],
+    "top_left__interface": [
+      34.0,
+      69.2
+    ],
+    "top_left__shield": [
+      34.4,
+      48.0,
+      68.4
+    ],
+    "top_left__engine": [
+      34.0,
+      70.0,
+      79.2
+    ],
+    "top_left__top_left": [
+      34.0,
+      46.8,
+      53.2,
+      68.8,
+      87.6
+    ],
+    "box_left__engine": [
+      13.6,
+      36.8,
+      45.6,
+      79.2
+    ],
+    "box_right__engine": [
+      13.6,
+      36.8,
+      45.6,
+      79.2
+    ],
+    "valve__engine": [
+      80.0
+    ]
+  },
+  "N1_shield_t_half": {
+    "interface__interface": [
+      66.0
+    ],
+    "interface__engine": [
+      35.6,
+      66.4,
+      79.6
+    ],
+    "interface__shield": [
+      34.0,
+      47.2,
+      59.2,
+      64.8,
+      74.4
+    ],
+    "interface__top_left": [
+      35.6,
+      66.0
+    ],
+    "shield__interface": [
+      34.0,
+      47.2,
+      59.2,
+      64.8,
+      74.4
+    ],
+    "shield__shield": [
+      6.0,
+      8.8,
+      18.4,
+      22.0,
+      33.6,
+      45.6,
+      63.6,
+      74.4
+    ],
+    "shield__engine": [
+      34.4,
+      47.2,
+      64.8,
+      74.4,
+      79.6
+    ],
+    "shield__top_left": [
+      18.4,
+      34.0,
+      48.4,
+      59.2,
+      64.8
+    ],
+    "top_left__interface": [
+      35.6,
+      66.0
+    ],
+    "top_left__shield": [
+      18.4,
+      34.0,
+      48.4,
+      59.2,
+      64.8
+    ],
+    "top_left__engine": [
+      35.6,
+      66.4,
+      79.2
+    ],
+    "top_left__top_left": [
+      35.2,
+      47.6,
+      65.6
+    ],
+    "box_left__engine": [
+      38.4,
+      79.2
+    ],
+    "box_right__engine": [
+      38.4,
+      79.2
+    ],
+    "valve__engine": [
+      80.0
+    ]
+  },
+  "N2_missing_white_box": {
+    "interface__interface": [
+      69.6
+    ],
+    "interface__engine": [
+      34.4,
+      79.6
+    ],
+    "interface__shield": [
+      34.4,
+      68.8
+    ],
+    "interface__top_left": [
+      34.0,
+      69.6
+    ],
+    "shield__interface": [
+      34.4,
+      68.8
+    ],
+    "shield__shield": [
+      13.6,
+      37.2,
+      66.8
+    ],
+    "shield__engine": [
+      36.8,
+      68.8,
+      80.4
+    ],
+    "shield__top_left": [
+      34.4,
+      48.4,
+      68.8
+    ],
+    "top_left__interface": [
+      34.0,
+      69.6
+    ],
+    "top_left__shield": [
+      34.4,
+      48.4,
+      68.8
+    ],
+    "top_left__engine": [
+      34.4,
+      70.0,
+      79.2
+    ],
+    "top_left__top_left": [
+      34.0,
+      46.8,
+      53.2,
+      69.2
+    ],
+    "box_left__engine": [
+      13.6,
+      36.8,
+      45.6,
+      79.2
+    ],
+    "box_right__engine": [
+      13.6,
+      36.8,
+      45.6,
+      79.2
+    ],
+    "valve__engine": [
+      80.0
+    ]
+  },
+  "N3_missing_valve_assembly": {
+    "interface__interface": [
+      69.6
+    ],
+    "interface__engine": [
+      34.8,
+      82.8
+    ],
+    "interface__shield": [
+      35.2,
+      69.2
+    ],
+    "interface__top_left": [
+      34.8,
+      69.6
+    ],
+    "shield__interface": [
+      35.2,
+      69.2
+    ],
+    "shield__shield": [
+      13.6,
+      37.6,
+      66.8
+    ],
+    "shield__engine": [
+      37.2,
+      68.8,
+      83.2
+    ],
+    "shield__top_left": [
+      35.6,
+      48.8,
+      68.8
+    ],
+    "top_left__interface": [
+      34.8,
+      69.6
+    ],
+    "top_left__shield": [
+      35.6,
+      48.8,
+      68.8
+    ],
+    "top_left__engine": [
+      35.2,
+      70.4,
+      82.8
+    ],
+    "top_left__top_left": [
+      34.8,
+      48.0,
+      69.2
+    ],
+    "box_left__engine": [
+      13.6,
+      26.8,
+      37.2,
+      45.6,
+      69.2,
+      82.4
+    ],
+    "box_right__engine": [
+      13.6,
+      26.8,
+      37.2,
+      45.6,
+      69.2,
+      82.4
+    ],
+    "valve__engine": []
+  },
+  "B1": {
+    "interface__interface": [
+      69.6
+    ],
+    "interface__engine": [
+      34.0,
+      79.6
+    ],
+    "interface__shield": [
+      34.4,
+      68.8
+    ],
+    "interface__top_left": [
+      34.0,
+      69.6
+    ],
+    "shield__interface": [
+      34.4,
+      68.8
+    ],
+    "shield__shield": [
+      13.6,
+      37.2,
+      66.8
+    ],
+    "shield__engine": [
+      36.8,
+      68.8,
+      80.4
+    ],
+    "shield__top_left": [
+      34.4,
+      48.4,
+      68.4
+    ],
+    "top_left__interface": [
+      34.0,
+      69.6
+    ],
+    "top_left__shield": [
+      34.4,
+      48.4,
+      68.4
+    ],
+    "top_left__engine": [
+      34.4,
+      70.0,
+      79.2
+    ],
+    "top_left__top_left": [
+      34.0,
+      46.8,
+      53.2,
+      69.2,
+      88.4
+    ],
+    "box_left__engine": [
+      13.6,
+      36.8,
+      45.6,
+      79.2
+    ],
+    "box_right__engine": [
+      13.6,
+      36.8,
+      45.6,
+      79.2
+    ],
+    "valve__engine": [
+      80.0
+    ]
+  }
+}

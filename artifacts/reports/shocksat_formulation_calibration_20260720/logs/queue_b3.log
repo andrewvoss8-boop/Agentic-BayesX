@@ -1,0 +1,17 @@
+basis exists (resume-skip)
+projected pid 601 (group plates, theta 1.291)
+projected pid 401 (group cross_beam, theta 1.460)
+projected pid 302 (group angle_brackets, theta 1.298)
+projected pid 501 (group plates, theta 1.291)
+projected pid 301 (group angle_brackets, theta 1.298)
+projected pid 701 (group plates, theta 1.291)
+Traceback (most recent call last):
+  File "/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/code/calibrate.py", line 396, in <module>
+    {"basis": cmd_basis, "project": cmd_project, "v3": cmd_v3,
+  File "/Users/avoss/Downloads/bayesX/Agentic BayesX/artifacts/reports/shocksat_formulation_calibration_20260720/code/calibrate.py", line 272, in cmd_v3
+    errs.append(float(np.max(np.abs(mine - ref))))
+  File "/Users/avoss/Library/Python/3.9/lib/python/site-packages/numpy/core/fromnumeric.py", line 2810, in max
+    return _wrapreduction(a, np.maximum, 'max', axis, None, out,
+  File "/Users/avoss/Library/Python/3.9/lib/python/site-packages/numpy/core/fromnumeric.py", line 88, in _wrapreduction
+    return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+ValueError: zero-size array to reduction operation maximum which has no identity

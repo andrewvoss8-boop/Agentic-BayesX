@@ -1,0 +1,103 @@
+{
+  "run_id": "mpl_existing_data_conditional_20260720",
+  "overall": "YELLOW",
+  "overall_ceiling": "YELLOW",
+  "counts": {
+    "GREEN": 16,
+    "YELLOW": 2,
+    "RED": 0
+  },
+  "science_complete": true,
+  "gates": [
+    {
+      "gate": "inputs.raw_records",
+      "status": "GREEN",
+      "reason": "13 raw records match predecessor locks"
+    },
+    {
+      "gate": "inputs.predecessor_locks",
+      "status": "GREEN",
+      "reason": "predecessor PRECHECK/config/registry intact"
+    },
+    {
+      "gate": "inputs.frozen_model",
+      "status": "GREEN",
+      "reason": "frozen model meta/arrays intact"
+    },
+    {
+      "gate": "inputs.registry_copy",
+      "status": "GREEN",
+      "reason": "condition_registry copied without change"
+    },
+    {
+      "gate": "freeze.artifacts",
+      "status": "GREEN",
+      "reason": "all freeze artifacts present"
+    },
+    {
+      "gate": "freeze.candidate_specs",
+      "status": "GREEN",
+      "reason": "all candidate specs present"
+    },
+    {
+      "gate": "freeze.menu_integrity",
+      "status": "GREEN",
+      "reason": "menu frozen, controls excluded, common vector correct"
+    },
+    {
+      "gate": "science.artifacts",
+      "status": "GREEN",
+      "reason": "all required science artifacts present"
+    },
+    {
+      "gate": "science.floor",
+      "status": "GREEN",
+      "reason": "every fold tau >= empirical minimum"
+    },
+    {
+      "gate": "science.query_log",
+      "status": "GREEN",
+      "reason": "zero adaptive/vault queries"
+    },
+    {
+      "gate": "science.recompute_paired",
+      "status": "GREEN",
+      "reason": "paired-bootstrap arithmetic reproduced (n_beat={'B0': 3, 'B2': 2, 'M1_feet_boundary': 2, 'M2_shield_connectivity': 2, 'N1_shield_t_half': 5, 'N2_missing_white_box': 1, 'N3_missing_valve_assembly': 2})"
+    },
+    {
+      "gate": "science.verdict_tier",
+      "status": "YELLOW",
+      "reason": "scientific status 'YELLOW' (honest, within YELLOW ceiling)"
+    },
+    {
+      "gate": "science.sampler",
+      "status": "YELLOW",
+      "reason": "generalized posterior not numerically established (honest); prior ensemble retained"
+    },
+    {
+      "gate": "science.identifiability",
+      "status": "GREEN",
+      "reason": "strain-energy + FIM at realized floor present"
+    },
+    {
+      "gate": "science.data_removal",
+      "status": "GREEN",
+      "reason": "data-removal widening consistent (worst ratio 0.5167)"
+    },
+    {
+      "gate": "science.exact_gap",
+      "status": "GREEN",
+      "reason": "exact confirmation present; gap inflated into predictive uncertainty"
+    },
+    {
+      "gate": "science.language_ceiling",
+      "status": "GREEN",
+      "reason": "no claim above YELLOW ceiling; disclaimers present"
+    },
+    {
+      "gate": "science.figures_runtime",
+      "status": "GREEN",
+      "reason": "figures QA + runtime accounting valid"
+    }
+  ]
+}

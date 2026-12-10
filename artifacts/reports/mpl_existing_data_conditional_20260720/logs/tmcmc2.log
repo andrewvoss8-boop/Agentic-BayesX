@@ -1,0 +1,3 @@
+[tmcmc] known-answer validation ...
+[tmcmc] known-answer passed=False
+[tmcmc] STOP: known-answer failed; no real-fold runs.

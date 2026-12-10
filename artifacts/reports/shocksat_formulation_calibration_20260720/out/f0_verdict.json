@@ -1,0 +1,21 @@
+{
+ "verdict": "EFFECTIVE-PROXY",
+ "summary": "The formulation knob is an under-constrained effective-stiffness compensation, not a demonstrated physical correction: the SAME edit on a mechanism-dissimilar thin welded wall reproduces 57% of the winner's gain (>=50% pre-registered threshold). It is also NOT an unphysical fudge: direction, location and magnitude are construction-supported (bolt lands, 1-in gussets, corner radii; deliverer precedent on PID 302; survey-theta direction agrees), and per-channel gains are largest exactly on the mechanism regions.",
+ "delivery_recommendation": "Deliver ONLY as a labeled calibration device (effective stiffness compensation in the tray-support load path); it is NOT a physical correction and must not be presented as one. The F0 'report, do not deliver' branch is NOT triggered.",
+ "region_set": [
+  601,
+  401,
+  302,
+  501,
+  301,
+  701
+ ],
+ "geometry_warp": "not selected (flatness not implicated; 401 verifiably flat per dwg 1288615)",
+ "evidence": [
+  "out/f0_mechanism.md",
+  "out/f0/checks.json",
+  "out/f0/check_c_residual_signature.json",
+  "out/partials/f0ctrl_p203.json"
+ ],
+ "ts": "2026-07-20T12:12:10"
+}
